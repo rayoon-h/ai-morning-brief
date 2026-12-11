@@ -1,0 +1,294 @@
+{
+  "24h": [
+    {
+      "id": "iss-i07a",
+      "score": {
+        "sourceStrength": 30,
+        "independentOutlets": 5,
+        "businessRelevance": 10,
+        "novelty": 15,
+        "communityBuzz": 3,
+        "recency": 5,
+        "total": 68
+      },
+      "badge": "official"
+    },
+    {
+      "id": "iss-i06a",
+      "score": {
+        "sourceStrength": 30,
+        "independentOutlets": 5,
+        "businessRelevance": 5,
+        "novelty": 15,
+        "communityBuzz": 0,
+        "recency": 5,
+        "total": 60
+      },
+      "badge": "official"
+    }
+  ],
+  "week": [
+    {
+      "id": "iss-i02a",
+      "score": {
+        "sourceStrength": 30,
+        "independentOutlets": 10,
+        "businessRelevance": 20,
+        "novelty": 15,
+        "communityBuzz": 7,
+        "recency": 2,
+        "total": 84
+      },
+      "badge": "official"
+    },
+    {
+      "id": "iss-i01a",
+      "score": {
+        "sourceStrength": 30,
+        "independentOutlets": 15,
+        "businessRelevance": 10,
+        "novelty": 15,
+        "communityBuzz": 7,
+        "recency": 3,
+        "total": 80
+      },
+      "badge": "official"
+    },
+    {
+      "id": "iss-i03a",
+      "score": {
+        "sourceStrength": 15,
+        "independentOutlets": 15,
+        "businessRelevance": 15,
+        "novelty": 15,
+        "communityBuzz": 10,
+        "recency": 4,
+        "total": 74
+      },
+      "badge": "multi"
+    },
+    {
+      "id": "iss-i05a",
+      "score": {
+        "sourceStrength": 15,
+        "independentOutlets": 15,
+        "businessRelevance": 20,
+        "novelty": 15,
+        "communityBuzz": 0,
+        "recency": 4,
+        "total": 69
+      },
+      "badge": "multi"
+    },
+    {
+      "id": "iss-i07a",
+      "score": {
+        "sourceStrength": 30,
+        "independentOutlets": 5,
+        "businessRelevance": 10,
+        "novelty": 15,
+        "communityBuzz": 3,
+        "recency": 5,
+        "total": 68
+      },
+      "badge": "official"
+    },
+    {
+      "id": "iss-i14a",
+      "score": {
+        "sourceStrength": 30,
+        "independentOutlets": 10,
+        "businessRelevance": 10,
+        "novelty": 15,
+        "communityBuzz": 0,
+        "recency": 1,
+        "total": 66
+      },
+      "badge": "official"
+    },
+    {
+      "id": "iss-i04a",
+      "score": {
+        "sourceStrength": 15,
+        "independentOutlets": 15,
+        "businessRelevance": 15,
+        "novelty": 15,
+        "communityBuzz": 0,
+        "recency": 1,
+        "total": 61
+      },
+      "badge": "multi"
+    },
+    {
+      "id": "iss-i06a",
+      "score": {
+        "sourceStrength": 30,
+        "independentOutlets": 5,
+        "businessRelevance": 5,
+        "novelty": 15,
+        "communityBuzz": 0,
+        "recency": 5,
+        "total": 60
+      },
+      "badge": "official"
+    },
+    {
+      "id": "iss-i13a",
+      "score": {
+        "sourceStrength": 0,
+        "independentOutlets": 10,
+        "businessRelevance": 0,
+        "novelty": 15,
+        "communityBuzz": 0,
+        "recency": 1,
+        "total": 26
+      },
+      "badge": "multi"
+    }
+  ],
+  "month": [
+    {
+      "id": "iss-i02a",
+      "score": {
+        "sourceStrength": 30,
+        "independentOutlets": 10,
+        "businessRelevance": 20,
+        "novelty": 15,
+        "communityBuzz": 7,
+        "recency": 4,
+        "total": 86
+      },
+      "badge": "official"
+    },
+    {
+      "id": "iss-i01a",
+      "score": {
+        "sourceStrength": 30,
+        "independentOutlets": 15,
+        "businessRelevance": 10,
+        "novelty": 15,
+        "communityBuzz": 7,
+        "recency": 5,
+        "total": 82
+      },
+      "badge": "official"
+    },
+    {
+      "id": "iss-i03a",
+      "score": {
+        "sourceStrength": 15,
+        "independentOutlets": 15,
+        "businessRelevance": 15,
+        "novelty": 15,
+        "communityBuzz": 10,
+        "recency": 5,
+        "total": 75
+      },
+      "badge": "multi"
+    },
+    {
+      "id": "iss-i05a",
+      "score": {
+        "sourceStrength": 15,
+        "independentOutlets": 15,
+        "businessRelevance": 20,
+        "novelty": 15,
+        "communityBuzz": 0,
+        "recency": 5,
+        "total": 70
+      },
+      "badge": "multi"
+    },
+    {
+      "id": "iss-i14a",
+      "score": {
+        "sourceStrength": 30,
+        "independentOutlets": 10,
+        "businessRelevance": 10,
+        "novelty": 15,
+        "communityBuzz": 0,
+        "recency": 4,
+        "total": 69
+      },
+      "badge": "official"
+    },
+    {
+      "id": "iss-i07a",
+      "score": {
+        "sourceStrength": 30,
+        "independentOutlets": 5,
+        "businessRelevance": 10,
+        "novelty": 15,
+        "communityBuzz": 3,
+        "recency": 5,
+        "total": 68
+      },
+      "badge": "official"
+    },
+    {
+      "id": "iss-i04a",
+      "score": {
+        "sourceStrength": 15,
+        "independentOutlets": 15,
+        "businessRelevance": 15,
+        "novelty": 15,
+        "communityBuzz": 0,
+        "recency": 4,
+        "total": 64
+      },
+      "badge": "multi"
+    },
+    {
+      "id": "iss-i06a",
+      "score": {
+        "sourceStrength": 30,
+        "independentOutlets": 5,
+        "businessRelevance": 5,
+        "novelty": 15,
+        "communityBuzz": 0,
+        "recency": 5,
+        "total": 60
+      },
+      "badge": "official"
+    },
+    {
+      "id": "iss-i11a",
+      "score": {
+        "sourceStrength": 30,
+        "independentOutlets": 5,
+        "businessRelevance": 5,
+        "novelty": 15,
+        "communityBuzz": 0,
+        "recency": 2,
+        "total": 57
+      },
+      "badge": "official"
+    },
+    {
+      "id": "iss-i12a",
+      "score": {
+        "sourceStrength": 30,
+        "independentOutlets": 5,
+        "businessRelevance": 5,
+        "novelty": 15,
+        "communityBuzz": 0,
+        "recency": 1,
+        "total": 56
+      },
+      "badge": "official"
+    },
+    {
+      "id": "iss-i13a",
+      "score": {
+        "sourceStrength": 0,
+        "independentOutlets": 10,
+        "businessRelevance": 0,
+        "novelty": 15,
+        "communityBuzz": 0,
+        "recency": 4,
+        "total": 29
+      },
+      "badge": "multi"
+    }
+  ]
+}

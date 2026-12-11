@@ -1,0 +1,188 @@
+# 데모용 가상 출처. 실제 회사·매체가 아니다.
+sources:
+  - id: nova-blog
+    name: 노바AI 공식 블로그
+    tier: T1
+    publisher: 노바AI
+    fields:
+      - industry
+      - policy
+      - global
+    method: rss
+    url: https://nova-ai.example/feed
+    enabled: true
+  - id: cubrix-news
+    name: 큐브릭스 뉴스룸
+    tier: T1
+    publisher: 큐브릭스
+    fields:
+      - industry
+      - economy
+    method: rss
+    url: https://cubrix.example/feed
+    enabled: true
+  - id: helix-news
+    name: 헬릭스소프트 뉴스룸
+    tier: T1
+    publisher: 헬릭스소프트
+    fields:
+      - industry
+    method: rss
+    url: https://helixsoft.example/feed
+    enabled: true
+  - id: gov-digital
+    name: 디지털혁신부 보도자료
+    tier: T1
+    publisher: 디지털혁신부
+    fields:
+      - policy
+      - society
+    method: rss
+    url: https://digital.gov.example/feed
+    enabled: true
+  - id: assembly-bill
+    name: 국회 의안정보
+    tier: T1
+    publisher: 국회
+    fields:
+      - policy
+    method: rss
+    url: https://likms.assembly.example/feed
+    enabled: true
+  - id: techdaily
+    name: 테크데일리
+    tier: T2
+    publisher: 테크데일리
+    fields:
+      - industry
+      - policy
+      - economy
+    method: rss
+    url: https://techdaily.example/feed
+    enabled: true
+  - id: hanbit-econ
+    name: 경제신문 한빛
+    tier: T2
+    publisher: 한빛미디어그룹
+    fields:
+      - economy
+      - policy
+      - society
+      - industry
+    method: rss
+    url: https://hanbit-econ.example/feed
+    enabled: true
+  - id: asiabiz
+    name: 아시아비즈
+    tier: T2
+    publisher: 아시아비즈
+    fields:
+      - economy
+      - industry
+      - global
+      - society
+    method: rss
+    url: https://asiabiz.example/feed
+    enabled: true
+  - id: gtr
+    name: Global Tech Review
+    tier: T2
+    publisher: GTR Media
+    fields:
+      - industry
+      - global
+      - economy
+      - policy
+    method: rss
+    url: https://globaltechreview.example/feed
+    enabled: true
+  - id: datajournal
+    name: 데이터저널
+    tier: T2
+    publisher: 데이터저널
+    fields:
+      - industry
+      - society
+      - economy
+    method: rss
+    url: https://datajournal.example/feed
+    enabled: true
+  - id: marketwatch-kr
+    name: 마켓워치코리아
+    tier: T2
+    publisher: 마켓워치코리아
+    fields:
+      - economy
+      - society
+    method: rss
+    url: https://marketwatch-kr.example/feed
+    enabled: true
+  - id: newshub
+    name: 뉴스허브
+    tier: T2
+    publisher: 뉴스허브
+    fields:
+      - global
+    wire_reprint: true
+    method: rss
+    url: https://newshub.example/feed
+    enabled: true
+  - id: koreapost
+    name: 코리아포스트
+    tier: T2
+    publisher: 코리아포스트
+    fields:
+      - global
+    wire_reprint: true
+    method: rss
+    url: https://koreapost.example/feed
+    enabled: true
+  - id: dailyon
+    name: 데일리온
+    tier: T2
+    publisher: 데일리온
+    fields:
+      - global
+    wire_reprint: true
+    method: rss
+    url: https://dailyon.example/feed
+    enabled: true
+  - id: devboard
+    name: DevBoard
+    tier: T3
+    publisher: DevBoard
+    fields:
+      - industry
+      - policy
+      - economy
+      - society
+      - global
+    method: rss
+    url: https://devboard.example/feed
+    enabled: true
+  - id: agora
+    name: AI 토론광장
+    tier: T3
+    publisher: AI 토론광장
+    fields:
+      - industry
+      - policy
+      - economy
+      - society
+      - global
+    method: rss
+    url: https://agora.example/feed
+    enabled: true
+  - id: newsmoa
+    name: 뉴스모아
+    tier: T3
+    publisher: 뉴스모아
+    fields:
+      - industry
+      - policy
+      - economy
+      - society
+      - global
+    method: rss
+    url: https://newsmoa.example/feed
+    enabled: true

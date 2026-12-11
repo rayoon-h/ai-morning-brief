@@ -1,0 +1,70 @@
+{
+  "24h": {
+    "candidateArticles": 6,
+    "issues": 2,
+    "excludedSingle": 0,
+    "removedTooFewFacts": 0,
+    "claims": 8,
+    "passed": 7,
+    "rejected": 1,
+    "byCategory": {
+      "근거 없음": 1,
+      "단일 보도": 0,
+      "충돌": 0,
+      "원문 확인 불가": 0
+    },
+    "byReason": {
+      "legal_stage_mismatch": 1
+    }
+  },
+  "week": {
+    "candidateArticles": 43,
+    "issues": 14,
+    "excludedSingle": 3,
+    "removedTooFewFacts": 1,
+    "claims": 52,
+    "passed": 41,
+    "rejected": 11,
+    "byCategory": {
+      "근거 없음": 6,
+      "단일 보도": 1,
+      "충돌": 3,
+      "원문 확인 불가": 1
+    },
+    "byReason": {
+      "value_mismatch": 1,
+      "opinion_not_fact": 2,
+      "missing_fields": 1,
+      "conflict": 3,
+      "legal_stage_mismatch": 1,
+      "span_not_found": 1,
+      "unverifiable": 1,
+      "insufficient_support": 1
+    }
+  },
+  "month": {
+    "candidateArticles": 47,
+    "issues": 16,
+    "excludedSingle": 3,
+    "removedTooFewFacts": 1,
+    "claims": 58,
+    "passed": 47,
+    "rejected": 11,
+    "byCategory": {
+      "근거 없음": 6,
+      "단일 보도": 1,
+      "충돌": 3,
+      "원문 확인 불가": 1
+    },
+    "byReason": {
+      "value_mismatch": 1,
+      "opinion_not_fact": 2,
+      "missing_fields": 1,
+      "conflict": 3,
+      "legal_stage_mismatch": 1,
+      "span_not_found": 1,
+      "unverifiable": 1,
+      "insufficient_support": 1
+    }
+  }
+}

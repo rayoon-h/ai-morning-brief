@@ -1,0 +1,49 @@
+# 출처 레지스트리 (FR-01). 여기 등록한 출처만 근거로 쓴다.
+# tier: T1 공식 발표(단독 근거) / T2 경제·테크 매체(독립 2곳 이상이면 근거) / T3 커뮤니티(화제성 점수에만)
+# ⚠ 주소는 첫 실행 때 확인이 필요하다. 3회 연속 실패하면 '점검 필요'로 표시된다 (FR-05).
+# ai_filter: true 인 일반 피드는 제목·요약에 AI 관련 표현이 있는 기사만 받는다 (src/core/scope.ts).
+# enabled: false 인 항목은 API 키나 전용 어댑터가 준비되면 켠다.
+sources:
+  # ── T1 공식 발표 ─────────────────────────────
+  - { id: openai-news, name: OpenAI News, tier: T1, publisher: OpenAI, fields: [industry], method: rss, url: "https://openai.com/news/rss.xml" }
+  - { id: google-ai-blog, name: Google AI Blog, tier: T1, publisher: Google, fields: [industry], method: rss, url: "https://blog.google/technology/ai/rss/" }
+  - { id: deepmind-blog, name: Google DeepMind Blog, tier: T1, publisher: Google, fields: [industry], method: rss, url: "https://deepmind.google/blog/rss.xml" }
+  - { id: microsoft-blog, name: Microsoft On the Issues, tier: T1, publisher: Microsoft, fields: [industry, policy], method: rss, url: "https://blogs.microsoft.com/feed/", ai_filter: true }
+  - { id: nvidia-blog, name: NVIDIA Blog, tier: T1, publisher: NVIDIA, fields: [industry], method: rss, url: "https://blogs.nvidia.com/feed/", ai_filter: true }
+  - { id: meta-newsroom, name: Meta Newsroom, tier: T1, publisher: Meta, fields: [industry], method: rss, url: "https://about.fb.com/news/feed/", ai_filter: true }
+  - { id: aws-ml-blog, name: AWS Machine Learning Blog, tier: T1, publisher: Amazon, fields: [industry], method: rss, url: "https://aws.amazon.com/blogs/machine-learning/feed/" }
+  - { id: hf-blog, name: Hugging Face Blog, tier: T1, publisher: Hugging Face, fields: [industry], method: rss, url: "https://huggingface.co/blog/feed.xml" }
+  - { id: apple-ml, name: Apple Machine Learning Research, tier: T1, publisher: Apple, fields: [industry], method: rss, url: "https://machinelearning.apple.com/rss.xml" }
+  - { id: ms-research, name: Microsoft Research Blog, tier: T1, publisher: Microsoft, fields: [industry], method: rss, url: "https://www.microsoft.com/en-us/research/feed/", ai_filter: true }
+  - { id: samsung-newsroom, name: 삼성전자 뉴스룸, tier: T1, publisher: 삼성전자, fields: [industry], method: rss, url: "https://news.samsung.com/kr/feed", ai_filter: true }
+  - { id: europarl-press, name: European Parliament Press, tier: T1, publisher: European Parliament, fields: [policy, global], method: rss, url: "https://www.europarl.europa.eu/rss/doc/press-releases/en.xml", ai_filter: true }
+  - { id: msit-press, name: 과학기술정보통신부 보도자료, tier: T1, publisher: 과학기술정보통신부, fields: [policy, society], method: list_page, url: "https://www.msit.go.kr/bbs/list.do?sCode=user&mPid=208&mId=307", enabled: false }
+  - { id: assembly-bills, name: 국회 의안정보, tier: T1, publisher: 국회, fields: [policy], method: api, url: "https://open.assembly.go.kr/portal/openapi/nzmimeepazxkubdpn", enabled: false }
+  - { id: dart, name: DART 전자공시, tier: T1, publisher: 금융감독원, fields: [economy], method: api, url: "https://opendart.fss.or.kr/api/list.json", enabled: false }
+  - { id: ecos, name: 한국은행 ECOS, tier: T1, publisher: 한국은행, fields: [economy], method: api, url: "https://ecos.bok.or.kr/api/", enabled: false }
+  # ── T2 경제·테크 매체 ────────────────────────
+  - { id: techcrunch-ai, name: TechCrunch, tier: T2, publisher: TechCrunch, fields: [industry, economy], method: rss, url: "https://techcrunch.com/category/artificial-intelligence/feed/" }
+  - { id: verge-ai, name: The Verge, tier: T2, publisher: Vox Media, fields: [industry, policy], method: rss, url: "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml" }
+  - { id: venturebeat-ai, name: VentureBeat, tier: T2, publisher: VentureBeat, fields: [industry, economy], method: rss, url: "https://venturebeat.com/category/ai/feed/" }
+  - { id: mit-tr, name: MIT Technology Review, tier: T2, publisher: MIT Technology Review, fields: [industry, policy, society], method: rss, url: "https://www.technologyreview.com/feed/", ai_filter: true }
+  - { id: arstechnica, name: Ars Technica, tier: T2, publisher: Conde Nast, fields: [industry, policy], method: rss, url: "https://feeds.arstechnica.com/arstechnica/index", ai_filter: true }
+  - { id: wired-ai, name: WIRED, tier: T2, publisher: Conde Nast, fields: [industry, society], method: rss, url: "https://www.wired.com/feed/tag/ai/latest/rss" }
+  - { id: cnbc-tech, name: CNBC Technology, tier: T2, publisher: CNBC, fields: [economy, industry], method: rss, url: "https://www.cnbc.com/id/19854910/device/rss/rss.html", ai_filter: true }
+  - { id: guardian-ai, name: The Guardian AI, tier: T2, publisher: Guardian Media Group, fields: [policy, society, global], method: rss, url: "https://www.theguardian.com/technology/artificialintelligence/rss" }
+  - { id: bbc-tech, name: BBC Technology, tier: T2, publisher: BBC, fields: [global, society], method: rss, url: "https://feeds.bbci.co.uk/news/technology/rss.xml", ai_filter: true }
+  - { id: aitimes, name: AI타임스, tier: T2, publisher: AI타임스, fields: [industry, policy], method: rss, url: "https://www.aitimes.com/rss/allArticle.xml" }
+  - { id: etnews, name: 전자신문, tier: T2, publisher: 전자신문, fields: [industry, policy], method: rss, url: "https://rss.etnews.com/Section901.xml", ai_filter: true }
+  - { id: hankyung-it, name: 한국경제 IT, tier: T2, publisher: 한국경제신문, fields: [economy, industry], method: rss, url: "https://www.hankyung.com/feed/it", ai_filter: true }
+  - { id: zdnet-kr, name: ZDNet Korea, tier: T2, publisher: ZDNet Korea, fields: [industry], method: rss, url: "https://feeds.feedburner.com/zdkorea", ai_filter: true }
+  - { id: yonhap-it, name: 연합뉴스 IT·과학, tier: T2, publisher: 연합뉴스, fields: [industry, policy, global], method: rss, url: "https://www.yna.co.kr/rss/it.xml", ai_filter: true }
+  - { id: ieee-spectrum-ai, name: IEEE Spectrum AI, tier: T2, publisher: IEEE, fields: [industry, society], method: rss, url: "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss" }
+  - { id: register-ai, name: The Register AI/ML, tier: T2, publisher: Situation Publishing, fields: [industry, policy], method: rss, url: "https://www.theregister.com/software/ai_ml/headlines.atom" }
+  - { id: mk-it, name: 매일경제 IT, tier: T2, publisher: 매일경제신문, fields: [economy, industry], method: rss, url: "https://www.mk.co.kr/rss/50300009/", ai_filter: true }
+  - { id: sedaily-it, name: 서울경제 IT, tier: T2, publisher: 서울경제신문, fields: [economy, industry], method: rss, url: "https://www.sedaily.com/rss/it", ai_filter: true }
+  - { id: bloter, name: 블로터, tier: T2, publisher: 블로터앤미디어, fields: [industry, society], method: rss, url: "https://www.bloter.net/rss/allArticle.xml", ai_filter: true }
+  - { id: digitaltoday, name: 디지털투데이, tier: T2, publisher: 디지털투데이, fields: [industry, economy], method: rss, url: "https://www.digitaltoday.co.kr/rss/allArticle.xml", ai_filter: true }
+  # ── T3 커뮤니티 (근거로 쓰지 않는다) ─────────
+  - { id: hn, name: Hacker News, tier: T3, publisher: Y Combinator, fields: [industry, policy, economy, global, society], method: rss, url: "https://hnrss.org/newest?q=AI&points=100" }
+  - { id: reddit-ml, name: Reddit r/MachineLearning, tier: T3, publisher: Reddit, fields: [industry], method: rss, url: "https://www.reddit.com/r/MachineLearning/top/.rss?t=day" }
+  - { id: geeknews, name: GeekNews, tier: T3, publisher: GeekNews, fields: [industry, society], method: rss, url: "https://news.hada.io/rss/news", ai_filter: true }
+  - { id: lobsters-ai, name: Lobsters (ai), tier: T3, publisher: Lobsters, fields: [industry], method: rss, url: "https://lobste.rs/t/ai.rss" }

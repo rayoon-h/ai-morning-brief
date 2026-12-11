@@ -1,0 +1,716 @@
+[
+  {
+    "id": "i01a",
+    "sourceId": "nova-blog",
+    "title": "노바AI, AI 안전법 제정 제안서 공개",
+    "url": "https://nova-ai.example/2026/12/05/i01a",
+    "publishedAt": "2026-12-05T00:00:00.000Z",
+    "eventDate": "2026-12-05",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "body": "노바AI가 12월 5일 AI 안전 정책 제안서를 공개했다. 노바AI는 2027년 상반기까지 AI 안전법을 제정해야 한다고 요구했다. 노바AI는 위험한 모델의 출시를 멈출 수 있는 권한을 법에 넣자고 제안했다. 제안서에는 독립 평가기관 3곳이 고위험 모델을 사전 심사하는 방안이 담겼다. 회사는 제안서 전문을 블로그에 실었다.",
+    "bodyHash": "4ecb56f87cd2e1b959da08aed4a1ac8b596a90764a6e7887676c6ad61c5dfc40",
+    "access": "ok",
+    "fields": [
+      "policy"
+    ]
+  },
+  {
+    "id": "i01b",
+    "sourceId": "techdaily",
+    "title": "노바AI \"AI 안전법, 2027년 상반기까지 만들어야\"",
+    "url": "https://techdaily.example/2026/12/05/i01b",
+    "publishedAt": "2026-12-05T00:00:00.000Z",
+    "eventDate": "2026-12-05",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "body": "테크데일리 취재 결과 업계는 이번 제안을 규제 논의의 분수령으로 보고 있다. 노바AI는 2027년 상반기까지 AI 안전법을 제정해야 한다고 요구했다. 노바AI는 위험한 모델의 출시를 멈출 수 있는 권한을 법에 넣자고 제안했다. 국내 개발사들은 아직 공식 입장을 내지 않았다. 정치권에서도 관련 입법 논의가 이어질 것으로 보인다.",
+    "bodyHash": "c17dc3643d957b275173754ae22aac706f8c27821b521fba3faccb868cd2b71a",
+    "access": "ok",
+    "fields": [
+      "policy"
+    ]
+  },
+  {
+    "id": "i01c",
+    "sourceId": "hanbit-econ",
+    "title": "AI 기업이 먼저 \"규제해 달라\"…노바AI 안전법 요구",
+    "url": "https://hanbit-econ.example/2026/12/06/i01c",
+    "publishedAt": "2026-12-06T00:00:00.000Z",
+    "eventDate": "2026-12-05",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "body": "선두 AI 기업이 스스로 규제를 요청하는 것은 이례적이라는 평가가 나온다. 노바AI는 2027년 상반기까지 AI 안전법을 제정해야 한다고 요구했다. 제안서에는 독립 평가기관 3곳이 고위험 모델을 사전 심사하는 방안이 담겼다. 경제계 일각에서는 신규 사업자의 진입 장벽이 높아질 수 있다는 우려도 제기했다.",
+    "bodyHash": "059929a99d8ab517eb21aeddd541e856e47b078d21830100d86cc4216cd25f70",
+    "access": "ok",
+    "fields": [
+      "policy"
+    ]
+  },
+  {
+    "id": "i01d",
+    "sourceId": "gtr",
+    "title": "Nova AI calls for an AI safety act by the first half of 2027",
+    "url": "https://globaltechreview.example/2026/12/05/i01d",
+    "publishedAt": "2026-12-05T00:00:00.000Z",
+    "eventDate": "2026-12-05",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "body": "Nova AI published a policy proposal on December 5. Nova AI said lawmakers should pass an AI safety act by the first half of 2027. The proposal would let regulators halt the release of dangerous models. Rivals have not yet responded to the proposal.",
+    "bodyHash": "a100957109e41dcd3220b0ac89c3651f6c5975fade3db8371873d723fbda903c",
+    "access": "ok",
+    "fields": [
+      "policy",
+      "global"
+    ]
+  },
+  {
+    "id": "i01e",
+    "sourceId": "devboard",
+    "title": "노바AI 안전법 제안서 읽어보신 분?",
+    "url": "https://devboard.example/2026/12/05/i01e",
+    "publishedAt": "2026-12-05T00:00:00.000Z",
+    "eventDate": "2026-12-05",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "body": "노바AI 안전법 제안서에 2027년 상반기까지 제정하자는 내용이 있네요. 위험한 모델 출시를 멈추는 권한이 핵심 같습니다.",
+    "bodyHash": "0db3f3084b19b5dbb86d3b009f7f1e4de14df174b84cc03a1dba987a4fa0ce28",
+    "access": "ok",
+    "fields": [
+      "policy"
+    ]
+  },
+  {
+    "id": "i01f",
+    "sourceId": "agora",
+    "title": "노바AI가 AI 안전법을 요구한 이유",
+    "url": "https://agora.example/2026/12/06/i01f",
+    "publishedAt": "2026-12-06T00:00:00.000Z",
+    "eventDate": "2026-12-06",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "body": "노바AI가 AI 안전법 제정을 요구한 배경을 토론해 봅시다. 2027년 상반기라는 시한이 현실적인지 궁금합니다.",
+    "bodyHash": "971cf2e272ac13abd0873c63f1775fe27446d4fbcb03d73e407430d024e1744a",
+    "access": "ok",
+    "fields": [
+      "policy"
+    ]
+  },
+  {
+    "id": "i02a",
+    "sourceId": "helix-news",
+    "title": "헬릭스소프트, 에이전트 표준 공동 서약 참여",
+    "url": "https://helixsoft.example/2026/12/04/i02a",
+    "publishedAt": "2026-12-04T00:00:00.000Z",
+    "eventDate": "2026-12-04",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "body": "헬릭스소프트는 12월 4일 에이전트 표준 서약 사실을 발표했다. 노바AI, 큐브릭스, 헬릭스소프트, 오르빗 4개사는 에이전트끼리 맥락을 주고받는 공통 규격을 함께 만들기로 서약했다. 헬릭스소프트는 표준 초안을 2026년 3월에 공개할 계획이라고 밝혔다. 참여 기업은 표준 운영을 맡을 비영리 재단을 세우기로 했다.",
+    "bodyHash": "e3861ff27db4b93ef5b43b97134820d5963adbbf647ff4e84c0424b55df99f3e",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "i02b",
+    "sourceId": "cubrix-news",
+    "title": "큐브릭스, 에이전트 상호운용 표준 서약",
+    "url": "https://cubrix.example/2026/12/04/i02b",
+    "publishedAt": "2026-12-04T00:00:00.000Z",
+    "eventDate": "2026-12-04",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "body": "큐브릭스는 하드웨어 기업으로는 처음으로 서약에 이름을 올렸다. 노바AI, 큐브릭스, 헬릭스소프트, 오르빗 4개사는 에이전트끼리 맥락을 주고받는 공통 규격을 함께 만들기로 서약했다. 참여 기업은 표준 운영을 맡을 비영리 재단을 세우기로 했다.",
+    "bodyHash": "f04782b3f272a33a3305170bb0881dcdcb46f529509470808d9b06d631834870",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "i02c",
+    "sourceId": "techdaily",
+    "title": "에이전트 표준 연합 출범…노바AI·큐브릭스·헬릭스소프트·오르빗",
+    "url": "https://techdaily.example/2026/12/04/i02c",
+    "publishedAt": "2026-12-04T00:00:00.000Z",
+    "eventDate": "2026-12-04",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "body": "에이전트 시장의 주도권 경쟁이 표준 경쟁으로 번지고 있다. 노바AI, 큐브릭스, 헬릭스소프트, 오르빗 4개사는 에이전트끼리 맥락을 주고받는 공통 규격을 함께 만들기로 서약했다. 업계는 다른 플랫폼 기업의 합류 여부를 주시하고 있다.",
+    "bodyHash": "2a6382feb3ccbb48b1bdb8571be9673ff3c409ec6d7b17efffc7e33e95c37743",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "i02d",
+    "sourceId": "asiabiz",
+    "title": "4개 AI 기업, 에이전트 표준 공동 서약",
+    "url": "https://asiabiz.example/2026/12/05/i02d",
+    "publishedAt": "2026-12-05T00:00:00.000Z",
+    "eventDate": "2026-12-04",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "body": "아시아 시장 기업들도 이번 에이전트 표준을 따를지 관심이 모인다. 노바AI, 큐브릭스, 헬릭스소프트, 오르빗 4개사는 에이전트끼리 맥락을 주고받는 공통 규격을 함께 만들기로 서약했다. 헬릭스소프트는 표준 초안을 2026년 3월에 공개할 계획이라고 밝혔다.",
+    "bodyHash": "fcca26b100fed13a7c96cbe30c6a4e1c6e120e0e35e7fc6df288f7f536eb4189",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "i02e",
+    "sourceId": "devboard",
+    "title": "에이전트 표준 서약, 개발자 입장에선 반가운 소식",
+    "url": "https://devboard.example/2026/12/04/i02e",
+    "publishedAt": "2026-12-04T00:00:00.000Z",
+    "eventDate": "2026-12-04",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "body": "노바AI, 큐브릭스, 헬릭스소프트, 오르빗이 에이전트 표준을 함께 만든다니 기대됩니다.",
+    "bodyHash": "6e8bb4abf63150089967c4daacb88e63dcb99ca500b73527f4cdcf9b6fdb7c90",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "i02f",
+    "sourceId": "agora",
+    "title": "에이전트 표준 서약의 승자는?",
+    "url": "https://agora.example/2026/12/05/i02f",
+    "publishedAt": "2026-12-05T00:00:00.000Z",
+    "eventDate": "2026-12-05",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "body": "노바AI, 큐브릭스, 헬릭스소프트, 오르빗의 에이전트 표준 서약, 누가 이득일까요.",
+    "bodyHash": "627cf4d8e80d41f75b1ae96e36be72cfb9e27312fe5c162154ce79a75f9750f6",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "i03a",
+    "sourceId": "techdaily",
+    "title": "오르빗, 개인 에이전트 루나 유럽 출시",
+    "url": "https://techdaily.example/2026/12/06/i03a",
+    "publishedAt": "2026-12-06T00:00:00.000Z",
+    "eventDate": "2026-12-06",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "body": "오르빗이 첫 해외 진출 지역으로 유럽을 골랐다. 오르빗은 개인 에이전트 루나를 유럽 12개국에 출시했다. 루나는 여행 예약, 환불 요청, 서류 작성을 대신 처리한다. 회사는 한국 출시 일정은 밝히지 않았다.",
+    "bodyHash": "a0e69096bd1c02982345bbef2f6923cf580bc3793c4fd917601e6041398961e6",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "global"
+    ]
+  },
+  {
+    "id": "i03b",
+    "sourceId": "hanbit-econ",
+    "title": "개인 비서 에이전트 시장 열린다…오르빗 루나 유럽 12개국 출시",
+    "url": "https://hanbit-econ.example/2026/12/07/i03b",
+    "publishedAt": "2026-12-07T00:00:00.000Z",
+    "eventDate": "2026-12-06",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "body": "소비자용 에이전트가 본격적인 상용화 단계에 들어섰다는 분석이 나온다. 오르빗은 개인 에이전트 루나를 유럽 12개국에 출시했다. 루나는 여행 예약, 환불 요청, 서류 작성을 대신 처리한다. 유럽의 개인정보 규제를 어떻게 통과했는지도 관심사다.",
+    "bodyHash": "06e3613c1aba4286cb4169670e4203c1f4c31a0344ef377f4e0f9f84c6c7988b",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "i03c",
+    "sourceId": "gtr",
+    "title": "Orbit launches its Luna personal agent across Europe",
+    "url": "https://globaltechreview.example/2026/12/06/i03c",
+    "publishedAt": "2026-12-06T00:00:00.000Z",
+    "eventDate": "2026-12-06",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "body": "Orbit launched its Luna personal agent in 12 European countries on December 6. Luna can book travel, request refunds and fill out forms for users. Pricing details were not disclosed.",
+    "bodyHash": "b14d5e6a6abbdbc0ffd13eee9baf85c0749effba156aaf383532736d08f678bd",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "global"
+    ]
+  },
+  {
+    "id": "i03d",
+    "sourceId": "devboard",
+    "title": "오르빗 루나 유럽 출시, 써 보신 분",
+    "url": "https://devboard.example/2026/12/06/i03d",
+    "publishedAt": "2026-12-06T00:00:00.000Z",
+    "eventDate": "2026-12-06",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "body": "오르빗 루나가 유럽 12개국에 출시됐네요. 환불 요청 대행이 꽤 편하다고 합니다.",
+    "bodyHash": "ff8ca050ef70d4ac4c51eda41caadf909cd10121efbcca7d58007acadef1fc94",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "i03e",
+    "sourceId": "agora",
+    "title": "루나 같은 개인 에이전트가 앱을 대체할까",
+    "url": "https://agora.example/2026/12/07/i03e",
+    "publishedAt": "2026-12-07T00:00:00.000Z",
+    "eventDate": "2026-12-07",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "body": "오르빗 루나의 유럽 출시를 보며 개인 에이전트가 앱을 대체할지 이야기해 봅시다.",
+    "bodyHash": "9859c67c80616171759d0fae74ec5b221dc2ffe14564e15376dea315d6a7b12e",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "i03f",
+    "sourceId": "newsmoa",
+    "title": "[모음] 오르빗 루나 유럽 출시 관련 기사",
+    "url": "https://newsmoa.example/2026/12/06/i03f",
+    "publishedAt": "2026-12-06T00:00:00.000Z",
+    "eventDate": "2026-12-06",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "body": "오르빗 루나 유럽 12개국 출시 관련 기사를 모았습니다.",
+    "bodyHash": "af4928b0db136a513684393081657679995f9e2aace813ad5ef0f163acb7b47b",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "i04a",
+    "sourceId": "hanbit-econ",
+    "title": "\"11월 감원의 28%는 AI 때문\"…워크트렌드 조사",
+    "url": "https://hanbit-econ.example/2026/12/03/i04a",
+    "publishedAt": "2026-12-03T00:00:00.000Z",
+    "eventDate": "2026-12-03",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "body": "고용시장에서 AI 도입이 감원 사유로 등장하는 일이 늘고 있다. 워크트렌드가 11월 4일부터 22일까지 인사 담당자 1,200명을 조사한 결과, 11월 감원의 28%가 AI 도입을 사유로 들었다. 응답자의 59%는 AI 사유가 과장됐다고 답했다.",
+    "bodyHash": "1cec9c524b17123e6c0a3447293fdb95096857fa47519f19757ed45ebbf881d9",
+    "access": "ok",
+    "fields": [
+      "society"
+    ]
+  },
+  {
+    "id": "i04b",
+    "sourceId": "asiabiz",
+    "title": "감원 사유 넷 중 하나 이상이 AI…인사 담당자 59% \"과장됐다\"",
+    "url": "https://asiabiz.example/2026/12/04/i04b",
+    "publishedAt": "2026-12-04T00:00:00.000Z",
+    "eventDate": "2026-12-03",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "body": "기업들이 AI를 감원 명분으로 쓰고 있다는 지적이 나온다. 워크트렌드 조사에서 11월 감원의 28%가 AI 도입을 사유로 들었다. 응답자의 59%는 AI 사유가 과장됐다고 답했다. 조사는 인사 담당자 1,200명을 대상으로 했다.",
+    "bodyHash": "0de2bc61216b7b88e01ea46fab2a900401b41fb8369ce38a0370e7034c0b5640",
+    "access": "ok",
+    "fields": [
+      "society"
+    ]
+  },
+  {
+    "id": "i04c",
+    "sourceId": "marketwatch-kr",
+    "title": "AI 감원 28%…고용시장 영향 커진다",
+    "url": "https://marketwatch-kr.example/2026/12/03/i04c",
+    "publishedAt": "2026-12-03T00:00:00.000Z",
+    "eventDate": "2026-12-03",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "body": "AI 감원이 실물 고용 지표에도 반영되기 시작했다. 워크트렌드 집계에서 11월 감원의 28%가 AI 도입을 사유로 든 것으로 나타났다. 증권가에서는 인건비 절감 효과가 내년 실적에 반영될 것으로 본다.",
+    "bodyHash": "c11b2790162a73433c3de6ffab5045ccd543fb4b14d905f7004a678680f997c5",
+    "access": "ok",
+    "fields": [
+      "society",
+      "economy"
+    ]
+  },
+  {
+    "id": "i05a",
+    "sourceId": "hanbit-econ",
+    "title": "업무 에이전트 아틀라스 랩스, 기업가치 20억 달러",
+    "url": "https://hanbit-econ.example/2026/12/07/i05a",
+    "publishedAt": "2026-12-07T00:00:00.000Z",
+    "eventDate": "2026-12-07",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "body": "에이전트 스타트업으로 돈이 몰리고 있다. 아틀라스 랩스는 12월 7일 시리즈 C 투자를 마무리하며 기업가치 20억 달러를 인정받았다. 이번 라운드에서 아틀라스 랩스는 3억 달러를 조달했다. 투자는 그린필드벤처스가 주도했다.",
+    "bodyHash": "84071fe2d7466ca0be51603da20f2ce5a903a21ced0f8d6bdac884a2012fd4bd",
+    "access": "ok",
+    "fields": [
+      "economy"
+    ]
+  },
+  {
+    "id": "i05b",
+    "sourceId": "gtr",
+    "title": "Atlas Labs hits $2 billion valuation",
+    "url": "https://globaltechreview.example/2026/12/07/i05b",
+    "publishedAt": "2026-12-07T00:00:00.000Z",
+    "eventDate": "2026-12-07",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "body": "Atlas Labs closed its Series C on December 7 at a $2 billion valuation. Atlas Labs raised $300 million in the round. Greenfield Ventures led the investment in Atlas Labs. The company sells agents that automate back-office work.",
+    "bodyHash": "366706aa5f34a4d0170d3cf619684b05a2a2c1c992e34e39f5302469c181a79b",
+    "access": "ok",
+    "fields": [
+      "economy",
+      "global"
+    ]
+  },
+  {
+    "id": "i05c",
+    "sourceId": "marketwatch-kr",
+    "title": "아틀라스 랩스 시리즈 C, 3억5000만 달러 조달",
+    "url": "https://marketwatch-kr.example/2026/12/08/i05c",
+    "publishedAt": "2026-12-08T00:00:00.000Z",
+    "eventDate": "2026-12-07",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "body": "아틀라스 랩스가 그린필드벤처스가 주도한 시리즈 C 투자 유치에 성공했다. 아틀라스 랩스는 이번 시리즈 C에서 3억5000만 달러를 조달했다. 업계는 에이전트 투자 열기가 내년에도 이어질 것으로 본다.",
+    "bodyHash": "8c11edcca1f06f5c7624cbc942b9ba848a4f4def0fdcf459737d23226bb57f84",
+    "access": "ok",
+    "fields": [
+      "economy"
+    ]
+  },
+  {
+    "id": "i06a",
+    "sourceId": "assembly-bill",
+    "title": "인공지능 기본법 일부개정법률안(의안번호 2126001) 위원회 심사",
+    "url": "https://likms.assembly.example/2026/12/08/i06a",
+    "publishedAt": "2026-12-08T00:00:00.000Z",
+    "eventDate": "2026-12-08",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "body": "인공지능 기본법 일부개정법률안(의안번호 2126001)은 12월 8일 과학기술정보방송통신위원회 심사에 들어갔다. 개정안은 고영향 AI 사업자의 영향평가 의무를 담고 있다.",
+    "bodyHash": "cb35ba304969d6111ccf206d5958dc7ad42911955796b04e4936a61d977b6288",
+    "access": "ok",
+    "fields": [
+      "policy"
+    ]
+  },
+  {
+    "id": "i06b",
+    "sourceId": "gov-digital",
+    "title": "디지털혁신부, AI 기본법 개정안 영향평가 시행 계획 제출",
+    "url": "https://digital.gov.example/2026/12/08/i06b",
+    "publishedAt": "2026-12-08T00:00:00.000Z",
+    "eventDate": "2026-12-08",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "body": "디지털혁신부는 인공지능 기본법 일부개정법률안(의안번호 2126001) 심사에 맞춰 시행 계획을 국회에 제출했다. 디지털혁신부는 고영향 AI 영향평가 의무를 2027년 1월부터 적용하는 방안을 함께 제출했다.",
+    "bodyHash": "8b05410b48aa4407d9ea5dccfc2093b393aca7d265942b9a89fdd77369c9bd8c",
+    "access": "ok",
+    "fields": [
+      "policy"
+    ]
+  },
+  {
+    "id": "i06c",
+    "sourceId": "techdaily",
+    "title": "AI 기본법 개정안 국회 통과",
+    "url": "https://techdaily.example/2026/12/08/i06c",
+    "publishedAt": "2026-12-08T00:00:00.000Z",
+    "eventDate": "2026-12-08",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "body": "AI 기본법 개정안이 국회 문턱을 넘었다는 소식에 업계가 술렁였다. 인공지능 기본법 일부개정법률안(의안번호 2126001)이 본회의를 통과했다. 고영향 AI 사업자는 영향평가를 받아야 한다.",
+    "bodyHash": "b4be1744a3abdff096d666b83d23c1976b9fe435ed3fd59b8623dd4d0d87f751",
+    "access": "ok",
+    "fields": [
+      "policy"
+    ]
+  },
+  {
+    "id": "i07a",
+    "sourceId": "cubrix-news",
+    "title": "큐브릭스, 차세대 AI 칩 C9 공개",
+    "url": "https://cubrix.example/2026/12/08/i07a",
+    "publishedAt": "2026-12-08T00:00:00.000Z",
+    "eventDate": "2026-12-08",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "body": "큐브릭스는 12월 8일 차세대 AI 칩 C9을 공개했다. 큐브릭스는 C9이 이전 세대보다 전력 효율이 40% 높다고 밝혔다. 큐브릭스는 C9 양산을 2027년 2분기에 시작할 계획이라고 밝혔다.",
+    "bodyHash": "5edc22c549bf00688da1d147aee414f43a973a0786906cb418ae1e92d551ce12",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "i07b",
+    "sourceId": "techdaily",
+    "title": "큐브릭스 C9 공개…\"전력 효율 40% 개선\"",
+    "url": "https://techdaily.example/2026/12/08/i07b",
+    "publishedAt": "2026-12-08T00:00:00.000Z",
+    "eventDate": "2026-12-08",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "body": "AI 칩 경쟁이 전력 효율 싸움으로 옮겨가고 있다. 큐브릭스는 12월 8일 차세대 AI 칩 C9을 공개했다. 회사 측 수치로는 전력 효율이 40% 높다.",
+    "bodyHash": "d145c890a307ecbb37629e680958f8d9d261056c0860f429ad90e38ba3a8c547",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "i07c",
+    "sourceId": "devboard",
+    "title": "큐브릭스 C9 스펙 정리",
+    "url": "https://devboard.example/2026/12/08/i07c",
+    "publishedAt": "2026-12-08T00:00:00.000Z",
+    "eventDate": "2026-12-08",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "body": "큐브릭스 C9 차세대 AI 칩, 전력 효율 40% 개선이라는데 독립 벤치마크를 기다려 봐야겠네요.",
+    "bodyHash": "047760125b2facc3cabb6c3ee0633827ad87daf90f51694922f7e6923c13d0b7",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "i08a",
+    "sourceId": "newshub",
+    "title": "아시아 5개국, AI 인재 교류 협정 논의",
+    "url": "https://newshub.example/2026/12/05/i08a",
+    "publishedAt": "2026-12-05T00:00:00.000Z",
+    "eventDate": "2026-12-05",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "body": "아시아 5개국 정부 대표가 AI 인재 교류 협정을 논의하기 위해 모였다. 협정이 맺어지면 AI 연구자의 비자 발급 기간이 줄어든다. (한빛통신)",
+    "bodyHash": "417260e7bd7720353aeb551ae9a6d1916a30c28b1aa5240553d51c807457ee63",
+    "access": "ok",
+    "wireCredit": "한빛통신",
+    "fields": [
+      "global"
+    ]
+  },
+  {
+    "id": "i08b",
+    "sourceId": "koreapost",
+    "title": "아시아 5개국 AI 인재 협정 추진",
+    "url": "https://koreapost.example/2026/12/05/i08b",
+    "publishedAt": "2026-12-05T00:00:00.000Z",
+    "eventDate": "2026-12-05",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "body": "아시아 5개국 정부 대표가 AI 인재 교류 협정을 논의하기 위해 모였다. 협정이 맺어지면 AI 연구자의 비자 발급 기간이 줄어든다. (한빛통신)",
+    "bodyHash": "417260e7bd7720353aeb551ae9a6d1916a30c28b1aa5240553d51c807457ee63",
+    "access": "ok",
+    "wireCredit": "한빛통신",
+    "fields": [
+      "global"
+    ]
+  },
+  {
+    "id": "i08c",
+    "sourceId": "dailyon",
+    "title": "5개국 AI 인재 교류 협정 논의 착수",
+    "url": "https://dailyon.example/2026/12/05/i08c",
+    "publishedAt": "2026-12-05T00:00:00.000Z",
+    "eventDate": "2026-12-05",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "body": "아시아 5개국 정부 대표가 AI 인재 교류 협정을 논의하기 위해 모였다. 협정이 맺어지면 AI 연구자의 비자 발급 기간이 줄어든다. (한빛통신)",
+    "bodyHash": "417260e7bd7720353aeb551ae9a6d1916a30c28b1aa5240553d51c807457ee63",
+    "access": "ok",
+    "wireCredit": "한빛통신",
+    "fields": [
+      "global"
+    ]
+  },
+  {
+    "id": "i09a",
+    "sourceId": "datajournal",
+    "title": "미리내전자, AI 데이터센터 사업 매각 검토",
+    "url": "https://datajournal.example/2026/12/06/i09a",
+    "publishedAt": "2026-12-06T00:00:00.000Z",
+    "eventDate": "2026-12-06",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "body": "미리내전자가 AI 데이터센터 사업 매각을 검토하는 것으로 알려졌다. 회사는 공식 입장을 내지 않았다.",
+    "bodyHash": "2cde91e92da8dfea94ac366c5e0ab3aab1a625afc515c44cc643900989bb8717",
+    "access": "ok",
+    "fields": [
+      "economy"
+    ]
+  },
+  {
+    "id": "i10a",
+    "sourceId": "asiabiz",
+    "title": "헬릭스소프트, 사내 코딩 도구 AI로 전면 교체",
+    "url": "https://asiabiz.example/2026/12/02/i10a",
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "eventDate": "2026-12-02",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "body": "헬릭스소프트가 사내 개발 도구를 AI 기반으로 전면 교체했다. 개발자 생산성이 크게 올랐다고 회사 관계자는 전했다.",
+    "bodyHash": "82d4920f83e25765fe72e7359a98676dee84cbbfd1603bdd1329d2567ed71ecc",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "i11a",
+    "sourceId": "gov-digital",
+    "title": "디지털혁신부, AI 학습데이터 저작권 가이드라인 발표",
+    "url": "https://digital.gov.example/2026/11/20/i11a",
+    "publishedAt": "2026-11-20T00:00:00.000Z",
+    "eventDate": "2026-11-20",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "body": "디지털혁신부는 11월 20일 AI 학습데이터 저작권 가이드라인을 발표했다. 가이드라인은 학습에 쓴 데이터의 출처를 공개하도록 권고한다. 디지털혁신부는 가이드라인을 2027년 상반기에 법제화할지 검토한다고 밝혔다.",
+    "bodyHash": "c94f8fa0767b5fd9c98ca20e51c62fe817a4f16ad18529f6b1b6d61d77fada52",
+    "access": "ok",
+    "fields": [
+      "policy"
+    ]
+  },
+  {
+    "id": "i11b",
+    "sourceId": "hanbit-econ",
+    "title": "저작권 가이드라인 나왔다…\"학습데이터 출처 공개 권고\"",
+    "url": "https://hanbit-econ.example/2026/11/21/i11b",
+    "publishedAt": "2026-11-21T00:00:00.000Z",
+    "eventDate": "2026-11-20",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "body": "창작자 단체는 늦었지만 환영한다는 입장을 냈다. 디지털혁신부는 11월 20일 AI 학습데이터 저작권 가이드라인을 발표했다. 가이드라인은 학습에 쓴 데이터의 출처를 공개하도록 권고한다.",
+    "bodyHash": "1c69d067d8bea79e00f12db394758eb50d12da39ae9a55fdf5b5cc56243a3a8f",
+    "access": "ok",
+    "fields": [
+      "policy"
+    ]
+  },
+  {
+    "id": "i12a",
+    "sourceId": "cubrix-news",
+    "title": "큐브릭스 3분기 실적 발표",
+    "url": "https://cubrix.example/2026/11/14/i12a",
+    "publishedAt": "2026-11-14T00:00:00.000Z",
+    "eventDate": "2026-11-14",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "body": "큐브릭스는 11월 14일 3분기 실적을 발표했다. 큐브릭스의 3분기 데이터센터 매출은 48억 달러로 집계됐다. 데이터센터 매출은 전년 같은 기간보다 62% 늘었다.",
+    "bodyHash": "91847e1b7fbe1b0301b7a31f80765b9d0d601dd15fdbb6cfa4cfa25ae2fa1f54",
+    "access": "ok",
+    "fields": [
+      "economy"
+    ]
+  },
+  {
+    "id": "i12b",
+    "sourceId": "asiabiz",
+    "title": "큐브릭스 데이터센터 매출 48억 달러…62% 증가",
+    "url": "https://asiabiz.example/2026/11/15/i12b",
+    "publishedAt": "2026-11-15T00:00:00.000Z",
+    "eventDate": "2026-11-14",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "body": "AI 칩 수요가 실적으로 확인됐다. 큐브릭스의 3분기 데이터센터 매출은 48억 달러로 집계됐다. 시장 예상치를 웃도는 수준이다.",
+    "bodyHash": "5e4e2a048520bd11971694f3aa687b79da9bd68aae7e36789d48cd4500bb5e31",
+    "access": "ok",
+    "fields": [
+      "economy"
+    ]
+  },
+  {
+    "id": "i13a",
+    "sourceId": "datajournal",
+    "title": "대학 30곳, 내년 1학기부터 AI 조교 도입",
+    "url": "https://datajournal.example/2026/12/02/i13a",
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "eventDate": "2026-12-02",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "body": "대학 강의실에도 AI가 들어온다. 전국 대학 30곳이 2027년 1학기부터 AI 조교를 도입한다. AI 조교는 과제 피드백과 질의응답을 맡는다. 교수 사회에서는 평가의 공정성을 걱정하는 목소리도 있다.",
+    "bodyHash": "8afd6b283a236d322973206dd7d5773e17f03e06d8a95134c20546b39a2b5bc9",
+    "access": "ok",
+    "fields": [
+      "society"
+    ]
+  },
+  {
+    "id": "i13b",
+    "sourceId": "hanbit-econ",
+    "title": "AI 조교 시대…대학 30곳 2027년 1학기 도입",
+    "url": "https://hanbit-econ.example/2026/12/03/i13b",
+    "publishedAt": "2026-12-03T00:00:00.000Z",
+    "eventDate": "2026-12-02",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "body": "에듀테크 업계가 대학 시장을 두고 경쟁에 나섰다. 전국 대학 30곳이 2027년 1학기부터 AI 조교를 도입한다. AI 조교는 과제 피드백과 질의응답을 맡는다.",
+    "bodyHash": "6d3d8713792308412a91a43db7fd38dbe42f27f4e7e939c563937ed85496f6be",
+    "access": "ok",
+    "fields": [
+      "society"
+    ]
+  },
+  {
+    "id": "i14a",
+    "sourceId": "nova-blog",
+    "title": "노바AI, 일본·싱가포르 데이터센터에 50억 달러 투자",
+    "url": "https://nova-ai.example/2026/12/03/i14a",
+    "publishedAt": "2026-12-03T00:00:00.000Z",
+    "eventDate": "2026-12-03",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "body": "노바AI는 아시아 고객을 위한 인프라를 늘린다. 노바AI는 일본과 싱가포르 데이터센터에 50억 달러를 투자한다고 발표했다. 두 데이터센터는 2028년에 가동을 시작한다.",
+    "bodyHash": "1d7e5a66ddd9593e6b26ea7a2c3bd4a2ca6c316c17813521608aa7f3e2342e76",
+    "access": "ok",
+    "fields": [
+      "global",
+      "economy"
+    ]
+  },
+  {
+    "id": "i14b",
+    "sourceId": "gtr",
+    "title": "Nova AI to spend $5 billion on Asian data centers",
+    "url": "https://globaltechreview.example/2026/12/03/i14b",
+    "publishedAt": "2026-12-03T00:00:00.000Z",
+    "eventDate": "2026-12-03",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "body": "Nova AI will invest $5 billion in data centers in Japan and Singapore. Both sites are scheduled to come online in 2028.",
+    "bodyHash": "be3a4e4388ac32817525da3f29b9b11dd590e1e54af3a7e3ae424736b3e2e814",
+    "access": "ok",
+    "fields": [
+      "global"
+    ]
+  },
+  {
+    "id": "i14c",
+    "sourceId": "asiabiz",
+    "title": "노바AI 아시아 데이터센터 투자 배경은",
+    "url": "https://asiabiz.example/2026/12/04/i14c",
+    "publishedAt": "2026-12-04T00:00:00.000Z",
+    "eventDate": "2026-12-03",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "body": null,
+    "bodyHash": null,
+    "access": "paywall",
+    "fields": [
+      "global"
+    ]
+  },
+  {
+    "id": "i15a",
+    "sourceId": "techdaily",
+    "title": "헬릭스소프트, 코딩 에이전트 가격 30% 인하",
+    "url": "https://techdaily.example/2026/12/05/i15a",
+    "publishedAt": "2026-12-05T00:00:00.000Z",
+    "eventDate": "2026-12-05",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "body": "코딩 에이전트 가격 경쟁이 시작됐다. 헬릭스소프트는 코딩 에이전트 요금을 30% 내렸다. 헬릭스소프트는 기업 고객 수가 2만 곳을 넘었다고 밝혔다.",
+    "bodyHash": "f416aaf44ea14dbb91568330ebc2cf454e9793ce6d0b5e9e99b4497465aa6f38",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "i15b",
+    "sourceId": "datajournal",
+    "title": "코딩 에이전트 요금 경쟁…헬릭스소프트 30% 인하",
+    "url": "https://datajournal.example/2026/12/06/i15b",
+    "publishedAt": "2026-12-06T00:00:00.000Z",
+    "eventDate": "2026-12-05",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "body": "개발 도구 시장에서 가격 인하 압박이 커지고 있다. 헬릭스소프트는 코딩 에이전트 요금을 30% 내렸다. 경쟁사들도 대응을 검토하고 있다.",
+    "bodyHash": "4ff1eb6c975578ecbb61b5232f49086e6ea45bd50cf622f755486d76ea578049",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "i16a",
+    "sourceId": "agora",
+    "title": "요즘 쓰는 프롬프트 공유합니다",
+    "url": "https://agora.example/2026/12/07/i16a",
+    "publishedAt": "2026-12-07T00:00:00.000Z",
+    "eventDate": "2026-12-07",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "body": "일상 업무에서 쓰는 프롬프트 모음을 공유합니다.",
+    "bodyHash": "e37a6e2e663501f912b4eb63526ec8e27ee301467c1e4623d127f3b6db9904a6",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  }
+]

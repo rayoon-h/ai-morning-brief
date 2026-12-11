@@ -1,0 +1,5 @@
+# 중요도 배점 (FR-09). 합계 100.
+weights: { sourceStrength: 30, independentOutlets: 20, businessRelevance: 20, novelty: 15, communityBuzz: 10, recency: 5 }
+caps: { independentOutlets: 4, businessRelevance: 4, communityBuzz: 3 }
+buzzHighAt: 2
+relevanceKeywords: [규제, 법안, 투자, 고용, 감원, 인수, 공시, regulation, legislation, investment, funding, acquisition, layoff]

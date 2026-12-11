@@ -1,0 +1,110 @@
+{
+  "endDate": "2026-12-08",
+  "collectedAt": "2026-12-08T14:40:00.000Z",
+  "entities": {
+    "노바AI": [
+      "Nova AI",
+      "NovaAI",
+      "노바 AI"
+    ],
+    "큐브릭스": [
+      "Cubrix"
+    ],
+    "헬릭스소프트": [
+      "Helix Soft",
+      "HelixSoft",
+      "헬릭스"
+    ],
+    "오르빗": [
+      "Orbit"
+    ],
+    "아틀라스 랩스": [
+      "Atlas Labs",
+      "아틀라스랩스"
+    ],
+    "미리내전자": [
+      "Mirinae Electronics",
+      "미리내"
+    ],
+    "디지털혁신부": [
+      "Ministry of Digital Innovation"
+    ],
+    "워크트렌드": [
+      "WorkTrend"
+    ],
+    "그린필드벤처스": [
+      "Greenfield Ventures"
+    ],
+    "루나": [
+      "Luna"
+    ],
+    "C9": []
+  },
+  "keywords": [
+    {
+      "label": "에이전트",
+      "aliases": [
+        "agent",
+        "에이전트"
+      ]
+    },
+    {
+      "label": "AI 안전법",
+      "aliases": [
+        "안전법",
+        "AI safety act"
+      ]
+    },
+    {
+      "label": "AI 기본법",
+      "aliases": [
+        "기본법"
+      ]
+    },
+    {
+      "label": "AI 감원",
+      "aliases": [
+        "감원",
+        "layoff"
+      ]
+    },
+    {
+      "label": "투자 유치",
+      "aliases": [
+        "투자",
+        "기업가치",
+        "valuation"
+      ]
+    },
+    {
+      "label": "AI 칩",
+      "aliases": [
+        "칩",
+        "chip"
+      ]
+    },
+    {
+      "label": "데이터센터",
+      "aliases": [
+        "data center",
+        "데이터센터"
+      ]
+    },
+    {
+      "label": "저작권",
+      "aliases": [
+        "copyright"
+      ]
+    },
+    {
+      "label": "교육",
+      "aliases": [
+        "대학",
+        "조교"
+      ]
+    }
+  ],
+  "billStages": {
+    "2126001": "위원회 심사"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "issueIds": [
+    "iss-i07a",
+    "iss-i06a"
+  ],
+  "minutes": 5,
+  "audioPath": "data/demo/audio/24h.mp3",
+  "durationSec": 88,
+  "title": "이번 24시간 AI, 산업 소식부터"
+}

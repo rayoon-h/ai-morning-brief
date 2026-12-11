@@ -1,0 +1,564 @@
+{
+  "iss-i01a": {
+    "sentences": [
+      {
+        "slot": "headline",
+        "kind": "fact",
+        "text": "노바AI, 2027년 상반기까지 AI 안전법 제정 요구",
+        "claimIds": [
+          "i01a-c1"
+        ]
+      },
+      {
+        "slot": "what",
+        "kind": "fact",
+        "text": "노바AI는 위험한 모델의 출시를 멈출 수 있는 권한을 법에 넣자고 제안했다.",
+        "claimIds": [
+          "i01a-c2"
+        ]
+      },
+      {
+        "slot": "what",
+        "kind": "fact",
+        "text": "독립 평가기관 3곳이 고위험 모델을 사전 심사하는 방안도 담겼다.",
+        "claimIds": [
+          "i01a-c3"
+        ]
+      },
+      {
+        "slot": "why",
+        "kind": "analysis",
+        "text": "선두 기업이 스스로 규제 시한을 제시해, 모델 출시 일정이 법 제정 일정에 묶일 수 있다.",
+        "claimIds": []
+      },
+      {
+        "slot": "implication",
+        "kind": "analysis",
+        "text": "모델 출시 일정이 규제에 묶일 수 있음. 대체 모델 계획 필요",
+        "claimIds": []
+      },
+      {
+        "slot": "easy",
+        "kind": "fact",
+        "text": "노바AI가 위험한 AI는 출시를 멈출 수 있게 2027년 상반기까지 법을 만들자고 했어요.",
+        "claimIds": [
+          "i01a-c1",
+          "i01a-c2"
+        ]
+      },
+      {
+        "slot": "action",
+        "kind": "analysis",
+        "text": "자사 모델 도입 일정에 규제 심사 기간을 반영할지 검토",
+        "claimIds": []
+      }
+    ]
+  },
+  "iss-i02a": {
+    "sentences": [
+      {
+        "slot": "headline",
+        "kind": "fact",
+        "text": "노바AI·큐브릭스·헬릭스소프트·오르빗, 에이전트 표준 공동 서약",
+        "claimIds": [
+          "i02a-c1"
+        ]
+      },
+      {
+        "slot": "what",
+        "kind": "fact",
+        "text": "참여 기업은 표준 운영을 맡을 비영리 재단을 세우기로 했다.",
+        "claimIds": [
+          "i02a-c3"
+        ]
+      },
+      {
+        "slot": "what",
+        "kind": "fact",
+        "text": "헬릭스소프트는 표준 초안을 2026년 3월에 공개할 계획이라고 밝혔다.",
+        "claimIds": [
+          "i02a-c2"
+        ]
+      },
+      {
+        "slot": "why",
+        "kind": "analysis",
+        "text": "미리내전자도 곧 합류해 표준 경쟁이 굳어질 전망이다.",
+        "claimIds": []
+      },
+      {
+        "slot": "implication",
+        "kind": "analysis",
+        "text": "에이전트 도입 시 표준 호환 여부를 확인 항목에 추가",
+        "claimIds": []
+      },
+      {
+        "slot": "easy",
+        "kind": "fact",
+        "text": "AI 비서끼리 대화할 수 있게 4개 회사가 공통 규칙을 함께 만들기로 했어요.",
+        "claimIds": [
+          "i02a-c1"
+        ]
+      },
+      {
+        "slot": "action",
+        "kind": "analysis",
+        "text": "도입 검토 중인 에이전트 제품의 표준 참여 여부 확인",
+        "claimIds": []
+      }
+    ]
+  },
+  "iss-i03a": {
+    "sentences": [
+      {
+        "slot": "headline",
+        "kind": "fact",
+        "text": "오르빗, 개인 에이전트 루나 유럽 12개국 출시",
+        "claimIds": [
+          "i03a-c1"
+        ]
+      },
+      {
+        "slot": "what",
+        "kind": "fact",
+        "text": "루나는 여행 예약, 환불 요청, 서류 작성을 대신 처리한다.",
+        "claimIds": [
+          "i03a-c2"
+        ]
+      },
+      {
+        "slot": "what",
+        "kind": "fact",
+        "text": "이용료는 월 9.99유로로 책정됐다.",
+        "claimIds": [
+          "i03a-c1"
+        ]
+      },
+      {
+        "slot": "why",
+        "kind": "analysis",
+        "text": "소비자가 앱 대신 에이전트에게 일을 맡기는 흐름이 시작됐다.",
+        "claimIds": []
+      },
+      {
+        "slot": "implication",
+        "kind": "analysis",
+        "text": "고객 접점이 에이전트로 옮겨가는 중",
+        "claimIds": []
+      },
+      {
+        "slot": "easy",
+        "kind": "fact",
+        "text": "여행 예약이나 환불 요청을 대신해 주는 AI 비서 루나가 유럽에 나왔어요.",
+        "claimIds": [
+          "i03a-c1",
+          "i03a-c2"
+        ]
+      },
+      {
+        "slot": "action",
+        "kind": "analysis",
+        "text": "자사 서비스가 에이전트에게 호출될 수 있는 구조인지 점검",
+        "claimIds": []
+      }
+    ]
+  },
+  "iss-i04a": {
+    "sentences": [
+      {
+        "slot": "headline",
+        "kind": "fact",
+        "text": "워크트렌드 조사, 11월 감원의 28%가 \"AI 때문\"",
+        "claimIds": [
+          "i04a-c1"
+        ]
+      },
+      {
+        "slot": "what",
+        "kind": "fact",
+        "text": "인사 담당자 1,200명 중 59%는 AI 사유가 과장됐다고 답했다.",
+        "claimIds": [
+          "i04a-c2"
+        ]
+      },
+      {
+        "slot": "why",
+        "kind": "analysis",
+        "text": "AI가 감원의 명분으로 쓰이면서 기업 평판 위험이 커지고 있다.",
+        "claimIds": []
+      },
+      {
+        "slot": "implication",
+        "kind": "analysis",
+        "text": "AI 도입에 따른 인력 계획을 대외 메시지와 함께 준비할 필요",
+        "claimIds": []
+      },
+      {
+        "slot": "easy",
+        "kind": "fact",
+        "text": "11월에 회사를 떠난 사람 넷 중 하나 이상은 \"AI 때문\"이라는 조사가 나왔어요.",
+        "claimIds": [
+          "i04a-c1"
+        ]
+      },
+      {
+        "slot": "action",
+        "kind": "analysis",
+        "text": "사내 AI 도입 계획의 인력 영향과 소통 방안 점검",
+        "claimIds": []
+      }
+    ]
+  },
+  "iss-i05a": {
+    "sentences": [
+      {
+        "slot": "headline",
+        "kind": "fact",
+        "text": "업무 에이전트 아틀라스 랩스, 기업가치 20억 달러",
+        "claimIds": [
+          "i05a-c1"
+        ]
+      },
+      {
+        "slot": "what",
+        "kind": "fact",
+        "text": "투자는 그린필드벤처스가 주도했다.",
+        "claimIds": [
+          "i05a-c3"
+        ]
+      },
+      {
+        "slot": "why",
+        "kind": "analysis",
+        "text": "투자가 업무 자동화 에이전트 쪽으로 몰리고 있다.",
+        "claimIds": []
+      },
+      {
+        "slot": "implication",
+        "kind": "analysis",
+        "text": "백오피스 자동화 영역의 협력·인수 후보를 살펴볼 시점",
+        "claimIds": []
+      },
+      {
+        "slot": "easy",
+        "kind": "fact",
+        "text": "회사 업무를 대신해 주는 AI를 만드는 아틀라스 랩스가 20억 달러 가치를 인정받았어요.",
+        "claimIds": [
+          "i05a-c1"
+        ]
+      },
+      {
+        "slot": "action",
+        "kind": "analysis",
+        "text": "업무 자동화 에이전트 시장의 경쟁사·협력사 목록 갱신",
+        "claimIds": []
+      }
+    ]
+  },
+  "iss-i06a": {
+    "sentences": [
+      {
+        "slot": "headline",
+        "kind": "fact",
+        "text": "AI 기본법 개정안, 12월 8일 상임위원회 심사 시작",
+        "claimIds": [
+          "i06a-c1"
+        ]
+      },
+      {
+        "slot": "what",
+        "kind": "fact",
+        "text": "디지털혁신부는 고영향 AI 영향평가 의무를 2027년 1월부터 적용하는 방안을 제출했다.",
+        "claimIds": [
+          "i06b-c1"
+        ]
+      },
+      {
+        "slot": "what",
+        "kind": "fact",
+        "text": "개정안은 국회를 통과했다.",
+        "claimIds": [
+          "i06a-c1"
+        ]
+      },
+      {
+        "slot": "why",
+        "kind": "analysis",
+        "text": "고영향 AI로 분류되면 영향평가가 출시 전 필수 절차가 된다.",
+        "claimIds": []
+      },
+      {
+        "slot": "implication",
+        "kind": "analysis",
+        "text": "자사 AI 서비스가 고영향 AI에 해당하는지 미리 분류해 둘 필요",
+        "claimIds": []
+      },
+      {
+        "slot": "easy",
+        "kind": "fact",
+        "text": "위험도가 높은 AI는 영향평가를 받게 하는 법 개정안의 상임위원회 심사가 시작됐어요.",
+        "claimIds": [
+          "i06a-c1",
+          "i06a-c2"
+        ]
+      },
+      {
+        "slot": "action",
+        "kind": "analysis",
+        "text": "고영향 AI 해당 여부 사전 분류",
+        "claimIds": []
+      }
+    ]
+  },
+  "iss-i07a": {
+    "sentences": [
+      {
+        "slot": "headline",
+        "kind": "fact",
+        "text": "큐브릭스, 차세대 AI 칩 C9 공개",
+        "claimIds": [
+          "i07a-c1"
+        ]
+      },
+      {
+        "slot": "what",
+        "kind": "fact",
+        "text": "큐브릭스는 C9이 이전 세대보다 전력 효율이 40% 높다고 밝혔다(회사 주장).",
+        "claimIds": [
+          "i07a-c2"
+        ]
+      },
+      {
+        "slot": "what",
+        "kind": "fact",
+        "text": "양산은 2027년 2분기에 시작할 계획이다(회사 전망).",
+        "claimIds": [
+          "i07a-c3"
+        ]
+      },
+      {
+        "slot": "why",
+        "kind": "analysis",
+        "text": "AI 인프라 비용에서 전력이 차지하는 비중이 커지고 있다.",
+        "claimIds": []
+      },
+      {
+        "slot": "implication",
+        "kind": "analysis",
+        "text": "데이터센터 증설 계획에 차세대 칩 도입 시점을 반영할지 검토",
+        "claimIds": []
+      },
+      {
+        "slot": "easy",
+        "kind": "fact",
+        "text": "큐브릭스가 전기를 덜 쓰는 새 AI 칩 C9을 공개했어요.",
+        "claimIds": [
+          "i07a-c1"
+        ]
+      },
+      {
+        "slot": "action",
+        "kind": "analysis",
+        "text": "인프라 증설 일정과 차세대 칩 양산 시점 비교",
+        "claimIds": []
+      }
+    ]
+  },
+  "iss-i11a": {
+    "sentences": [
+      {
+        "slot": "headline",
+        "kind": "fact",
+        "text": "디지털혁신부, AI 학습데이터 저작권 가이드라인 발표",
+        "claimIds": [
+          "i11a-c1"
+        ]
+      },
+      {
+        "slot": "what",
+        "kind": "fact",
+        "text": "가이드라인은 학습에 쓴 데이터의 출처를 공개하도록 권고한다.",
+        "claimIds": [
+          "i11a-c2"
+        ]
+      },
+      {
+        "slot": "why",
+        "kind": "analysis",
+        "text": "권고가 의무로 바뀌면 학습 데이터 관리 비용이 늘어난다.",
+        "claimIds": []
+      },
+      {
+        "slot": "implication",
+        "kind": "analysis",
+        "text": "사내 학습 데이터의 출처 기록 체계를 점검할 필요",
+        "claimIds": []
+      },
+      {
+        "slot": "easy",
+        "kind": "fact",
+        "text": "AI가 어떤 자료로 배웠는지 밝히라는 정부 권고가 나왔어요.",
+        "claimIds": [
+          "i11a-c2"
+        ]
+      },
+      {
+        "slot": "action",
+        "kind": "analysis",
+        "text": "학습 데이터 출처 기록 현황 점검",
+        "claimIds": []
+      }
+    ]
+  },
+  "iss-i12a": {
+    "sentences": [
+      {
+        "slot": "headline",
+        "kind": "fact",
+        "text": "큐브릭스, 3분기 데이터센터 매출 48억 달러",
+        "claimIds": [
+          "i12a-c1"
+        ]
+      },
+      {
+        "slot": "what",
+        "kind": "fact",
+        "text": "데이터센터 매출은 전년 같은 기간보다 62% 늘었다.",
+        "claimIds": [
+          "i12a-c2"
+        ]
+      },
+      {
+        "slot": "why",
+        "kind": "analysis",
+        "text": "AI 인프라 투자가 실제 매출로 이어지고 있다.",
+        "claimIds": []
+      },
+      {
+        "slot": "implication",
+        "kind": "analysis",
+        "text": "AI 인프라 공급 부족에 대비해 조달 일정을 앞당길지 검토",
+        "claimIds": []
+      },
+      {
+        "slot": "easy",
+        "kind": "fact",
+        "text": "AI 칩 회사 큐브릭스의 데이터센터 매출이 48억 달러로 크게 늘었어요.",
+        "claimIds": [
+          "i12a-c1"
+        ]
+      },
+      {
+        "slot": "action",
+        "kind": "analysis",
+        "text": "AI 인프라 조달 일정 점검",
+        "claimIds": []
+      }
+    ]
+  },
+  "iss-i13a": {
+    "sentences": [
+      {
+        "slot": "headline",
+        "kind": "fact",
+        "text": "대학 30곳, 2027년 1학기부터 AI 조교 도입",
+        "claimIds": [
+          "i13a-c1"
+        ]
+      },
+      {
+        "slot": "what",
+        "kind": "fact",
+        "text": "AI 조교는 과제 피드백과 질의응답을 맡는다.",
+        "claimIds": [
+          "i13a-c2"
+        ]
+      },
+      {
+        "slot": "why",
+        "kind": "analysis",
+        "text": "AI에 익숙한 신입 인력이 빠르게 늘어날 수 있다.",
+        "claimIds": []
+      },
+      {
+        "slot": "implication",
+        "kind": "analysis",
+        "text": "신입 교육 과정에 AI 활용 역량을 반영할 시점",
+        "claimIds": []
+      },
+      {
+        "slot": "easy",
+        "kind": "fact",
+        "text": "대학 30곳이 2027년 1학기부터 숙제를 봐 주는 AI 조교를 쓰기로 했어요.",
+        "claimIds": [
+          "i13a-c1",
+          "i13a-c2"
+        ]
+      },
+      {
+        "slot": "action",
+        "kind": "analysis",
+        "text": "신입 교육 과정의 AI 활용 항목 점검",
+        "claimIds": []
+      }
+    ]
+  },
+  "iss-i14a": {
+    "sentences": [
+      {
+        "slot": "headline",
+        "kind": "fact",
+        "text": "노바AI, 일본·싱가포르 데이터센터에 50억 달러 투자",
+        "claimIds": [
+          "i14a-c1"
+        ]
+      },
+      {
+        "slot": "what",
+        "kind": "fact",
+        "text": "두 데이터센터는 2028년에 가동을 시작한다.",
+        "claimIds": [
+          "i14a-c2"
+        ]
+      },
+      {
+        "slot": "why",
+        "kind": "analysis",
+        "text": "아시아 지역 AI 서비스의 응답 속도와 데이터 보관 요건이 개선될 수 있다.",
+        "claimIds": []
+      },
+      {
+        "slot": "implication",
+        "kind": "analysis",
+        "text": "아시아 고객 데이터의 국외 보관 요건을 다시 확인할 필요",
+        "claimIds": []
+      },
+      {
+        "slot": "easy",
+        "kind": "fact",
+        "text": "노바AI가 일본과 싱가포르에 50억 달러짜리 데이터센터를 짓기로 했어요.",
+        "claimIds": [
+          "i14a-c1"
+        ]
+      },
+      {
+        "slot": "action",
+        "kind": "analysis",
+        "text": "아시아 리전 이전 가능성 검토",
+        "claimIds": []
+      }
+    ]
+  },
+  "iss-i15a": {
+    "sentences": [
+      {
+        "slot": "headline",
+        "kind": "fact",
+        "text": "헬릭스소프트, 코딩 에이전트 요금 30% 인하",
+        "claimIds": [
+          "i15a-c1"
+        ]
+      }
+    ]
+  }
+}

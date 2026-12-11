@@ -1,0 +1,11 @@
+{
+  "issueIds": [
+    "iss-i02a",
+    "iss-i01a",
+    "iss-i03a"
+  ],
+  "minutes": 10,
+  "audioPath": "data/demo/audio/month.mp3",
+  "durationSec": 115,
+  "title": "이번 한 달 AI, 산업 소식부터"
+}

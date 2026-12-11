@@ -1,0 +1,666 @@
+[
+  {
+    "id": "i01a",
+    "sourceId": "nova-blog",
+    "title": "노바AI, AI 안전법 제정 제안서 공개",
+    "url": "https://nova-ai.example/2026/12/05/i01a",
+    "publishedAt": "2026-12-05T00:00:00.000Z",
+    "eventDate": "2026-12-05",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "bodyHash": "4ecb56f87cd2e1b959da08aed4a1ac8b596a90764a6e7887676c6ad61c5dfc40",
+    "access": "ok",
+    "fields": [
+      "policy"
+    ]
+  },
+  {
+    "id": "i01b",
+    "sourceId": "techdaily",
+    "title": "노바AI \"AI 안전법, 2027년 상반기까지 만들어야\"",
+    "url": "https://techdaily.example/2026/12/05/i01b",
+    "publishedAt": "2026-12-05T00:00:00.000Z",
+    "eventDate": "2026-12-05",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "bodyHash": "c17dc3643d957b275173754ae22aac706f8c27821b521fba3faccb868cd2b71a",
+    "access": "ok",
+    "fields": [
+      "policy"
+    ]
+  },
+  {
+    "id": "i01c",
+    "sourceId": "hanbit-econ",
+    "title": "AI 기업이 먼저 \"규제해 달라\"…노바AI 안전법 요구",
+    "url": "https://hanbit-econ.example/2026/12/06/i01c",
+    "publishedAt": "2026-12-06T00:00:00.000Z",
+    "eventDate": "2026-12-05",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "bodyHash": "059929a99d8ab517eb21aeddd541e856e47b078d21830100d86cc4216cd25f70",
+    "access": "ok",
+    "fields": [
+      "policy"
+    ]
+  },
+  {
+    "id": "i01d",
+    "sourceId": "gtr",
+    "title": "Nova AI calls for an AI safety act by the first half of 2027",
+    "url": "https://globaltechreview.example/2026/12/05/i01d",
+    "publishedAt": "2026-12-05T00:00:00.000Z",
+    "eventDate": "2026-12-05",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "bodyHash": "a100957109e41dcd3220b0ac89c3651f6c5975fade3db8371873d723fbda903c",
+    "access": "ok",
+    "fields": [
+      "policy",
+      "global"
+    ]
+  },
+  {
+    "id": "i01e",
+    "sourceId": "devboard",
+    "title": "노바AI 안전법 제안서 읽어보신 분?",
+    "url": "https://devboard.example/2026/12/05/i01e",
+    "publishedAt": "2026-12-05T00:00:00.000Z",
+    "eventDate": "2026-12-05",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "bodyHash": "0db3f3084b19b5dbb86d3b009f7f1e4de14df174b84cc03a1dba987a4fa0ce28",
+    "access": "ok",
+    "fields": [
+      "policy"
+    ]
+  },
+  {
+    "id": "i01f",
+    "sourceId": "agora",
+    "title": "노바AI가 AI 안전법을 요구한 이유",
+    "url": "https://agora.example/2026/12/06/i01f",
+    "publishedAt": "2026-12-06T00:00:00.000Z",
+    "eventDate": "2026-12-06",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "bodyHash": "971cf2e272ac13abd0873c63f1775fe27446d4fbcb03d73e407430d024e1744a",
+    "access": "ok",
+    "fields": [
+      "policy"
+    ]
+  },
+  {
+    "id": "i02a",
+    "sourceId": "helix-news",
+    "title": "헬릭스소프트, 에이전트 표준 공동 서약 참여",
+    "url": "https://helixsoft.example/2026/12/04/i02a",
+    "publishedAt": "2026-12-04T00:00:00.000Z",
+    "eventDate": "2026-12-04",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "bodyHash": "e3861ff27db4b93ef5b43b97134820d5963adbbf647ff4e84c0424b55df99f3e",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "i02b",
+    "sourceId": "cubrix-news",
+    "title": "큐브릭스, 에이전트 상호운용 표준 서약",
+    "url": "https://cubrix.example/2026/12/04/i02b",
+    "publishedAt": "2026-12-04T00:00:00.000Z",
+    "eventDate": "2026-12-04",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "bodyHash": "f04782b3f272a33a3305170bb0881dcdcb46f529509470808d9b06d631834870",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "i02c",
+    "sourceId": "techdaily",
+    "title": "에이전트 표준 연합 출범…노바AI·큐브릭스·헬릭스소프트·오르빗",
+    "url": "https://techdaily.example/2026/12/04/i02c",
+    "publishedAt": "2026-12-04T00:00:00.000Z",
+    "eventDate": "2026-12-04",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "bodyHash": "2a6382feb3ccbb48b1bdb8571be9673ff3c409ec6d7b17efffc7e33e95c37743",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "i02d",
+    "sourceId": "asiabiz",
+    "title": "4개 AI 기업, 에이전트 표준 공동 서약",
+    "url": "https://asiabiz.example/2026/12/05/i02d",
+    "publishedAt": "2026-12-05T00:00:00.000Z",
+    "eventDate": "2026-12-04",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "bodyHash": "fcca26b100fed13a7c96cbe30c6a4e1c6e120e0e35e7fc6df288f7f536eb4189",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "i02e",
+    "sourceId": "devboard",
+    "title": "에이전트 표준 서약, 개발자 입장에선 반가운 소식",
+    "url": "https://devboard.example/2026/12/04/i02e",
+    "publishedAt": "2026-12-04T00:00:00.000Z",
+    "eventDate": "2026-12-04",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "bodyHash": "6e8bb4abf63150089967c4daacb88e63dcb99ca500b73527f4cdcf9b6fdb7c90",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "i02f",
+    "sourceId": "agora",
+    "title": "에이전트 표준 서약의 승자는?",
+    "url": "https://agora.example/2026/12/05/i02f",
+    "publishedAt": "2026-12-05T00:00:00.000Z",
+    "eventDate": "2026-12-05",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "bodyHash": "627cf4d8e80d41f75b1ae96e36be72cfb9e27312fe5c162154ce79a75f9750f6",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "i03a",
+    "sourceId": "techdaily",
+    "title": "오르빗, 개인 에이전트 루나 유럽 출시",
+    "url": "https://techdaily.example/2026/12/06/i03a",
+    "publishedAt": "2026-12-06T00:00:00.000Z",
+    "eventDate": "2026-12-06",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "bodyHash": "a0e69096bd1c02982345bbef2f6923cf580bc3793c4fd917601e6041398961e6",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "global"
+    ]
+  },
+  {
+    "id": "i03b",
+    "sourceId": "hanbit-econ",
+    "title": "개인 비서 에이전트 시장 열린다…오르빗 루나 유럽 12개국 출시",
+    "url": "https://hanbit-econ.example/2026/12/07/i03b",
+    "publishedAt": "2026-12-07T00:00:00.000Z",
+    "eventDate": "2026-12-06",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "bodyHash": "06e3613c1aba4286cb4169670e4203c1f4c31a0344ef377f4e0f9f84c6c7988b",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "i03c",
+    "sourceId": "gtr",
+    "title": "Orbit launches its Luna personal agent across Europe",
+    "url": "https://globaltechreview.example/2026/12/06/i03c",
+    "publishedAt": "2026-12-06T00:00:00.000Z",
+    "eventDate": "2026-12-06",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "bodyHash": "b14d5e6a6abbdbc0ffd13eee9baf85c0749effba156aaf383532736d08f678bd",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "global"
+    ]
+  },
+  {
+    "id": "i03d",
+    "sourceId": "devboard",
+    "title": "오르빗 루나 유럽 출시, 써 보신 분",
+    "url": "https://devboard.example/2026/12/06/i03d",
+    "publishedAt": "2026-12-06T00:00:00.000Z",
+    "eventDate": "2026-12-06",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "bodyHash": "ff8ca050ef70d4ac4c51eda41caadf909cd10121efbcca7d58007acadef1fc94",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "i03e",
+    "sourceId": "agora",
+    "title": "루나 같은 개인 에이전트가 앱을 대체할까",
+    "url": "https://agora.example/2026/12/07/i03e",
+    "publishedAt": "2026-12-07T00:00:00.000Z",
+    "eventDate": "2026-12-07",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "bodyHash": "9859c67c80616171759d0fae74ec5b221dc2ffe14564e15376dea315d6a7b12e",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "i03f",
+    "sourceId": "newsmoa",
+    "title": "[모음] 오르빗 루나 유럽 출시 관련 기사",
+    "url": "https://newsmoa.example/2026/12/06/i03f",
+    "publishedAt": "2026-12-06T00:00:00.000Z",
+    "eventDate": "2026-12-06",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "bodyHash": "af4928b0db136a513684393081657679995f9e2aace813ad5ef0f163acb7b47b",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "i04a",
+    "sourceId": "hanbit-econ",
+    "title": "\"11월 감원의 28%는 AI 때문\"…워크트렌드 조사",
+    "url": "https://hanbit-econ.example/2026/12/03/i04a",
+    "publishedAt": "2026-12-03T00:00:00.000Z",
+    "eventDate": "2026-12-03",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "bodyHash": "1cec9c524b17123e6c0a3447293fdb95096857fa47519f19757ed45ebbf881d9",
+    "access": "ok",
+    "fields": [
+      "society"
+    ]
+  },
+  {
+    "id": "i04b",
+    "sourceId": "asiabiz",
+    "title": "감원 사유 넷 중 하나 이상이 AI…인사 담당자 59% \"과장됐다\"",
+    "url": "https://asiabiz.example/2026/12/04/i04b",
+    "publishedAt": "2026-12-04T00:00:00.000Z",
+    "eventDate": "2026-12-03",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "bodyHash": "0de2bc61216b7b88e01ea46fab2a900401b41fb8369ce38a0370e7034c0b5640",
+    "access": "ok",
+    "fields": [
+      "society"
+    ]
+  },
+  {
+    "id": "i04c",
+    "sourceId": "marketwatch-kr",
+    "title": "AI 감원 28%…고용시장 영향 커진다",
+    "url": "https://marketwatch-kr.example/2026/12/03/i04c",
+    "publishedAt": "2026-12-03T00:00:00.000Z",
+    "eventDate": "2026-12-03",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "bodyHash": "c11b2790162a73433c3de6ffab5045ccd543fb4b14d905f7004a678680f997c5",
+    "access": "ok",
+    "fields": [
+      "society",
+      "economy"
+    ]
+  },
+  {
+    "id": "i05a",
+    "sourceId": "hanbit-econ",
+    "title": "업무 에이전트 아틀라스 랩스, 기업가치 20억 달러",
+    "url": "https://hanbit-econ.example/2026/12/07/i05a",
+    "publishedAt": "2026-12-07T00:00:00.000Z",
+    "eventDate": "2026-12-07",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "bodyHash": "84071fe2d7466ca0be51603da20f2ce5a903a21ced0f8d6bdac884a2012fd4bd",
+    "access": "ok",
+    "fields": [
+      "economy"
+    ]
+  },
+  {
+    "id": "i05b",
+    "sourceId": "gtr",
+    "title": "Atlas Labs hits $2 billion valuation",
+    "url": "https://globaltechreview.example/2026/12/07/i05b",
+    "publishedAt": "2026-12-07T00:00:00.000Z",
+    "eventDate": "2026-12-07",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "bodyHash": "366706aa5f34a4d0170d3cf619684b05a2a2c1c992e34e39f5302469c181a79b",
+    "access": "ok",
+    "fields": [
+      "economy",
+      "global"
+    ]
+  },
+  {
+    "id": "i05c",
+    "sourceId": "marketwatch-kr",
+    "title": "아틀라스 랩스 시리즈 C, 3억5000만 달러 조달",
+    "url": "https://marketwatch-kr.example/2026/12/08/i05c",
+    "publishedAt": "2026-12-08T00:00:00.000Z",
+    "eventDate": "2026-12-07",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "bodyHash": "8c11edcca1f06f5c7624cbc942b9ba848a4f4def0fdcf459737d23226bb57f84",
+    "access": "ok",
+    "fields": [
+      "economy"
+    ]
+  },
+  {
+    "id": "i06a",
+    "sourceId": "assembly-bill",
+    "title": "인공지능 기본법 일부개정법률안(의안번호 2126001) 위원회 심사",
+    "url": "https://likms.assembly.example/2026/12/08/i06a",
+    "publishedAt": "2026-12-08T00:00:00.000Z",
+    "eventDate": "2026-12-08",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "bodyHash": "cb35ba304969d6111ccf206d5958dc7ad42911955796b04e4936a61d977b6288",
+    "access": "ok",
+    "fields": [
+      "policy"
+    ]
+  },
+  {
+    "id": "i06b",
+    "sourceId": "gov-digital",
+    "title": "디지털혁신부, AI 기본법 개정안 영향평가 시행 계획 제출",
+    "url": "https://digital.gov.example/2026/12/08/i06b",
+    "publishedAt": "2026-12-08T00:00:00.000Z",
+    "eventDate": "2026-12-08",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "bodyHash": "8b05410b48aa4407d9ea5dccfc2093b393aca7d265942b9a89fdd77369c9bd8c",
+    "access": "ok",
+    "fields": [
+      "policy"
+    ]
+  },
+  {
+    "id": "i06c",
+    "sourceId": "techdaily",
+    "title": "AI 기본법 개정안 국회 통과",
+    "url": "https://techdaily.example/2026/12/08/i06c",
+    "publishedAt": "2026-12-08T00:00:00.000Z",
+    "eventDate": "2026-12-08",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "bodyHash": "b4be1744a3abdff096d666b83d23c1976b9fe435ed3fd59b8623dd4d0d87f751",
+    "access": "ok",
+    "fields": [
+      "policy"
+    ]
+  },
+  {
+    "id": "i07a",
+    "sourceId": "cubrix-news",
+    "title": "큐브릭스, 차세대 AI 칩 C9 공개",
+    "url": "https://cubrix.example/2026/12/08/i07a",
+    "publishedAt": "2026-12-08T00:00:00.000Z",
+    "eventDate": "2026-12-08",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "bodyHash": "5edc22c549bf00688da1d147aee414f43a973a0786906cb418ae1e92d551ce12",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "i07b",
+    "sourceId": "techdaily",
+    "title": "큐브릭스 C9 공개…\"전력 효율 40% 개선\"",
+    "url": "https://techdaily.example/2026/12/08/i07b",
+    "publishedAt": "2026-12-08T00:00:00.000Z",
+    "eventDate": "2026-12-08",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "bodyHash": "d145c890a307ecbb37629e680958f8d9d261056c0860f429ad90e38ba3a8c547",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "i07c",
+    "sourceId": "devboard",
+    "title": "큐브릭스 C9 스펙 정리",
+    "url": "https://devboard.example/2026/12/08/i07c",
+    "publishedAt": "2026-12-08T00:00:00.000Z",
+    "eventDate": "2026-12-08",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "bodyHash": "047760125b2facc3cabb6c3ee0633827ad87daf90f51694922f7e6923c13d0b7",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "i08a",
+    "sourceId": "newshub",
+    "title": "아시아 5개국, AI 인재 교류 협정 논의",
+    "url": "https://newshub.example/2026/12/05/i08a",
+    "publishedAt": "2026-12-05T00:00:00.000Z",
+    "eventDate": "2026-12-05",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "bodyHash": "417260e7bd7720353aeb551ae9a6d1916a30c28b1aa5240553d51c807457ee63",
+    "access": "ok",
+    "fields": [
+      "global"
+    ]
+  },
+  {
+    "id": "i08b",
+    "sourceId": "koreapost",
+    "title": "아시아 5개국 AI 인재 협정 추진",
+    "url": "https://koreapost.example/2026/12/05/i08b",
+    "publishedAt": "2026-12-05T00:00:00.000Z",
+    "eventDate": "2026-12-05",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "bodyHash": "417260e7bd7720353aeb551ae9a6d1916a30c28b1aa5240553d51c807457ee63",
+    "access": "ok",
+    "fields": [
+      "global"
+    ]
+  },
+  {
+    "id": "i08c",
+    "sourceId": "dailyon",
+    "title": "5개국 AI 인재 교류 협정 논의 착수",
+    "url": "https://dailyon.example/2026/12/05/i08c",
+    "publishedAt": "2026-12-05T00:00:00.000Z",
+    "eventDate": "2026-12-05",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "bodyHash": "417260e7bd7720353aeb551ae9a6d1916a30c28b1aa5240553d51c807457ee63",
+    "access": "ok",
+    "fields": [
+      "global"
+    ]
+  },
+  {
+    "id": "i09a",
+    "sourceId": "datajournal",
+    "title": "미리내전자, AI 데이터센터 사업 매각 검토",
+    "url": "https://datajournal.example/2026/12/06/i09a",
+    "publishedAt": "2026-12-06T00:00:00.000Z",
+    "eventDate": "2026-12-06",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "bodyHash": "2cde91e92da8dfea94ac366c5e0ab3aab1a625afc515c44cc643900989bb8717",
+    "access": "ok",
+    "fields": [
+      "economy"
+    ]
+  },
+  {
+    "id": "i10a",
+    "sourceId": "asiabiz",
+    "title": "헬릭스소프트, 사내 코딩 도구 AI로 전면 교체",
+    "url": "https://asiabiz.example/2026/12/02/i10a",
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "eventDate": "2026-12-02",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "bodyHash": "82d4920f83e25765fe72e7359a98676dee84cbbfd1603bdd1329d2567ed71ecc",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "i11a",
+    "sourceId": "gov-digital",
+    "title": "디지털혁신부, AI 학습데이터 저작권 가이드라인 발표",
+    "url": "https://digital.gov.example/2026/11/20/i11a",
+    "publishedAt": "2026-11-20T00:00:00.000Z",
+    "eventDate": "2026-11-20",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "bodyHash": "c94f8fa0767b5fd9c98ca20e51c62fe817a4f16ad18529f6b1b6d61d77fada52",
+    "access": "ok",
+    "fields": [
+      "policy"
+    ]
+  },
+  {
+    "id": "i11b",
+    "sourceId": "hanbit-econ",
+    "title": "저작권 가이드라인 나왔다…\"학습데이터 출처 공개 권고\"",
+    "url": "https://hanbit-econ.example/2026/11/21/i11b",
+    "publishedAt": "2026-11-21T00:00:00.000Z",
+    "eventDate": "2026-11-20",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "bodyHash": "1c69d067d8bea79e00f12db394758eb50d12da39ae9a55fdf5b5cc56243a3a8f",
+    "access": "ok",
+    "fields": [
+      "policy"
+    ]
+  },
+  {
+    "id": "i12a",
+    "sourceId": "cubrix-news",
+    "title": "큐브릭스 3분기 실적 발표",
+    "url": "https://cubrix.example/2026/11/14/i12a",
+    "publishedAt": "2026-11-14T00:00:00.000Z",
+    "eventDate": "2026-11-14",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "bodyHash": "91847e1b7fbe1b0301b7a31f80765b9d0d601dd15fdbb6cfa4cfa25ae2fa1f54",
+    "access": "ok",
+    "fields": [
+      "economy"
+    ]
+  },
+  {
+    "id": "i12b",
+    "sourceId": "asiabiz",
+    "title": "큐브릭스 데이터센터 매출 48억 달러…62% 증가",
+    "url": "https://asiabiz.example/2026/11/15/i12b",
+    "publishedAt": "2026-11-15T00:00:00.000Z",
+    "eventDate": "2026-11-14",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "bodyHash": "5e4e2a048520bd11971694f3aa687b79da9bd68aae7e36789d48cd4500bb5e31",
+    "access": "ok",
+    "fields": [
+      "economy"
+    ]
+  },
+  {
+    "id": "i13a",
+    "sourceId": "datajournal",
+    "title": "대학 30곳, 내년 1학기부터 AI 조교 도입",
+    "url": "https://datajournal.example/2026/12/02/i13a",
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "eventDate": "2026-12-02",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "bodyHash": "8afd6b283a236d322973206dd7d5773e17f03e06d8a95134c20546b39a2b5bc9",
+    "access": "ok",
+    "fields": [
+      "society"
+    ]
+  },
+  {
+    "id": "i13b",
+    "sourceId": "hanbit-econ",
+    "title": "AI 조교 시대…대학 30곳 2027년 1학기 도입",
+    "url": "https://hanbit-econ.example/2026/12/03/i13b",
+    "publishedAt": "2026-12-03T00:00:00.000Z",
+    "eventDate": "2026-12-02",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "bodyHash": "6d3d8713792308412a91a43db7fd38dbe42f27f4e7e939c563937ed85496f6be",
+    "access": "ok",
+    "fields": [
+      "society"
+    ]
+  },
+  {
+    "id": "i14a",
+    "sourceId": "nova-blog",
+    "title": "노바AI, 일본·싱가포르 데이터센터에 50억 달러 투자",
+    "url": "https://nova-ai.example/2026/12/03/i14a",
+    "publishedAt": "2026-12-03T00:00:00.000Z",
+    "eventDate": "2026-12-03",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "bodyHash": "1d7e5a66ddd9593e6b26ea7a2c3bd4a2ca6c316c17813521608aa7f3e2342e76",
+    "access": "ok",
+    "fields": [
+      "global",
+      "economy"
+    ]
+  },
+  {
+    "id": "i14b",
+    "sourceId": "gtr",
+    "title": "Nova AI to spend $5 billion on Asian data centers",
+    "url": "https://globaltechreview.example/2026/12/03/i14b",
+    "publishedAt": "2026-12-03T00:00:00.000Z",
+    "eventDate": "2026-12-03",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "bodyHash": "be3a4e4388ac32817525da3f29b9b11dd590e1e54af3a7e3ae424736b3e2e814",
+    "access": "ok",
+    "fields": [
+      "global"
+    ]
+  },
+  {
+    "id": "i14c",
+    "sourceId": "asiabiz",
+    "title": "노바AI 아시아 데이터센터 투자 배경은",
+    "url": "https://asiabiz.example/2026/12/04/i14c",
+    "publishedAt": "2026-12-04T00:00:00.000Z",
+    "eventDate": "2026-12-03",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "bodyHash": null,
+    "access": "paywall",
+    "fields": [
+      "global"
+    ]
+  },
+  {
+    "id": "i15a",
+    "sourceId": "techdaily",
+    "title": "헬릭스소프트, 코딩 에이전트 가격 30% 인하",
+    "url": "https://techdaily.example/2026/12/05/i15a",
+    "publishedAt": "2026-12-05T00:00:00.000Z",
+    "eventDate": "2026-12-05",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "bodyHash": "f416aaf44ea14dbb91568330ebc2cf454e9793ce6d0b5e9e99b4497465aa6f38",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "i15b",
+    "sourceId": "datajournal",
+    "title": "코딩 에이전트 요금 경쟁…헬릭스소프트 30% 인하",
+    "url": "https://datajournal.example/2026/12/06/i15b",
+    "publishedAt": "2026-12-06T00:00:00.000Z",
+    "eventDate": "2026-12-05",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "bodyHash": "4ff1eb6c975578ecbb61b5232f49086e6ea45bd50cf622f755486d76ea578049",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "i16a",
+    "sourceId": "agora",
+    "title": "요즘 쓰는 프롬프트 공유합니다",
+    "url": "https://agora.example/2026/12/07/i16a",
+    "publishedAt": "2026-12-07T00:00:00.000Z",
+    "eventDate": "2026-12-07",
+    "collectedAt": "2026-12-08T14:40:00.000Z",
+    "bodyHash": "e37a6e2e663501f912b4eb63526ec8e27ee301467c1e4623d127f3b6db9904a6",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  }
+]

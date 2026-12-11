@@ -1,0 +1,11 @@
+{
+  "issueIds": [
+    "iss-i02a",
+    "iss-i01a",
+    "iss-i03a"
+  ],
+  "minutes": 10,
+  "audioPath": "data/demo/audio/week.mp3",
+  "durationSec": 115,
+  "title": "이번 일주일 AI, 산업 소식부터"
+}

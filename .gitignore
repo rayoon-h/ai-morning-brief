@@ -1,0 +1,13 @@
+node_modules
+dist
+playwright-report
+test-results
+.env
+*.local
+tmp
+# 원문 본문은 검증에만 쓰고 공개하지 않는다 (PRD 9.1)
+data/*/private/
+
+# 화면 시안 묶음·중복 파일 (원본 PNG·md·html은 그대로 커밋)
+*.zip
+* (1).*

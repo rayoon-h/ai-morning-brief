@@ -1,0 +1,26 @@
+# 감시 목록: 개체 사전(별칭 포함). 클러스터링·경영 관련성·고유명사 대조에 쓴다.
+entities:
+  OpenAI: [오픈AI, 오픈에이아이]
+  Microsoft: [마이크로소프트, MS]
+  Google: [구글, Alphabet, 알파벳]
+  NVIDIA: [엔비디아, Nvidia]
+  Meta: [메타]
+  Anthropic: [앤트로픽]
+  Amazon: [아마존, AWS]
+  Apple: [애플]
+  삼성전자: [Samsung Electronics, Samsung, 삼성]
+  SK하이닉스: [SK hynix]
+  네이버: [Naver, NAVER]
+  카카오: [Kakao]
+  LG AI연구원: [LG AI Research]
+  EU: [European Union, 유럽연합, European Commission, 집행위원회]
+  과학기술정보통신부: [과기정통부, MSIT]
+keywords:
+  - { label: 에이전트, aliases: [agent, agents, agentic] }
+  - { label: AI 규제, aliases: [regulation, 규제, AI Act, 법안] }
+  - { label: 투자 유치, aliases: [funding, raises, 투자, valuation] }
+  - { label: AI 칩, aliases: [chip, GPU, 반도체] }
+  - { label: 데이터센터, aliases: [data center, datacenter] }
+  - { label: 고용, aliases: [layoff, jobs, 감원, 일자리] }
+  - { label: 오픈소스 모델, aliases: [open-source, open weights, 오픈소스] }
+  - { label: 저작권, aliases: [copyright] }

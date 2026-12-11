@@ -1,0 +1,46 @@
+# 하루 한 번 수집 → 검증 → 브리핑 생성 (운영자만). 피어는 데모 데이터로 체험한다.
+name: Daily collect
+on:
+  schedule:
+    - cron: '30 21 * * *' # 매일 06:30 KST
+  workflow_dispatch:
+    inputs:
+      date:
+        description: '기준일 (YYYY-MM-DD, 비우면 오늘)'
+        required: false
+permissions:
+  contents: write
+concurrency: { group: collect, cancel-in-progress: false }
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - name: 날짜
+        id: d
+        run: echo "date=${{ inputs.date || '' }}" >> "$GITHUB_OUTPUT"
+      - name: 수집
+        run: |
+          D="${{ steps.d.outputs.date }}"; [ -z "$D" ] && D=$(TZ=Asia/Seoul date +%F)
+          echo "D=$D" >> "$GITHUB_ENV"
+          npm run collect -- --date "$D"
+      - name: 검증·작성
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: npm run pipeline -- --date "$D"
+      - name: 원문 스냅샷 보관 (공개 저장소에 올리지 않음)
+        uses: actions/upload-artifact@v4
+        with:
+          name: snapshots-${{ env.D }}
+          path: data/${{ env.D }}/private/
+          retention-days: 90
+      - name: 결과 커밋 (공개 파일만)
+        run: |
+          git config user.name "ai-morning-brief-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add "data/$D" data/source-attempts.json
+          git commit -m "data: $D 브리핑" || echo "변경 없음"
+          git push
