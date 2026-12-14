@@ -40,6 +40,7 @@ export async function extractWithRetry(llm: LlmClient, article: ExtractRequest['
       errors.push(...parsed.errors.map((e) => `시도 ${attempt + 1}: ${e}`));
     } catch (e) {
       errors.push(`시도 ${attempt + 1}: ${(e as Error).message}`);
+      if (e instanceof QuotaExhausted || HARD_STOP.test((e as Error).message)) break; // 한도·결제·모델 오류는 재시도하지 않는다
     }
   }
   return { articleId: article.id, claims: [], skipped: true, errors };
@@ -166,7 +167,7 @@ export class GeminiLlm implements LlmClient {
   readonly name = 'gemini';
   constructor(
     private apiKey: string,
-    private model = process.env.GEMINI_MODEL ?? 'gemini-2.5-flash',
+    private model = process.env.GEMINI_MODEL ?? 'gemini-2.5-flash-lite',
     private fetchImpl: typeof fetch = fetch,
   ) {}
 
@@ -190,14 +191,152 @@ export class GeminiLlm implements LlmClient {
   }
 
   extractClaims(req: ExtractRequest) {
-    return this.call(EXTRACT_PROMPT, `제목: ${req.article.title}\n\n본문:\n${req.article.body ?? ''}`, CLAIM_SCHEMA);
+    return this.call(EXTRACT_PROMPT, articleInput(req), CLAIM_SCHEMA);
   }
 
   writeBriefing(req: WriteRequest) {
-    const list = req.facts
-      .map((f) => `- [${f.claimIds[0]}] (${f.label}) ${f.claim.subject} / ${f.claim.action} / ${f.claim.object}` +
-        `${f.claim.value ? ` / 값: ${f.claim.value}` : ''}${f.claim.unit ? ` ${f.claim.unit}` : ''}${f.claim.period ? ` / 기간: ${f.claim.period}` : ''}`)
-      .join('\n');
-    return this.call(WRITE_PROMPT, `통과한 주장:\n${list}`, WRITE_SCHEMA);
+    return this.call(WRITE_PROMPT, briefingInput(req), WRITE_SCHEMA);
+  }
+}
+
+function articleInput(req: ExtractRequest): string {
+  return `제목: ${req.article.title}\n\n본문:\n${req.article.body ?? ''}`;
+}
+
+function briefingInput(req: WriteRequest): string {
+  const list = req.facts
+    .map((f) => `- [${f.claimIds[0]}] (${f.label}) ${f.claim.subject} / ${f.claim.action} / ${f.claim.object}` +
+      `${f.claim.value ? ` / 값: ${f.claim.value}` : ''}${f.claim.unit ? ` ${f.claim.unit}` : ''}${f.claim.period ? ` / 기간: ${f.claim.period}` : ''}`)
+    .join('\n');
+  return `통과한 주장:\n${list}`;
+}
+
+// ── 무료 한도 지키기: 호출 상한·속도 제한·한도 소진 시 중단 ──────────────
+
+/** 한도 초과(429)·결제 필요(402)·권한(403)·모델 없음(404): 그 실행에서는 더 부르지 않는다 */
+export const HARD_STOP = /\b(Gemini|Ollama) (429|402|403|404)\b/;
+
+/** 한도를 다 써서 더 부르지 않는다. 재시도하지 않는다. */
+export class QuotaExhausted extends Error {
+  constructor(reason: string) {
+    super(`LLM 호출 중단: ${reason}`);
+  }
+}
+
+export interface BudgetOptions {
+  /** 한 번 실행에서 부를 수 있는 최대 횟수 (재시도 포함) */
+  maxCalls: number;
+  /** 호출 사이 최소 간격(ms). 분당 한도를 넘지 않게 한다 */
+  minIntervalMs: number;
+  sleep?: (ms: number) => Promise<void>;
+  now?: () => number;
+}
+
+/**
+ * 어떤 LlmClient든 감싸서 무료 등급 한도 안에서만 부르게 한다.
+ * - maxCalls를 넘기면 부르지 않는다.
+ * - 429(한도 초과)나 402/403(결제·권한)을 받으면 그 실행에서는 더 부르지 않는다.
+ */
+export class BudgetedLlm implements LlmClient {
+  readonly name: string;
+  calls = 0;
+  stopped: string | null = null;
+  private last = -Infinity;
+  private sleep: (ms: number) => Promise<void>;
+  private now: () => number;
+
+  constructor(
+    private inner: LlmClient,
+    private opts: BudgetOptions,
+  ) {
+    this.name = `${inner.name} (최대 ${opts.maxCalls}회)`;
+    this.sleep = opts.sleep ?? ((ms) => new Promise((r) => setTimeout(r, ms)));
+    this.now = opts.now ?? Date.now;
+  }
+
+  private async guard<T>(fn: () => Promise<T>): Promise<T> {
+    if (this.stopped) throw new QuotaExhausted(this.stopped);
+    if (this.calls >= this.opts.maxCalls) {
+      this.stopped = `호출 상한 ${this.opts.maxCalls}회 도달`;
+      throw new QuotaExhausted(this.stopped);
+    }
+    const wait = this.last + this.opts.minIntervalMs - this.now();
+    if (wait > 0) await this.sleep(wait);
+    this.last = this.now();
+    this.calls++;
+    try {
+      return await fn();
+    } catch (e) {
+      const m = HARD_STOP.exec((e as Error).message);
+      if (m) this.stopped = m[2] === '429' ? '무료 한도 초과(429)' : m[2] === '404' ? '모델 없음(404): 모델 이름 확인' : `권한·결제 오류(${m[2]})`;
+      throw e;
+    }
+  }
+
+  extractClaims(req: ExtractRequest) {
+    return this.guard(() => this.inner.extractClaims(req));
+  }
+
+  writeBriefing(req: WriteRequest) {
+    return this.guard(() => this.inner.writeBriefing(req));
+  }
+}
+
+// ── 로컬 LLM (Ollama): API 키·호출 한도 없이 내 컴퓨터에서 돌린다 ────────────
+
+/** Gemini 스키마(OBJECT/STRING, nullable)를 표준 JSON Schema로 바꾼다 */
+export function toJsonSchema(s: unknown): unknown {
+  if (Array.isArray(s)) return s.map(toJsonSchema);
+  if (!s || typeof s !== 'object') return s;
+  const o = s as Record<string, unknown>;
+  const out: Record<string, unknown> = {};
+  for (const [k, v] of Object.entries(o)) {
+    if (k === 'nullable') continue;
+    if (k === 'type' && typeof v === 'string') out.type = o.nullable ? [v.toLowerCase(), 'null'] : v.toLowerCase();
+    else if (k === 'properties' && v && typeof v === 'object')
+      out.properties = Object.fromEntries(Object.entries(v).map(([pk, pv]) => [pk, toJsonSchema(pv)]));
+    else out[k] = toJsonSchema(v);
+  }
+  return out;
+}
+
+export class OllamaLlm implements LlmClient {
+  readonly name: string;
+  constructor(
+    private model = process.env.OLLAMA_MODEL ?? 'qwen2.5:7b',
+    private baseUrl = process.env.OLLAMA_URL ?? 'http://localhost:11434',
+    private fetchImpl: typeof fetch = fetch,
+  ) {
+    this.name = `ollama:${model}`;
+  }
+
+  private async call(system: string, user: string, schema: unknown): Promise<unknown> {
+    const res = await this.fetchImpl(`${this.baseUrl}/api/chat`, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({
+        model: this.model,
+        stream: false,
+        format: toJsonSchema(schema),
+        options: { temperature: 0 },
+        messages: [
+          { role: 'system', content: system },
+          { role: 'user', content: user },
+        ],
+      }),
+    });
+    if (!res.ok) throw new Error(`Ollama ${res.status}: ${(await res.text()).slice(0, 200)}`);
+    const json = (await res.json()) as { message?: { content?: string } };
+    const text = json.message?.content;
+    if (!text) throw new Error('Ollama 응답이 비어 있음');
+    return JSON.parse(text);
+  }
+
+  extractClaims(req: ExtractRequest) {
+    return this.call(EXTRACT_PROMPT, articleInput(req), CLAIM_SCHEMA);
+  }
+
+  writeBriefing(req: WriteRequest) {
+    return this.call(WRITE_PROMPT, briefingInput(req), WRITE_SCHEMA);
   }
 }

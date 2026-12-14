@@ -2,6 +2,8 @@
 # tier: T1 공식 발표(단독 근거) / T2 경제·테크 매체(독립 2곳 이상이면 근거) / T3 커뮤니티(화제성 점수에만)
 # ⚠ 주소는 첫 실행 때 확인이 필요하다. 3회 연속 실패하면 '점검 필요'로 표시된다 (FR-05).
 # ai_filter: true 인 일반 피드는 제목·요약에 AI 관련 표현이 있는 기사만 받는다 (src/core/scope.ts).
+# method: list_page 는 RSS가 없는 사이트의 목록 페이지를 읽는다. list.item(기사 링크 선택자)·list.title(제목 선택자)이 필요하다.
+# 모든 수집은 robots.txt를 지킨다 (pipeline/robots.ts).
 # enabled: false 인 항목은 API 키나 전용 어댑터가 준비되면 켠다.
 sources:
   # ── T1 공식 발표 ─────────────────────────────
@@ -17,7 +19,7 @@ sources:
   - { id: ms-research, name: Microsoft Research Blog, tier: T1, publisher: Microsoft, fields: [industry], method: rss, url: "https://www.microsoft.com/en-us/research/feed/", ai_filter: true }
   - { id: samsung-newsroom, name: 삼성전자 뉴스룸, tier: T1, publisher: 삼성전자, fields: [industry], method: rss, url: "https://news.samsung.com/kr/feed", ai_filter: true }
   - { id: europarl-press, name: European Parliament Press, tier: T1, publisher: European Parliament, fields: [policy, global], method: rss, url: "https://www.europarl.europa.eu/rss/doc/press-releases/en.xml", ai_filter: true }
-  - { id: msit-press, name: 과학기술정보통신부 보도자료, tier: T1, publisher: 과학기술정보통신부, fields: [policy, society], method: list_page, url: "https://www.msit.go.kr/bbs/list.do?sCode=user&mPid=208&mId=307", enabled: false }
+  - { id: msit-press, name: 과학기술정보통신부 보도자료, tier: T1, publisher: 과학기술정보통신부, fields: [policy, society], method: list_page, url: "https://www.msit.go.kr/bbs/list.do?sCode=user&mPid=208&mId=307", ai_filter: true, list: { item: "a[href*='nttSeqNo']", title: ".title" } }
   - { id: assembly-bills, name: 국회 의안정보, tier: T1, publisher: 국회, fields: [policy], method: api, url: "https://open.assembly.go.kr/portal/openapi/nzmimeepazxkubdpn", enabled: false }
   - { id: dart, name: DART 전자공시, tier: T1, publisher: 금융감독원, fields: [economy], method: api, url: "https://opendart.fss.or.kr/api/list.json", enabled: false }
   - { id: ecos, name: 한국은행 ECOS, tier: T1, publisher: 한국은행, fields: [economy], method: api, url: "https://ecos.bok.or.kr/api/", enabled: false }
@@ -35,7 +37,7 @@ sources:
   - { id: etnews, name: 전자신문, tier: T2, publisher: 전자신문, fields: [industry, policy], method: rss, url: "https://rss.etnews.com/Section901.xml", ai_filter: true }
   - { id: hankyung-it, name: 한국경제 IT, tier: T2, publisher: 한국경제신문, fields: [economy, industry], method: rss, url: "https://www.hankyung.com/feed/it", ai_filter: true }
   - { id: zdnet-kr, name: ZDNet Korea, tier: T2, publisher: ZDNet Korea, fields: [industry], method: rss, url: "https://feeds.feedburner.com/zdkorea", ai_filter: true }
-  - { id: yonhap-it, name: 연합뉴스 IT·과학, tier: T2, publisher: 연합뉴스, fields: [industry, policy, global], method: rss, url: "https://www.yna.co.kr/rss/it.xml", ai_filter: true }
+  - { id: yonhap-it, name: 연합뉴스 산업, tier: T2, publisher: 연합뉴스, fields: [industry, policy, global], method: rss, url: "https://www.yna.co.kr/rss/industry.xml", ai_filter: true }
   - { id: ieee-spectrum-ai, name: IEEE Spectrum AI, tier: T2, publisher: IEEE, fields: [industry, society], method: rss, url: "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss" }
   - { id: register-ai, name: The Register AI/ML, tier: T2, publisher: Situation Publishing, fields: [industry, policy], method: rss, url: "https://www.theregister.com/software/ai_ml/headlines.atom" }
   - { id: mk-it, name: 매일경제 IT, tier: T2, publisher: 매일경제신문, fields: [economy, industry], method: rss, url: "https://www.mk.co.kr/rss/50300009/", ai_filter: true }

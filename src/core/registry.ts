@@ -38,6 +38,7 @@ export function loadRegistry(raw: unknown): RegistryLoadResult {
       wireReprint: item.wire_reprint ?? item.wireReprint ?? false,
       enabled: item.enabled ?? true,
       aiFilter: item.ai_filter ?? item.aiFilter ?? false,
+      ...(item.list ? { list: { item: item.list.item, ...(item.list.title ? { title: item.list.title } : {}) } } : {}),
     });
   });
 
@@ -61,6 +62,9 @@ function validateSource(s: any): string[] {
   if (wr !== undefined && typeof wr !== 'boolean') e.push('wire_reprint 형식');
   const af = s.ai_filter ?? s.aiFilter;
   if (af !== undefined && typeof af !== 'boolean') e.push('ai_filter 형식');
+  if (s.list !== undefined && (typeof s.list !== 'object' || typeof s.list.item !== 'string' || !s.list.item || (s.list.title !== undefined && typeof s.list.title !== 'string')))
+    e.push('list 형식 (item 선택자 필요)');
+  if (s.method === 'list_page' && (s.enabled ?? true) && !s.list) e.push('list_page에는 list.item 선택자가 필요');
   return e;
 }
 

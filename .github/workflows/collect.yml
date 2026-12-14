@@ -30,6 +30,10 @@ jobs:
       - name: 검증·작성
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          # 무료 등급만 쓴다: 호출 상한·간격을 넘기지 않고, 429(한도 초과)를 받으면 멈춘다. 저장소 Variables로 바꿀 수 있다.
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          LLM_MAX_CALLS: ${{ vars.LLM_MAX_CALLS }}
+          LLM_MIN_INTERVAL_MS: ${{ vars.LLM_MIN_INTERVAL_MS }}
         run: npm run pipeline -- --date "$D"
       - name: 원문 스냅샷 보관 (공개 저장소에 올리지 않음)
         uses: actions/upload-artifact@v4

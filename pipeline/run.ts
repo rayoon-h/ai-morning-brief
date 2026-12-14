@@ -10,7 +10,7 @@ import { analyzeIssues, assembleDataset, verifyIssues } from '../src/core/proces
 import { loadRegistry } from '../src/core/registry';
 import type { NameDictionary } from '../src/core/text';
 import { PERIODS, type Article, type Claim, type LegalStage, type PeriodKey, type Source, type WrittenSentence } from '../src/core/types';
-import { extractWithRetry, GeminiLlm, parseWritten, RecordedLlm, type LlmClient } from './llm';
+import { BudgetedLlm, extractWithRetry, GeminiLlm, OllamaLlm, parseWritten, RecordedLlm, type LlmClient } from './llm';
 
 export interface PipelineConfig {
   endDate: string;
@@ -50,21 +50,27 @@ export async function runPipeline(input: PipelineInput): Promise<PipelineOutput>
   const longestPeriod: PeriodKey = periods.includes('month') ? 'month' : periods[periods.length - 1];
   const longest = analyzeIssues({ ...base(input), period: longestPeriod });
   const candidateIds = new Set(longest.issues.flatMap((i) => i.articleIds));
+  // 호출 한도가 있으므로 중요도가 높은 이슈의 기사부터 추출한다 (이슈는 이미 점수 순, 이슈 안에서는 id 순)
+  const byId = new Map(input.articles.map((a) => [a.id, a]));
+  const ordered = longest.issues.flatMap((i) => [...i.articleIds].sort()).map((id) => byId.get(id)!);
   const claims: Claim[] = [];
   const skipped: Array<{ articleId: string; errors: string[] }> = [];
-  for (const a of input.articles.filter((x) => candidateIds.has(x.id)).sort((x, y) => x.id.localeCompare(y.id))) {
+  for (const a of ordered) {
     if (a.access !== 'ok' || !a.body) continue; // 원문을 못 연 문서는 추출하지 않는다 → 그 문서 근거는 '확인 불가'
     const r = await extractWithRetry(input.llm, a);
     if (r.skipped) skipped.push({ articleId: a.id, errors: r.errors });
     claims.push(...r.claims);
   }
-  // 유료·차단 문서도 다른 기사에서 본 주장을 근거로 댈 수 없음을 기록하려고 녹화 응답이 있으면 넣는다
-  for (const a of input.articles.filter((x) => candidateIds.has(x.id) && x.access !== 'ok')) {
-    const raw = await input.llm.extractClaims({ article: a }).catch(() => null);
-    const list = (raw as { claims?: unknown[] })?.claims;
-    if (Array.isArray(list)) list.forEach((c, i) => claims.push({ ...(c as Claim), id: `${a.id}-c${i + 1}`, articleId: a.id }));
+  // 데모(녹화 응답)만: 유료·차단 문서의 주장도 넣어 '원문 확인 불가' 탈락을 보여 준다. 실제 실행에서는 본문 없이 LLM을 부르지 않는다.
+  if (input.mode === 'demo') {
+    for (const a of input.articles.filter((x) => candidateIds.has(x.id) && x.access !== 'ok')) {
+      const raw = await input.llm.extractClaims({ article: a }).catch(() => null);
+      const list = (raw as { claims?: unknown[] })?.claims;
+      if (Array.isArray(list)) list.forEach((c, i) => claims.push({ ...(c as Claim), id: `${a.id}-c${i + 1}`, articleId: a.id }));
+    }
   }
   log(`주장 ${claims.length}개 추출, 건너뛴 문서 ${skipped.length}건`);
+  if (input.llm instanceof BudgetedLlm && input.llm.stopped) log(`⚠ ${input.llm.stopped} → 남은 기사는 건너뜀 (중요도 높은 이슈부터 처리함)`);
 
   // 2) 작성: 검증을 통과한 주장만 LLM에 준다 (가장 긴 기간 기준으로 한 번)
   const verified = verifyIssues({ ...base(input), period: longestPeriod, claims }, longest);
@@ -112,6 +118,7 @@ export async function runPipeline(input: PipelineInput): Promise<PipelineOutput>
   write('documents.json', datasets[periods[periods.length - 1]].articles);
   write('issues.json', Object.fromEntries(periods.map((p) => [p, datasets[p].issues.map((i) => ({ id: i.id, score: i.score, badge: i.badge }))])));
   write('report.json', Object.fromEntries(periods.map((p) => [p, datasets[p].report])));
+  if (input.llm instanceof BudgetedLlm) log(`LLM 호출 ${input.llm.calls}회${input.llm.stopped ? ` (중단: ${input.llm.stopped})` : ''}`);
   log(`저장: ${dir}`);
   return { dir, datasets, files };
 }
@@ -165,6 +172,28 @@ export function loadLive(date: string) {
   return { sources: reg.sources, articles, config, sourceStatus };
 }
 
+/**
+ * 실제 실행용 LLM을 고른다.
+ * - LLM_PROVIDER=ollama: 내 컴퓨터의 로컬 모델 (키·한도 없음, 비용 0)
+ * - 기본 gemini: 무료 등급 한도 안에서만 부른다. LLM_MAX_CALLS(기본 150)회를 넘기거나 429를 받으면 멈춘다.
+ *   LLM_MIN_INTERVAL_MS(기본 6000 = 분당 10회)로 분당 한도도 지킨다.
+ */
+export function liveLlm(env: Record<string, string | undefined>): LlmClient {
+  const num = (k: string, d: number) => {
+    const v = Number(env[k]);
+    return Number.isFinite(v) && v >= 0 && env[k] !== undefined && env[k] !== '' ? v : d;
+  };
+  if ((env.LLM_PROVIDER ?? 'gemini') === 'ollama') {
+    return new BudgetedLlm(new OllamaLlm(env.OLLAMA_MODEL, env.OLLAMA_URL), { maxCalls: num('LLM_MAX_CALLS', 2000), minIntervalMs: 0 });
+  }
+  const key = env.GEMINI_API_KEY;
+  if (!key) throw new Error('GEMINI_API_KEY가 없습니다 (GitHub Secrets에 넣어 주세요). 로컬 모델은 LLM_PROVIDER=ollama, 녹화 응답은 --recorded');
+  return new BudgetedLlm(new GeminiLlm(key, env.GEMINI_MODEL || undefined), {
+    maxCalls: num('LLM_MAX_CALLS', 150),
+    minIntervalMs: num('LLM_MIN_INTERVAL_MS', 6000),
+  });
+}
+
 // ── CLI ───────────────────────────────────────────────────────────
 
 async function main() {
@@ -186,9 +215,8 @@ async function main() {
     if (!fixtureDir) throw new Error('--recorded 는 --fixture 와 함께 써요');
     llm = new RecordedLlm(join(fixtureDir, 'recorded/extract.json'), join(fixtureDir, 'recorded/write.json'));
   } else {
-    const key = process.env.GEMINI_API_KEY;
-    if (!key) throw new Error('GEMINI_API_KEY가 없습니다 (GitHub Secrets에 넣어 주세요). 녹화 응답으로 돌리려면 --recorded');
-    llm = new GeminiLlm(key);
+    llm = liveLlm(process.env);
+    console.log(`LLM: ${llm.name}`);
   }
   const date = opt('date');
   if (date) fx.config.endDate = date;

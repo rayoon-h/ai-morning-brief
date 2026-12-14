@@ -176,7 +176,7 @@ describe('수집 어댑터 (고정 피드)', () => {
     }) as typeof fetch;
     const r = await collect([src('gen', 'T2', { url: 'https://g.example/feed', aiFilter: true })], { now: '2026-12-08T00:00:00Z', fetchImpl });
     expect(r.articles.map((a) => a.url)).toEqual(['https://g.example/phone-ai']);
-    expect(opened).toEqual(['https://g.example/phone-ai']);
+    expect(opened.filter((u) => !u.endsWith('/robots.txt'))).toEqual(['https://g.example/phone-ai']);
     expect(r.attempts[0].newItems).toBe(2);
   });
 });

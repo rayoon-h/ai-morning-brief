@@ -21,6 +21,15 @@ export interface Source {
   enabled: boolean;
   /** 일반 피드라서 AI 관련 기사만 골라 받아야 하는지 (scope.ts) */
   aiFilter?: boolean;
+  /** method가 list_page일 때: 목록 페이지에서 기사 링크를 찾는 CSS 선택자 */
+  list?: ListPageRule;
+}
+
+export interface ListPageRule {
+  /** 기사 링크(<a href>)를 고르는 선택자 */
+  item: string;
+  /** 링크 안에서 제목을 고르는 선택자 (없으면 링크 글자 전체) */
+  title?: string;
 }
 
 export type Access = 'ok' | 'paywall' | 'blocked';

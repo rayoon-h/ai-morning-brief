@@ -1,18 +1,18 @@
 // 데모용 팟캐스트 미리 만들기: 기간마다 상위 이슈(최대 3건)로 대본을 쓰고 edge-tts로 합성한다.
-// 네트워크(edge-tts)가 필요하다. 실패하면 Gemini TTS(GEMINI_API_KEY 필요)로 전환한다.
+// 엔진 순서: edge-tts → 로컬 TTS(LOCAL_TTS_CMD) → Gemini TTS(GEMINI_API_KEY). TTS_ENGINES로 바꿀 수 있다.
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { podcastScript, podcastTitle } from '../src/core/briefing';
 import type { BriefingDataset, PrebuiltPodcast } from '../src/core/dataset';
 import { maxPodcastMinutes } from '../src/core/podcast';
 import { PERIODS } from '../src/core/types';
-import { EdgeTts, estimateMp3Seconds, GeminiTts, joinClips, synthesizeScript, type TtsEngine } from '../pipeline/tts';
+import { estimateMp3Seconds, joinClips, synthesizeScript, ttsEngines } from '../pipeline/tts';
 
 const PUB = 'public/data/demo';
 
 async function main() {
-  const engines: TtsEngine[] = [new EdgeTts()];
-  if (process.env.GEMINI_API_KEY) engines.push(new GeminiTts(process.env.GEMINI_API_KEY));
+  const engines = ttsEngines(process.env);
+  console.log(`음성 엔진: ${engines.map((e) => e.name).join(' → ')}`);
   mkdirSync(join(PUB, 'audio'), { recursive: true });
   for (const p of PERIODS) {
     const ds: BriefingDataset = JSON.parse(readFileSync(join(PUB, `${p}.json`), 'utf8'));

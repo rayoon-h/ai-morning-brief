@@ -1,5 +1,5 @@
-// FR-39 음성 합성과 대체: edge-tts(기본) → Gemini TTS(대체). 턴별 합성 후 하나로 잇는다.
-import { execFile, execFileSync } from 'node:child_process';
+// FR-39 음성 합성과 대체: edge-tts(기본) → 로컬 TTS(설정 시) → Gemini TTS(대체). 턴별 합성 후 하나로 잇는다.
+import { execFile, execFileSync, spawn } from 'node:child_process';
 import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
@@ -65,6 +65,59 @@ export class GeminiTts implements TtsEngine {
     if (!b64) throw new Error('Gemini TTS 응답에 음성이 없음');
     return { format: 'wav', data: pcmToWav(Buffer.from(b64, 'base64'), 24000) };
   }
+}
+
+/**
+ * 로컬 TTS: 내 컴퓨터의 음성 합성 모델을 명령어로 부른다 (API 키·네트워크·비용 없음).
+ * 명령 틀의 {speaker}(host/analyst)와 {out}(출력 WAV 경로)을 채우고, 읽을 글은 표준 입력(UTF-8)으로 준다.
+ * 셸을 거치지 않으므로 글 내용이 명령으로 해석되지 않는다.
+ * 예: LOCAL_TTS_CMD="python scripts/melo_tts.py --speaker {speaker} --out {out}"
+ */
+export class CommandTts implements TtsEngine {
+  readonly name = 'local-tts';
+  constructor(
+    private template: string,
+    private timeoutMs = 300_000,
+  ) {}
+
+  async synthesize(text: string, speaker: Speaker): Promise<AudioClip> {
+    const dir = mkdtempSync(join(tmpdir(), 'local-tts-'));
+    try {
+      const out = join(dir, 'out.wav');
+      const [cmd, ...args] = this.template
+        .trim()
+        .split(/\s+/)
+        .map((t) => t.replace('{speaker}', speaker).replace('{out}', out));
+      await new Promise<void>((resolve, reject) => {
+        const child = spawn(cmd, args, { stdio: ['pipe', 'ignore', 'pipe'], timeout: this.timeoutMs });
+        let err = '';
+        child.stderr.on('data', (d) => (err += d));
+        child.on('error', reject);
+        child.on('close', (code) => (code === 0 ? resolve() : reject(new Error(`종료 코드 ${code}: ${err.slice(-200)}`))));
+        child.stdin.end(text, 'utf8');
+      });
+      const data = readFileSync(out);
+      if (!data.length) throw new Error('빈 음성');
+      return { format: 'wav', data };
+    } finally {
+      rmSync(dir, { recursive: true, force: true });
+    }
+  }
+}
+
+/**
+ * 쓸 엔진을 순서대로 고른다. TTS_ENGINES(쉼표 구분, 기본 "edge,local,gemini")에서
+ * 설정이 없는 엔진(LOCAL_TTS_CMD·GEMINI_API_KEY 없음)은 뺀다. 무료 엔진만: edge-tts·로컬은 비용이 없고 Gemini TTS는 무료 등급.
+ */
+export function ttsEngines(env: Record<string, string | undefined>): TtsEngine[] {
+  const order = (env.TTS_ENGINES || 'edge,local,gemini').split(',').map((x) => x.trim());
+  const out: TtsEngine[] = [];
+  for (const k of order) {
+    if (k === 'edge') out.push(new EdgeTts(env.PYTHON ?? 'python'));
+    else if (k === 'local' && env.LOCAL_TTS_CMD) out.push(new CommandTts(env.LOCAL_TTS_CMD));
+    else if (k === 'gemini' && env.GEMINI_API_KEY) out.push(new GeminiTts(env.GEMINI_API_KEY));
+  }
+  return out;
 }
 
 export function pcmToWav(pcm: Buffer, sampleRate: number, channels = 1, bits = 16): Buffer {
