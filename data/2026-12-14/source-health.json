@@ -2,109 +2,109 @@
   {
     "sourceId": "aitimes",
     "consecutiveFailures": 0,
-    "lastNewItemAt": "2026-12-14T07:23:47.933Z",
+    "lastNewItemAt": "2026-12-14T09:39:36.293Z",
     "status": "ok"
   },
   {
     "sourceId": "apple-ml",
     "consecutiveFailures": 0,
-    "lastNewItemAt": "2026-12-14T07:23:47.933Z",
+    "lastNewItemAt": "2026-12-14T09:39:36.293Z",
     "status": "ok"
   },
   {
     "sourceId": "arstechnica",
     "consecutiveFailures": 0,
-    "lastNewItemAt": "2026-12-14T07:23:47.933Z",
+    "lastNewItemAt": "2026-12-14T09:39:36.293Z",
     "status": "ok"
   },
   {
     "sourceId": "aws-ml-blog",
     "consecutiveFailures": 0,
-    "lastNewItemAt": "2026-12-14T07:23:47.933Z",
+    "lastNewItemAt": "2026-12-14T09:39:36.293Z",
     "status": "ok"
   },
   {
     "sourceId": "bbc-tech",
     "consecutiveFailures": 0,
-    "lastNewItemAt": "2026-12-14T07:23:47.933Z",
+    "lastNewItemAt": "2026-12-14T09:39:36.293Z",
     "status": "ok"
   },
   {
     "sourceId": "bloter",
     "consecutiveFailures": 0,
-    "lastNewItemAt": "2026-12-14T07:23:47.933Z",
+    "lastNewItemAt": "2026-12-14T09:39:36.293Z",
     "status": "ok"
   },
   {
     "sourceId": "cnbc-tech",
     "consecutiveFailures": 0,
-    "lastNewItemAt": "2026-12-14T07:23:47.933Z",
+    "lastNewItemAt": "2026-12-14T09:39:36.293Z",
     "status": "ok"
   },
   {
     "sourceId": "deepmind-blog",
     "consecutiveFailures": 0,
-    "lastNewItemAt": "2026-12-14T07:23:47.933Z",
+    "lastNewItemAt": "2026-12-14T09:39:36.293Z",
     "status": "ok"
   },
   {
     "sourceId": "digitaltoday",
     "consecutiveFailures": 0,
-    "lastNewItemAt": "2026-12-14T07:23:47.933Z",
+    "lastNewItemAt": "2026-12-14T09:39:36.293Z",
     "status": "ok"
   },
   {
     "sourceId": "etnews",
     "consecutiveFailures": 0,
-    "lastNewItemAt": "2026-12-14T07:23:47.933Z",
+    "lastNewItemAt": "2026-12-14T09:39:36.293Z",
     "status": "ok"
   },
   {
     "sourceId": "europarl-press",
     "consecutiveFailures": 0,
-    "lastNewItemAt": "2026-12-14T07:23:47.933Z",
+    "lastNewItemAt": "2026-12-14T09:39:36.293Z",
     "status": "ok"
   },
   {
     "sourceId": "geeknews",
     "consecutiveFailures": 0,
-    "lastNewItemAt": "2026-12-14T07:23:47.933Z",
+    "lastNewItemAt": "2026-12-14T09:39:36.293Z",
     "status": "ok"
   },
   {
     "sourceId": "google-ai-blog",
     "consecutiveFailures": 0,
-    "lastNewItemAt": "2026-12-14T07:23:47.933Z",
+    "lastNewItemAt": "2026-12-14T09:39:36.293Z",
     "status": "ok"
   },
   {
     "sourceId": "guardian-ai",
-    "consecutiveFailures": 1,
+    "consecutiveFailures": 2,
     "lastNewItemAt": null,
     "status": "ok"
   },
   {
     "sourceId": "hankyung-it",
     "consecutiveFailures": 0,
-    "lastNewItemAt": "2026-12-14T07:23:47.933Z",
+    "lastNewItemAt": "2026-12-14T09:39:36.293Z",
     "status": "ok"
   },
   {
     "sourceId": "hf-blog",
     "consecutiveFailures": 0,
-    "lastNewItemAt": "2026-12-14T07:23:47.933Z",
+    "lastNewItemAt": "2026-12-14T09:39:36.293Z",
     "status": "ok"
   },
   {
     "sourceId": "hn",
     "consecutiveFailures": 0,
-    "lastNewItemAt": "2026-12-14T07:23:47.933Z",
+    "lastNewItemAt": "2026-12-14T09:39:36.293Z",
     "status": "ok"
   },
   {
     "sourceId": "ieee-spectrum-ai",
     "consecutiveFailures": 0,
-    "lastNewItemAt": "2026-12-14T07:23:47.933Z",
+    "lastNewItemAt": "2026-12-14T09:39:36.293Z",
     "status": "ok"
   },
   {
@@ -116,43 +116,49 @@
   {
     "sourceId": "meta-newsroom",
     "consecutiveFailures": 0,
-    "lastNewItemAt": "2026-12-14T07:23:47.933Z",
+    "lastNewItemAt": "2026-12-14T09:39:36.293Z",
     "status": "ok"
   },
   {
     "sourceId": "microsoft-blog",
     "consecutiveFailures": 0,
-    "lastNewItemAt": "2026-12-14T07:23:47.933Z",
+    "lastNewItemAt": "2026-12-14T09:39:36.293Z",
     "status": "ok"
   },
   {
     "sourceId": "mit-tr",
     "consecutiveFailures": 0,
-    "lastNewItemAt": "2026-12-14T07:23:47.933Z",
+    "lastNewItemAt": "2026-12-14T09:39:36.293Z",
     "status": "ok"
   },
   {
     "sourceId": "mk-it",
     "consecutiveFailures": 0,
-    "lastNewItemAt": "2026-12-14T07:23:47.933Z",
+    "lastNewItemAt": "2026-12-14T09:39:36.293Z",
     "status": "ok"
   },
   {
     "sourceId": "ms-research",
     "consecutiveFailures": 0,
-    "lastNewItemAt": "2026-12-14T07:23:47.933Z",
+    "lastNewItemAt": "2026-12-14T09:39:36.293Z",
+    "status": "ok"
+  },
+  {
+    "sourceId": "msit-press",
+    "consecutiveFailures": 0,
+    "lastNewItemAt": "2026-12-14T09:39:36.293Z",
     "status": "ok"
   },
   {
     "sourceId": "nvidia-blog",
     "consecutiveFailures": 0,
-    "lastNewItemAt": "2026-12-14T07:23:47.933Z",
+    "lastNewItemAt": "2026-12-14T09:39:36.293Z",
     "status": "ok"
   },
   {
     "sourceId": "openai-news",
     "consecutiveFailures": 0,
-    "lastNewItemAt": "2026-12-14T07:23:47.933Z",
+    "lastNewItemAt": "2026-12-14T09:39:36.293Z",
     "status": "ok"
   },
   {
@@ -170,49 +176,49 @@
   {
     "sourceId": "samsung-newsroom",
     "consecutiveFailures": 0,
-    "lastNewItemAt": "2026-12-14T07:23:47.933Z",
+    "lastNewItemAt": "2026-12-14T09:39:36.293Z",
     "status": "ok"
   },
   {
     "sourceId": "sedaily-it",
     "consecutiveFailures": 0,
-    "lastNewItemAt": "2026-12-14T07:23:47.933Z",
+    "lastNewItemAt": "2026-12-14T09:39:36.293Z",
     "status": "ok"
   },
   {
     "sourceId": "techcrunch-ai",
     "consecutiveFailures": 0,
-    "lastNewItemAt": "2026-12-14T07:23:47.933Z",
+    "lastNewItemAt": "2026-12-14T09:39:36.293Z",
     "status": "ok"
   },
   {
     "sourceId": "venturebeat-ai",
-    "consecutiveFailures": 1,
+    "consecutiveFailures": 2,
     "lastNewItemAt": null,
     "status": "ok"
   },
   {
     "sourceId": "verge-ai",
     "consecutiveFailures": 0,
-    "lastNewItemAt": "2026-12-14T07:23:47.933Z",
+    "lastNewItemAt": "2026-12-14T09:39:36.293Z",
     "status": "ok"
   },
   {
     "sourceId": "wired-ai",
     "consecutiveFailures": 0,
-    "lastNewItemAt": "2026-12-14T07:23:47.933Z",
+    "lastNewItemAt": "2026-12-14T09:39:36.293Z",
     "status": "ok"
   },
   {
     "sourceId": "yonhap-it",
-    "consecutiveFailures": 1,
-    "lastNewItemAt": null,
+    "consecutiveFailures": 0,
+    "lastNewItemAt": "2026-12-14T09:39:36.293Z",
     "status": "ok"
   },
   {
     "sourceId": "zdnet-kr",
     "consecutiveFailures": 0,
-    "lastNewItemAt": "2026-12-14T07:23:47.933Z",
+    "lastNewItemAt": "2026-12-14T09:39:36.293Z",
     "status": "ok"
   }
 ]

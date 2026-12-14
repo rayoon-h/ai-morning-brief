@@ -1,9 +1,9 @@
 {
   "24h": {
-    "candidateArticles": 110,
-    "issues": 82,
-    "excludedSingle": 65,
-    "removedTooFewFacts": 3,
+    "candidateArticles": 98,
+    "issues": 72,
+    "excludedSingle": 48,
+    "removedTooFewFacts": 11,
     "claims": 0,
     "passed": 0,
     "rejected": 0,
@@ -16,10 +16,10 @@
     "byReason": {}
   },
   "week": {
-    "candidateArticles": 288,
-    "issues": 206,
-    "excludedSingle": 122,
-    "removedTooFewFacts": 49,
+    "candidateArticles": 261,
+    "issues": 181,
+    "excludedSingle": 91,
+    "removedTooFewFacts": 62,
     "claims": 0,
     "passed": 0,
     "rejected": 0,
@@ -32,10 +32,10 @@
     "byReason": {}
   },
   "month": {
-    "candidateArticles": 395,
-    "issues": 300,
-    "excludedSingle": 144,
-    "removedTooFewFacts": 109,
+    "candidateArticles": 353,
+    "issues": 260,
+    "excludedSingle": 110,
+    "removedTooFewFacts": 122,
     "claims": 0,
     "passed": 0,
     "rejected": 0,
