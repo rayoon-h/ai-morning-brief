@@ -119,6 +119,19 @@ export async function runPipeline(input: PipelineInput): Promise<PipelineOutput>
   write('issues.json', Object.fromEntries(periods.map((p) => [p, datasets[p].issues.map((i) => ({ id: i.id, score: i.score, badge: i.badge }))])));
   write('report.json', Object.fromEntries(periods.map((p) => [p, datasets[p].report])));
   if (input.llm instanceof BudgetedLlm) log(`LLM 호출 ${input.llm.calls}회${input.llm.stopped ? ` (중단: ${input.llm.stopped})` : ''}`);
+  // 실행마다 LLM 호출 기록을 공개 파일로 남긴다 (키·원문은 넣지 않는다): 무료 한도 안인지, 왜 실패했는지 확인용
+  if (input.llm instanceof BudgetedLlm) {
+    const errs = [...new Set(skipped.flatMap((x) => x.errors).map((e) => e.replace(/^시도 \d+: /, '').slice(0, 200)))];
+    write('llm-run.json', {
+      llm: input.llm.name,
+      calls: input.llm.calls,
+      stopped: input.llm.stopped,
+      extractedDocs: ordered.filter((a) => a.access === 'ok' && a.body).length - skipped.length,
+      skippedDocs: skipped.length,
+      claims: claims.length,
+      errors: errs.slice(0, 5),
+    });
+  }
   log(`저장: ${dir}`);
   return { dir, datasets, files };
 }

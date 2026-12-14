@@ -3,7 +3,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { afterAll, describe, expect, it } from 'vitest';
 import { collect, extractBody, parseFeed } from '../../pipeline/collect';
-import { extractWithRetry, RecordedLlm, type LlmClient } from '../../pipeline/llm';
+import { BudgetedLlm, extractWithRetry, RecordedLlm, type LlmClient } from '../../pipeline/llm';
 import { loadFixture, runPipeline } from '../../pipeline/run';
 import { synthesizeScript, type TtsEngine } from '../../pipeline/tts';
 import { src } from '../helpers';
@@ -178,5 +178,27 @@ describe('수집 어댑터 (고정 피드)', () => {
     expect(r.articles.map((a) => a.url)).toEqual(['https://g.example/phone-ai']);
     expect(opened.filter((u) => !u.endsWith('/robots.txt'))).toEqual(['https://g.example/phone-ai']);
     expect(r.attempts[0].newItems).toBe(2);
+  });
+});
+
+describe('실제 실행: LLM 호출 기록 (무료 한도 확인용)', async () => {
+  const fx = loadFixture(FIX);
+  const failing: LlmClient = {
+    name: 'gemini',
+    extractClaims: async () => {
+      throw new Error('Gemini 429: RESOURCE_EXHAUSTED');
+    },
+    writeBriefing: async () => ({ sentences: [] }),
+  };
+  const llm = new BudgetedLlm(failing, { maxCalls: 150, minIntervalMs: 0 });
+  await runPipeline({ ...fx, llm, outDir: join(tmp, 'live'), mode: 'live', now: '2026-12-08T15:00:00.000Z' });
+  const rec = JSON.parse(readFileSync(join(tmp, 'live', '2026-12-08', 'llm-run.json'), 'utf8'));
+
+  it('429를 받으면 첫 호출 한 번으로 멈추고, 호출 수와 이유를 공개 파일에 남긴다', () => {
+    expect(rec.calls).toBe(1);
+    expect(rec.stopped).toMatch(/429/);
+    expect(rec.claims).toBe(0);
+    expect(rec.errors[0]).toMatch(/Gemini 429/);
+    expect(JSON.stringify(rec)).not.toMatch(/본문|key/i);
   });
 });
