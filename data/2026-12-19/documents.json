@@ -1,0 +1,5600 @@
+[
+  {
+    "id": "aitimes-5fde9310",
+    "sourceId": "aitimes",
+    "title": "브린, 구글 AI 'RSI' 중심으로 개편...핵심 연구진 잇따라 이탈",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218606",
+    "publishedAt": "2026-12-18T13:17:30.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "dabb116fc742dbfc3128560489bc02677918a7326bb3cdcba5e1bd97d7eeea88",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "aitimes-60de94a3",
+    "sourceId": "aitimes",
+    "title": "LS일렉트릭, AIDC용 '반도체 변압기' 미국 특허…북미 직류 시장 정조준",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218607",
+    "publishedAt": "2026-12-18T14:43:38.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "a0896ac4fdf6a5392d21f8716c5171a80132f1b505e00e9acf4ee8de0648654e",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "aitimes-62de97c9",
+    "sourceId": "aitimes",
+    "title": "채용 한파에도 AI 엔지니어 몸값 상승...미국 중위 연봉 20만달러 돌파",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218605",
+    "publishedAt": "2026-12-18T14:43:13.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "170c4b5153c1feb422b9b1bbf53c09c6e4e9aa99e3bf6bd45d4fa5d692640d36",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "aitimes-63de995c",
+    "sourceId": "aitimes",
+    "title": "메타, 내년 상반기 기업용 '뮤즈' 출시 추진...오픈AI·MS와 경쟁",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218602",
+    "publishedAt": "2026-12-18T14:55:41.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "6c7d2484d79a35bc4391f70ffd1616c6bee0b49dd8580e491ef5e02fb0c569b4",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "aitimes-64de9aef",
+    "sourceId": "aitimes",
+    "title": "구글 AI, 에볼라 발생 지역 18곳 중 15곳 예측...수주 분석 수분 만에",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218603",
+    "publishedAt": "2026-12-18T16:38:31.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "5e06cab352ef9ab76884d8a130bdc8de8a917f4f12f52a38849570b1cd5eab9f",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "aitimes-65de9c82",
+    "sourceId": "aitimes",
+    "title": "NC, 2027년 '김택진 단독대표 체제'로 전환",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218600",
+    "publishedAt": "2026-12-18T12:53:06.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "73c7f4e380dadd581ec85614f171048cdc47bcd03443ddf25e9fd966f539c2c0",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "aitimes-66de9e15",
+    "sourceId": "aitimes",
+    "title": "정부, AI 해킹에 'AI 방패'로 맞선다…'상시 예방' 체계로 전환",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218601",
+    "publishedAt": "2026-12-18T14:49:35.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "236c941c4db0e95c9d21853ab92ed8a4cf0446cda9e961b549908a632cbab147",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "aitimes-6ae0e2f8",
+    "sourceId": "aitimes",
+    "title": "클로드, 두 달 만에 생물학 가설 수만건 발굴...검증에 최대 1340억 지원",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218611",
+    "publishedAt": "2026-12-18T15:15:35.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "f96d4c57c61cd0c9ea9326307b1a58048bfcb4da69d38935807c94682b47d798",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "aitimes-6be0e48b",
+    "sourceId": "aitimes",
+    "title": "미 상무장관 \"중국 밀수 AI 칩 원격 차단하는 '킬 스위치' 의무화 추진\"",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218610",
+    "publishedAt": "2026-12-18T13:37:21.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "275480804dab28cee4e0d544e254dda26c136b138ea7ba01c311d270b97ef3e9",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "aitimes-6ce0e61e",
+    "sourceId": "aitimes",
+    "title": "MS '코파일럿', 사용자 두 배 늘었지만 유료 구독 증가세 둔화",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218613",
+    "publishedAt": "2026-12-18T14:18:07.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "93486de0f059d15d41addeb3af5f3b309d6f49e9706ce40efd05242d7b300f5e",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "aitimes-6ddea91a",
+    "sourceId": "aitimes",
+    "title": "KAIST 박진호 교수, 사라진 '바미안 대석불' K-AI로 복원...홍콩서 전시",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218608",
+    "publishedAt": "2026-12-18T14:46:34.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "04e94c56477f5b3fcd3ebf5f5cac8f9b1c3166bf1059f55a18562102c3f8a867",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "aitimes-6de0e7b1",
+    "sourceId": "aitimes",
+    "title": "AI 구독료도 '소비자물가지수'에 반영…국가데이터처, 5년 만에 개편",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218612",
+    "publishedAt": "2026-12-18T14:47:30.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "6c8541ae6e85684d862d05987e4c265f63bb2c19999d83bfa41bcd1fcd60e3c2",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "aitimes-6ee0e944",
+    "sourceId": "aitimes",
+    "title": "대출·채용에 AI 쓰면 알려야…'AI기본법' 제도 개선안 공개",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218615",
+    "publishedAt": "2026-12-18T15:21:47.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "17738461e7e6220d778a8abe2ad9f2bff17c6238140ed72c1902756dbdd6d20b",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "aitimes-6fe0ead7",
+    "sourceId": "aitimes",
+    "title": "오픈AI, 첫 AI 스피커 출시 내년 3~4월로 연기...기업용 기능도 추진",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218614",
+    "publishedAt": "2026-12-18T16:22:43.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "0ebb78891fe6e84a99472dfb1c814c2cc29c4d20f4dbd0dc8e339e04507fec66",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "aitimes-71e0edfd",
+    "sourceId": "aitimes",
+    "title": "'그록' 이용자 사망으로 머스크 피소...도박 중독·안전장치 쟁점",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218616",
+    "publishedAt": "2026-12-18T15:31:40.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "e491043c1c8deb3b7144c54b691ce63277cefe7f39f6d66be2b7357f646af8ba",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "aitimes-734576f6",
+    "sourceId": "aitimes",
+    "title": "메타, 실시간 음성 API 공개...구글 최고 모델 비용 6분의 1",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218587",
+    "publishedAt": "2026-12-18T12:10:02.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "a199ccb63088cb26d7d20f30a6d88d89d0c5b47d6a1e54a936ac7999529032a6",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "aitimes-74457889",
+    "sourceId": "aitimes",
+    "title": "산은·현대차, 국내 첫 2.2조 GPU 금융약정...\"사용료로 대출 상환\"",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218586",
+    "publishedAt": "2026-12-18T11:56:52.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "189703f444cd2c648847d19973878f742c356e547bc6e4963e8b74c788350add",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "aitimes-77457d42",
+    "sourceId": "aitimes",
+    "title": "AI가 반도체 발열 예측하고 설계까지…호남권 첨단 패키징 기술 개발 추진",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218583",
+    "publishedAt": "2026-12-18T12:15:07.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "4c61b7d290d76a98ead5306a905a9eaa43604241f941e764896e082237e7a511",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "aitimes-7d4586b4",
+    "sourceId": "aitimes",
+    "title": "구글, 외부 AI 에이전트 과금에 장기 기억도 제한...데이터 통제 강화",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218589",
+    "publishedAt": "2026-12-18T12:37:45.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "f363ec4d52f8e4e693ef4025b71af7c8811cf30a019ede9dcd80e450e3b50330",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "aitimes-d9d942f0",
+    "sourceId": "aitimes",
+    "title": "엔비디아, GPU 판매 대신 임대료 배분 추진...시간당 5달러 우선 확보",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218620",
+    "publishedAt": "2026-12-18T15:59:49.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "9fa8a24dc3ff2073dca4983b899d78829824be3bf09274724532f23bfee80f10",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "aitimes-dad94483",
+    "sourceId": "aitimes",
+    "title": "'모두의 AI' 사흘 만에 하루 이용자 200만...내년 1700억 차등 지원",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218621",
+    "publishedAt": "2026-12-18T15:35:21.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "f7417a06b4261aad0f8b4d118213a474263c6af27f02f03e2b2e3bc19266bec4",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "aitimes-dcd947a9",
+    "sourceId": "aitimes",
+    "title": "캐릭터닷AI, 200억 더 제시한 중국계 업체에 매각 거부...개인정보 유출 차단",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218623",
+    "publishedAt": "2026-12-18T15:49:49.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "d9ccce1681cd535e5c17ef36c2eacf5b0a5d28da7f1770a3b9d77e777b173c53",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "aitimes-ddd9493c",
+    "sourceId": "aitimes",
+    "title": "앤트로픽 다니엘라 아모데이, 미국 자수성가 여성 부호 1위...재산 43조원",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218624",
+    "publishedAt": "2026-12-18T15:54:25.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "6f009ae8a7308b9456ba348dd69097f81b6e53ea3ec8f06aa610d87743ecc077",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "aitimes-ded94acf",
+    "sourceId": "aitimes",
+    "title": "과기정통부, 2027년 안심 쇼핑·결제 위한 AI 에이전트 실증 추진",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218625",
+    "publishedAt": "2026-12-18T15:50:15.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "f69afa67556dc3c0946078c737754cae4ccbd066bb00528c6ed7f0ad374655b3",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "aitimes-dfd94c62",
+    "sourceId": "aitimes",
+    "title": "싱킹머신즈, 대화하며 여러 작업 동시에 처리하는 AI '잉클링 인터랙션' 공개",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218626",
+    "publishedAt": "2026-12-18T16:31:32.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "1217aeaf5981a64014adbab8673cabd42b28393b207801d32c7dff3e7255586e",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "aitimes-e2d9511b",
+    "sourceId": "aitimes",
+    "title": "구글, '제미나이 헬륨' 출시...오퍼스 5.5와 동급 성능에 비용은 3분의 1",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218629",
+    "publishedAt": "2026-12-19T06:07:52.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "4aa475bd9a573f6e618f4a0762c41ca37a0b72db0d515ca75f663fd08d2bb0c2",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "aitimes-ee426700",
+    "sourceId": "aitimes",
+    "title": "[12월18일] \"GTA 6도 수개월이면 만든다\"...발칵 뒤집힌 게임업계",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218592",
+    "publishedAt": "2026-12-19T07:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "2140cdbe663f49e9c0e85e45367aa917e1e500fc5aa98a155156be5cf0d37a31",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "aitimes-ef426893",
+    "sourceId": "aitimes",
+    "title": "클로드, 433년 전 셰익스피어 소송 기록 발굴...기존 역사 기록도 수정",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218593",
+    "publishedAt": "2026-12-18T16:56:50.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "09198d30072c98a93aadf8b2c26eccc95c3b364a316aef94c6e089e58a9db19a",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "aitimes-f0426a26",
+    "sourceId": "aitimes",
+    "title": "쇼핑 특화 AI 비서 '키링', 출시 한 달 가입자 10만 돌파",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218590",
+    "publishedAt": "2026-12-18T12:52:50.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "660526ecb23b2909fed8315ffeaddd20c1b4075960a7214bec7058d6f664558e",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "aitimes-f9427851",
+    "sourceId": "aitimes",
+    "title": "미스트랄, 오픈 모델 글로벌 3위로 도약...딥시크와 1점 차",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218599",
+    "publishedAt": "2026-12-18T16:47:10.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "b7514c8799599563f239019a8868d0cf580556a0a6c4f205885f3e00a4024f8b",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "apple-ml-2189fd76",
+    "sourceId": "apple-ml",
+    "title": "A Unified Framework for Probability Estimation of Data-Dependent Events",
+    "url": "https://machinelearning.apple.com/research/unified-framework-probability-estimation",
+    "publishedAt": "2026-12-10T00:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "d8f4750c3956d937c3bc3a8c86bf1947aad5b7f74a02c784f10c8f737aa11ac6",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "apple-ml-241f64b6",
+    "sourceId": "apple-ml",
+    "title": "Rubrics as Privileged Information for Open-Ended Generation",
+    "url": "https://machinelearning.apple.com/research/rubrics-privileged-information",
+    "publishedAt": "2026-12-07T00:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "23b3195157ebe471c422ec571d38635209c63d2095dbb8665c7df9e00174a1f1",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "apple-ml-30a588b9",
+    "sourceId": "apple-ml",
+    "title": "CoRe: Jointly Learning Contextual Representations for Understanding and Generation",
+    "url": "https://machinelearning.apple.com/research/core-contextual-representations",
+    "publishedAt": "2026-12-05T00:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "3755bede8067b43810830245660da714f459e7cb8a4eb514b5fc332bb1537d21",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "apple-ml-61d2147d",
+    "sourceId": "apple-ml",
+    "title": "ASTRA-bench: Evaluating Tool-Use Agent Reasoning and Action Planning with Personal User Context",
+    "url": "https://machinelearning.apple.com/research/astra-bench",
+    "publishedAt": "2026-12-10T00:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "ae85793b4f0bdf286e7afcadcce7d11ab3bc9d8d1d831e0aada527aea8604615",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "apple-ml-64f23d0e",
+    "sourceId": "apple-ml",
+    "title": "Scaling Laws for Speech-Only Language Models",
+    "url": "https://machinelearning.apple.com/research/scaling-laws-speech-models",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "2f2fc11a27d2ddc89545fd63b25c7dccdefc2ae8022bea30d01130c03971b6f7",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "apple-ml-7afd9b97",
+    "sourceId": "apple-ml",
+    "title": "Efficient Mixture-of-Experts with Speculative Decoding via Expert Coactivation",
+    "url": "https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "b8b8ff31286d96191cad7eeefc7ab84d7bbf5b71f1241bb2274689c35815ff6e",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "apple-ml-8d90ff39",
+    "sourceId": "apple-ml",
+    "title": "Knack: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks",
+    "url": "https://machinelearning.apple.com/research/knack-sample-efficient-learning",
+    "publishedAt": "2026-12-10T00:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "ec79415d76a1b8ac0a12461643b1770652ebd51a083c1836041f120f036888a7",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "apple-ml-c0d4624b",
+    "sourceId": "apple-ml",
+    "title": "PhotoPeel: Decomposing Photos into Multiple Layers",
+    "url": "https://machinelearning.apple.com/research/photopeel-layer-decomposition",
+    "publishedAt": "2026-12-16T00:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "00d8631394bd0c4924598216283124570b97cf929a3b46784402242d61236db2",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "apple-ml-c9c404ec",
+    "sourceId": "apple-ml",
+    "title": "AI Agents Need Persistent Awareness, Not Just External Memory",
+    "url": "https://machinelearning.apple.com/research/persistent-awareness-external-memory",
+    "publishedAt": "2026-12-09T00:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "1a1d306f374d8e414165103e23563af980df3b0bc5de33b3642a76bb682f505f",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "apple-ml-fe4eed99",
+    "sourceId": "apple-ml",
+    "title": "Where Taste Meets Intent: Relevance-Gated Personalization for Apple Music Search",
+    "url": "https://machinelearning.apple.com/research/relevance-gated-personalization",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "aece30b677b7581f534ae3f2dcdd0eedd2097d4b86dd39c54661d8ddba0d3cac",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "arstechnica-19680d18",
+    "sourceId": "arstechnica",
+    "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+    "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use",
+    "publishedAt": "2026-12-17T21:45:45.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "a7c59d128ab61707f95089f0f825711f5dc4fb8e643c72efc8abf6e109a28e58",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "arstechnica-87a0dded",
+    "sourceId": "arstechnica",
+    "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+    "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors",
+    "publishedAt": "2026-12-17T19:18:22.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "d8630e6d97a94e4315188cb8ec20055fc0406faabc0fd6814a71cf6eff0179b1",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "arstechnica-8a524c72",
+    "sourceId": "arstechnica",
+    "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+    "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option",
+    "publishedAt": "2026-12-18T16:33:45.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "e892bcf7e88f7ad8a5be28eb3d36cab629db2c54657ba33bd0b3dea6683fb6e9",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "arstechnica-9c88ed99",
+    "sourceId": "arstechnica",
+    "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+    "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away",
+    "publishedAt": "2026-12-18T21:59:31.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "e1828f456da041906ed32c9f8918bc1134ebf1c7bf95ed39af9b86d407a3f578",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "arstechnica-accf7a20",
+    "sourceId": "arstechnica",
+    "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+    "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help",
+    "publishedAt": "2026-12-18T17:00:22.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "64b5b91d1a25f9316c3054b7f00add024888a5c7ed8e03aa1666e5c2b16c1825",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "aws-ml-blog-0b014c49",
+    "sourceId": "aws-ml-blog",
+    "title": "Build and refine dashboards through conversation in AWS Quick",
+    "url": "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick",
+    "publishedAt": "2026-12-17T21:02:54.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "c7e77791514fde9f639da3b0b33ffcced69b608cc7bf86efc6d481c9bb9a5644",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "aws-ml-blog-0b22be80",
+    "sourceId": "aws-ml-blog",
+    "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock",
+    "publishedAt": "2026-12-16T19:53:32.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "0ef4d46ab57a08ffa10605dc8f5ac6e09d0f9578675beb81c5b86f0ec03cd4c1",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "aws-ml-blog-1029ba02",
+    "sourceId": "aws-ml-blog",
+    "title": "From baseline to best model: Customizing and hosting models with SageMaker AI optimizer",
+    "url": "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer",
+    "publishedAt": "2026-12-17T16:02:12.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "5613b330dc6229df6f533192fd8153d351cb4cc514a2ce464700f3ab67b66cda",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "aws-ml-blog-1d28433f",
+    "sourceId": "aws-ml-blog",
+    "title": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock",
+    "publishedAt": "2026-12-15T20:43:18.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "baabd486ded04a7b05496c14cc3d411e7c172cbb98316d850d2b89a2d4faba40",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "aws-ml-blog-4774bbbb",
+    "sourceId": "aws-ml-blog",
+    "title": "Harness engineering in practice: moving Deep Insight from development to production",
+    "url": "https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production",
+    "publishedAt": "2026-12-15T16:34:45.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "186df3bebbfda63af90840c69d535b2fe94e06011e7ac560e44ce9aeec22fb50",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "aws-ml-blog-4ca8dc25",
+    "sourceId": "aws-ml-blog",
+    "title": "Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore",
+    "url": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore",
+    "publishedAt": "2026-12-15T16:32:34.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "6f3ddaf364dae24c2fe909cf5c675b768d8d8ac65357bb850fa177956386bde8",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "aws-ml-blog-4e4c3cda",
+    "sourceId": "aws-ml-blog",
+    "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+    "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations",
+    "publishedAt": "2026-12-18T18:44:55.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "fdee4bc405ba76b8cc7ed2f518806d59905342d373f06bed73b05c797d7347db",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "aws-ml-blog-4fcaa839",
+    "sourceId": "aws-ml-blog",
+    "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+    "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs",
+    "publishedAt": "2026-12-16T20:36:31.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "b0331ff4b3e9dad872494a2edb80649b68ea6c5ef932834022d17d7286be7eff",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "aws-ml-blog-65b3db0b",
+    "sourceId": "aws-ml-blog",
+    "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
+    "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore",
+    "publishedAt": "2026-12-18T18:17:12.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "ee3c52ac3831a54df854a9c4f1aeda09362f67dbf663e075712d6a60873c5d3a",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "aws-ml-blog-798f61f4",
+    "sourceId": "aws-ml-blog",
+    "title": "Where to split large models across GPU nodes, Part 2: Inference",
+    "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference",
+    "publishedAt": "2026-12-17T16:07:06.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "ec97198e4c003a6440d68a06a027ab00e963dc72db00f234e59f6a397628b90a",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "aws-ml-blog-94d9b4fa",
+    "sourceId": "aws-ml-blog",
+    "title": "Where to split large models across GPU nodes, Part 1: Training",
+    "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training",
+    "publishedAt": "2026-12-17T16:07:20.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "90a56654dce037bdfa2b3fca7524d11fadb2bc243676b6f903386577c69de8d6",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "aws-ml-blog-9c7ace97",
+    "sourceId": "aws-ml-blog",
+    "title": "From pilot to production: What it takes to deploy AWS Quick at enterprise scale",
+    "url": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale",
+    "publishedAt": "2026-12-14T20:02:11.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "f9168b74d7cdc7555e54e3e442d67950471f2c6a16525bc5a878d9ef03946ce9",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "aws-ml-blog-a47c7c9d",
+    "sourceId": "aws-ml-blog",
+    "title": "How operations teams use AWS Quick to achieve operational excellence",
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence",
+    "publishedAt": "2026-12-17T18:12:48.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "300bc034b0775ad99d0fb5678fae6608448369bc9e8908cf8b469a0bd2c6b9b8",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "aws-ml-blog-c64bbc05",
+    "sourceId": "aws-ml-blog",
+    "title": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer",
+    "url": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer",
+    "publishedAt": "2026-12-15T19:22:56.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "cb31e474b25f031affc2bf6970d4053615dae8529d3aeb7027bffa3dadb7a253",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "aws-ml-blog-ca05ae97",
+    "sourceId": "aws-ml-blog",
+    "title": "Introducing GLM 5.4 on Amazon Bedrock",
+    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock",
+    "publishedAt": "2026-12-18T19:10:24.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "611cc9d4d1886494e18060e0b17d344f00db7f5cbc1eef1cc937e84ccbf35a55",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "aws-ml-blog-cbb8a3ee",
+    "sourceId": "aws-ml-blog",
+    "title": "Trust in Depth at work: Let agents do more, on your terms",
+    "url": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms",
+    "publishedAt": "2026-12-16T16:43:51.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "f0722d47124de9d9b3eddf1b2666fd6cd6ffb37060b8a760fbd83fbd05d31bc3",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "aws-ml-blog-d1b36d95",
+    "sourceId": "aws-ml-blog",
+    "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
+    "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands",
+    "publishedAt": "2026-12-14T18:44:07.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "29feb373656fe0a329a8e2d9f686e669ab6aaa4b8309309ba55c3ec350b2d48e",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "aws-ml-blog-e9fb4f15",
+    "sourceId": "aws-ml-blog",
+    "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
+    "url": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2",
+    "publishedAt": "2026-12-17T18:31:34.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "5471c08d87e42349989d932fa39ad95c9289fc92fcd0119cf1377c1fae17eb00",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "aws-ml-blog-f71ec6eb",
+    "sourceId": "aws-ml-blog",
+    "title": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
+    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring",
+    "publishedAt": "2026-12-15T19:38:01.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "814c9079b8bb1c926305b80b5a47fdf585959c65883ca2a5d0c5d4a99785b0f8",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "aws-ml-blog-f7c950d1",
+    "sourceId": "aws-ml-blog",
+    "title": "When answering isn’t enough: Moving from Q&A to chat agents in AWS Quick",
+    "url": "https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick",
+    "publishedAt": "2026-12-15T16:39:10.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "78554ae27d81ef6a0800c8b48442b4f430a95dd3a89e5a326b25e41b121fe15d",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "bbc-tech-73b8d457",
+    "sourceId": "bbc-tech",
+    "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+    "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2026-12-17T01:19:32.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "cb461b27d68064de3fa2766716507d97bc6e8cd53719daf15ab49491b92e055b",
+    "access": "ok",
+    "fields": [
+      "global",
+      "society"
+    ]
+  },
+  {
+    "id": "bbc-tech-94be07d4",
+    "sourceId": "bbc-tech",
+    "title": "Tech Life",
+    "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyy?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2026-12-01T20:30:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "eba61b6537c479d0a8c13a5adfc4e8a73f5946192f6ef7eb07482f67e2b34338",
+    "access": "ok",
+    "fields": [
+      "global",
+      "society"
+    ]
+  },
+  {
+    "id": "bbc-tech-9f2a4fb5",
+    "sourceId": "bbc-tech",
+    "title": "Tech Life",
+    "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyz?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2026-12-08T21:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "d9540651794efac098c055a460c0f2334d1eabee81dfa332d81b2a028db17f0b",
+    "access": "ok",
+    "fields": [
+      "global",
+      "society"
+    ]
+  },
+  {
+    "id": "bbc-tech-b42f0aa6",
+    "sourceId": "bbc-tech",
+    "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+    "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2026-12-18T07:06:04.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "f0215b0359e2d090d0149fae6ce06f18934d56d638c1bec8d5f075cbfc19a61a",
+    "access": "ok",
+    "fields": [
+      "global",
+      "society"
+    ]
+  },
+  {
+    "id": "bbc-tech-cb0edf4f",
+    "sourceId": "bbc-tech",
+    "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+    "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2026-12-17T03:28:01.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "5df428c574167296cbd0e5157ad0e554273fdd001715ad89fc5c697c74e6b608",
+    "access": "ok",
+    "fields": [
+      "global",
+      "society"
+    ]
+  },
+  {
+    "id": "bbc-tech-cc2e6943",
+    "sourceId": "bbc-tech",
+    "title": "Tech Life",
+    "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyx?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2026-11-24T21:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "a056377b6b50d7d48fbcb9834e220660bcd2504af164cbdf837826f3d3aeeedc",
+    "access": "ok",
+    "fields": [
+      "global",
+      "society"
+    ]
+  },
+  {
+    "id": "bbc-tech-cfc8a144",
+    "sourceId": "bbc-tech",
+    "title": "Tech Life",
+    "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz0?at_campaign=rss&at_medium=RSS",
+    "publishedAt": "2026-12-15T21:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "7335736c40d281467a9870fc760360d09052168f4b7bb16d9b9cdaa019278ee8",
+    "access": "ok",
+    "fields": [
+      "global",
+      "society"
+    ]
+  },
+  {
+    "id": "bloter-0050678e",
+    "sourceId": "bloter",
+    "title": "LS일렉트릭, 직류 신제품 TF 가동…반도체 변압기 상용화 채비",
+    "url": "https://www.bloter.net/news/articleView.html?idxno=681846",
+    "publishedAt": "2026-12-18T16:16:55.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "b4f2fecb9beaaeab00880d72b78bd2d11ec0a85430cc4f7a5bf3c63cf6ac9e37",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "bloter-55ac1603",
+    "sourceId": "bloter",
+    "title": "[AI기본법 Ver.2] 딥페이크 생성부터 유통까지 '식별마크' 단다",
+    "url": "https://www.bloter.net/news/articleView.html?idxno=681759",
+    "publishedAt": "2026-12-18T14:05:14.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "c3fbf870ec39b930b0ea95ba640d489d4a5d09a5bb89ae3aa7928f37ca6926f4",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "bloter-61ac28e7",
+    "sourceId": "bloter",
+    "title": "[AI기본법 Ver.2] AI 개발·제공·운용 세분화…법적 책임 명확히",
+    "url": "https://www.bloter.net/news/articleView.html?idxno=681755",
+    "publishedAt": "2026-12-18T14:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "66dce7685d681c5e2615b5823d0f46052a72047cc43073b94e102cd83b839d6b",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "bloter-6d4685c9",
+    "sourceId": "bloter",
+    "title": "AI발 해킹 위협에…법정형 2배·예방 기업엔 과징금 감경 [현장+]",
+    "url": "https://www.bloter.net/news/articleView.html?idxno=681803",
+    "publishedAt": "2026-12-18T14:28:22.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "8ec00041ca40161bffd20860de40905583d0a909cdb92765b21720d6c557aac6",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "bloter-6f4688ef",
+    "sourceId": "bloter",
+    "title": "[디깅노트] 대면과 비대면, 자리 바꾸는 인터넷은행과 시중은행",
+    "url": "https://www.bloter.net/news/articleView.html?idxno=681805",
+    "publishedAt": "2026-12-18T15:44:42.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "d44f72ae4aac3e2f7540a7ee4cfab642147b7e2d95d8503455f3f150ca195679",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "bloter-7248cc3f",
+    "sourceId": "bloter",
+    "title": "왕좌로 돌아온 삼성전자, 'D램 1위' 전망…범용·HBM '쌍끌이'",
+    "url": "https://www.bloter.net/news/articleView.html?idxno=681816",
+    "publishedAt": "2026-12-18T14:52:05.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "26275ddfcc9262299dcac741da7f433be44cde7923fda64cc277496821c424bc",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "bloter-7657dd15",
+    "sourceId": "bloter",
+    "title": "장벽 허문 비버롹스…AI 업은 인디, IP 확장·판로 노린다[현장+]",
+    "url": "https://www.bloter.net/news/articleView.html?idxno=681872",
+    "publishedAt": "2026-12-18T18:33:47.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "ce343b92d9f91857a1f06941a7f7394885e36af0b3f48f30e1e5c14a577fc629",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "bloter-7c5a251e",
+    "sourceId": "bloter",
+    "title": "구글·메타·삼성 만난 개인정보위…AI 안경 촬영 표시 권고 [현장+]",
+    "url": "https://www.bloter.net/news/articleView.html?idxno=681882",
+    "publishedAt": "2026-12-18T19:43:59.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "735196d2447ae48ff00c77f3ed2d9d4aa8343a1ba154f62267e6e4eeb98a9abe",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "bloter-814d610a",
+    "sourceId": "bloter",
+    "title": "[네이버 버드] AI는 나를 얼마나 알고 있을까",
+    "url": "https://www.bloter.net/news/articleView.html?idxno=681837",
+    "publishedAt": "2026-12-18T16:54:54.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "2c31c6f0a83c7afb860e1803abd25c5a5ce0d257907c173d2e7d18d9d643aade",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "bloter-815a2cfd",
+    "sourceId": "bloter",
+    "title": "[금융 人事 키워드] '2+1' 깬 우리은행…이명수 부행장 4년차 진입",
+    "url": "https://www.bloter.net/news/articleView.html?idxno=681887",
+    "publishedAt": "2026-12-18T19:04:19.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "c11fe78dc5d803312c208534f446f385276435f8950e0e79252642a81ba858d2",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "bloter-845c704d",
+    "sourceId": "bloter",
+    "title": "마이크론, AI 투자 확대 청신호 보냈지만…시장 회의론 여전",
+    "url": "https://www.bloter.net/news/articleView.html?idxno=681894",
+    "publishedAt": "2026-12-19T09:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "55162a1ab2db7712ff4c33c6d1610474f8c1377437ce6aeb94ff2e41a6c5bc50",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "bloter-cdb38eb0",
+    "sourceId": "bloter",
+    "title": "[AI기본법 Ver.2] 자율준수규약으로 고성능 AI 규제 유연하게",
+    "url": "https://www.bloter.net/news/articleView.html?idxno=681761",
+    "publishedAt": "2026-12-18T14:08:13.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "0a1436b3161631d47a5c05e502939be60932d6eb4036586b924696adf1e799be",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "bloter-f154cd1f",
+    "sourceId": "bloter",
+    "title": "SK스퀘어, FSK L&S 지분 SK네트웍스에 매각…AI·반도체 투자 집중",
+    "url": "https://www.bloter.net/news/articleView.html?idxno=681867",
+    "publishedAt": "2026-12-18T18:08:08.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "5e816c0c30d89e888fb5977ab750145442de20b95622f70dcd2d3508f6297771",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "bloter-f254ceb2",
+    "sourceId": "bloter",
+    "title": "AI 에이전트 '위임근육' 키우자는 피클…\"인프라 구축 과제\"",
+    "url": "https://www.bloter.net/news/articleView.html?idxno=681864",
+    "publishedAt": "2026-12-18T17:27:50.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "7e7cebd149a0a3a4b3dd824e6188e030c3c2a7d087c865df9de276490f8eebdc",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "cnbc-tech-14c65059",
+    "sourceId": "cnbc-tech",
+    "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+    "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+    "publishedAt": "2026-12-18T10:25:10.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "6045f3d8e14f393d2ac44fbd9d6b251949ec25ee3150c7198212947c2abb567f",
+    "access": "ok",
+    "fields": [
+      "economy",
+      "industry"
+    ]
+  },
+  {
+    "id": "cnbc-tech-2cdd9141",
+    "sourceId": "cnbc-tech",
+    "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+    "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+    "publishedAt": "2026-12-18T21:26:06.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "9b717fea641dfb5e547cea19eaee60d5bd1ba0c1b06d4c2192ca7b145ba19734",
+    "access": "ok",
+    "fields": [
+      "economy",
+      "industry"
+    ]
+  },
+  {
+    "id": "cnbc-tech-3508fde1",
+    "sourceId": "cnbc-tech",
+    "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+    "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+    "publishedAt": "2026-12-18T21:27:34.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "a4f9c0a789a7c9f354326cfce9a0ea8688f8ccdf78e1f9b4e0a89a2f25645120",
+    "access": "ok",
+    "fields": [
+      "economy",
+      "industry"
+    ]
+  },
+  {
+    "id": "cnbc-tech-365f511c",
+    "sourceId": "cnbc-tech",
+    "title": "Google launches Gemini Helium AI model that can cut coding costs",
+    "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+    "publishedAt": "2026-12-18T19:20:57.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "6f4a5936534ae88212654d600a2c15edb27236b6491f2e62b426771010ea5506",
+    "access": "ok",
+    "fields": [
+      "economy",
+      "industry"
+    ]
+  },
+  {
+    "id": "cnbc-tech-3d7ac170",
+    "sourceId": "cnbc-tech",
+    "title": "How managers can coach their teams as AI changes the job",
+    "url": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
+    "publishedAt": "2026-12-18T12:36:59.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "24fbd05cf8d10886d382e65a4b68966e106c02b583614ca50f14208ade6993c1",
+    "access": "ok",
+    "fields": [
+      "economy",
+      "industry"
+    ]
+  },
+  {
+    "id": "cnbc-tech-75049147",
+    "sourceId": "cnbc-tech",
+    "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+    "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+    "publishedAt": "2026-12-18T19:58:58.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "becb3d5649b3aec6f0ed2c50732db9674c90a64c935290cc7e9e0490fce05ef5",
+    "access": "ok",
+    "fields": [
+      "economy",
+      "industry"
+    ]
+  },
+  {
+    "id": "cnbc-tech-7de07a5c",
+    "sourceId": "cnbc-tech",
+    "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
+    "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
+    "publishedAt": "2026-12-17T18:01:52.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "cb2621af7b6fc3f8f39c6fe4f1b64787810fd96cb62bd24b7738f7e5dcbccd40",
+    "access": "ok",
+    "fields": [
+      "economy",
+      "industry"
+    ]
+  },
+  {
+    "id": "cnbc-tech-9291bb7d",
+    "sourceId": "cnbc-tech",
+    "title": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
+    "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+    "publishedAt": "2026-12-18T13:49:13.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "44f29a64dee86551353a759ebc554fe11246ada11c7267ebf401d5e3ba814ec9",
+    "access": "ok",
+    "fields": [
+      "economy",
+      "industry"
+    ]
+  },
+  {
+    "id": "cnbc-tech-b4c05dd4",
+    "sourceId": "cnbc-tech",
+    "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
+    "url": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
+    "publishedAt": "2026-12-17T19:53:03.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "68ca913ab47e6921d8a1ddfa234c023e32bbc645524b5086e2d4d7e208a69207",
+    "access": "ok",
+    "fields": [
+      "economy",
+      "industry"
+    ]
+  },
+  {
+    "id": "cnbc-tech-bfa37e77",
+    "sourceId": "cnbc-tech",
+    "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
+    "url": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
+    "publishedAt": "2026-12-17T13:06:02.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "94beab8cef9fb83c11b3aa9cd69b5eb0d2c5d2933676e5dc67aec8e8db7ea154",
+    "access": "ok",
+    "fields": [
+      "economy",
+      "industry"
+    ]
+  },
+  {
+    "id": "cnbc-tech-ea0a9077",
+    "sourceId": "cnbc-tech",
+    "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+    "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+    "publishedAt": "2026-12-18T22:13:40.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "45198ac4886f6c427815e7184500438ad0fa8b26b18124b834372ae9ea89e50b",
+    "access": "ok",
+    "fields": [
+      "economy",
+      "industry"
+    ]
+  },
+  {
+    "id": "cnbc-tech-f76e0382",
+    "sourceId": "cnbc-tech",
+    "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+    "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+    "publishedAt": "2026-12-17T14:30:01.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "d62a93647c1a15219d5fa2df418470dfb80379e0f50825ff366942ad1ba6512d",
+    "access": "ok",
+    "fields": [
+      "economy",
+      "industry"
+    ]
+  },
+  {
+    "id": "deepmind-blog-0ed5902b",
+    "sourceId": "deepmind-blog",
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+    "publishedAt": "2026-12-16T16:00:35.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "67d66dd36af03ba555debfbd1c0454d638145c5e5433e447f74624b6bf6d53ff",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "deepmind-blog-1b5e8c88",
+    "sourceId": "deepmind-blog",
+    "title": "Accurate, robust transcription for real-world audio",
+    "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
+    "publishedAt": "2026-12-10T17:06:40.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "b93553e942375efa0610d5919559cdd8b1b09760e3008bd37b577312cb53cb6b",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "deepmind-blog-3c49dfaf",
+    "sourceId": "deepmind-blog",
+    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+    "publishedAt": "2026-12-16T20:03:38.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "917255db281e5127ee78d5d2a6cf750b40f6cbe41df3d3927a4bdbf441c28090",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "deepmind-blog-42bab8ea",
+    "sourceId": "deepmind-blog",
+    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+    "publishedAt": "2026-12-01T17:01:46.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "57b14e0fb6935f1724721665e240fe7a429b156161de4273d8ce17e4972a6b61",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "deepmind-blog-43984648",
+    "sourceId": "deepmind-blog",
+    "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+    "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+    "publishedAt": "2026-12-01T16:58:29.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "1feb5d72ef0d6bf338c1dc15562e273318c86ec69d32adb14732ceff2d4f5d49",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "deepmind-blog-71fc1b5d",
+    "sourceId": "deepmind-blog",
+    "title": "Easing power grid congestion",
+    "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+    "publishedAt": "2026-12-11T14:59:34.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "f83a11c957c0614e232390607dd0a46444b547327886bffbaf32ce47b1923c7a",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "deepmind-blog-7b6bd83d",
+    "sourceId": "deepmind-blog",
+    "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+    "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity",
+    "publishedAt": "2026-11-24T13:07:53.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "59249ac2e227bcdd8f275ea0e0a0dbc89b4a37ed5f1759210fcce3f1fb883b3d",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "deepmind-blog-7e6897b0",
+    "sourceId": "deepmind-blog",
+    "title": "Finding faster quantum algorithms with agents and formal verification",
+    "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification",
+    "publishedAt": "2026-11-23T16:59:40.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "ee15084c01288d040a8ef4b17cc4536bf05f3df4f13ce1ec2dda718ced2734f2",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "deepmind-blog-828f366f",
+    "sourceId": "deepmind-blog",
+    "title": "Introducing Gemini Helium",
+    "url": "https://deepmind.google/blog/introducing-gemini-helium",
+    "publishedAt": "2026-12-08T14:20:38.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "f5144b2a067ddc623eaeb92df861546ed7cbd2580a4269262c4996ecf92b739a",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "deepmind-blog-aee6c57a",
+    "sourceId": "deepmind-blog",
+    "title": "Lyria 4: Evolving music generation into co-production",
+    "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
+    "publishedAt": "2026-12-15T18:01:30.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "acc4af2ed10e283581284ed5c50c2df68ef62a1df21e993b7d797d6dc34f0566",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "deepmind-blog-c288e491",
+    "sourceId": "deepmind-blog",
+    "title": "Nano Banana 3 brings precise creative control to your images",
+    "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+    "publishedAt": "2026-12-08T14:20:38.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "7671bb6007cc680fb2c01adb39452306f8e13786db784974db006f18c201559d",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "deepmind-blog-df56e610",
+    "sourceId": "deepmind-blog",
+    "title": "Gemini Decision 2: A frontier decision model",
+    "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
+    "publishedAt": "2026-12-15T09:55:26.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "c10de255b3143ec85f87cb5b11456d13d23fc443e3b489b2e170100296dd9d69",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "deepmind-blog-e88b5ce3",
+    "sourceId": "deepmind-blog",
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
+    "publishedAt": "2026-12-15T17:53:30.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "da0c28f75cd6c3e595342f36ecfe2c7f2601c10da08e235eb4ba002c868c156f",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "deepmind-blog-f61fea06",
+    "sourceId": "deepmind-blog",
+    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+    "publishedAt": "2026-12-10T13:59:25.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "c399a4b0141d447296bd3b2b90269dea40a1f4cc15691fed8c167e72b0137bea",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "digitaltoday-1e7adba0",
+    "sourceId": "digitaltoday",
+    "title": "아이텍, 운영자금 899억9994만원 조달 위해 주주배정 유상증자 결정",
+    "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723943",
+    "publishedAt": "2026-12-18T18:32:02.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "b270582dfcc2f17b8da885fa63e3cfcdf6df4e3519f363faaae1839d3ebbbce3",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "economy"
+    ]
+  },
+  {
+    "id": "digitaltoday-217d1ef0",
+    "sourceId": "digitaltoday",
+    "title": "日 국산 AI 새 얼굴 노에트라, 첫 LLM으로 美·中 오픈모델에 도전장",
+    "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723976",
+    "publishedAt": "2026-12-19T09:38:01.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "cc51e88d8aafbb0448616cc00f07543f1c1a539cc8d5dcda8e49a73fd5f28ea1",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "economy"
+    ]
+  },
+  {
+    "id": "digitaltoday-2278a355",
+    "sourceId": "digitaltoday",
+    "title": "동남합성, 최대주주 미원홀딩스 등 주식 2568주 감소…임원 김정돈 증여 영향",
+    "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723957",
+    "publishedAt": "2026-12-18T19:02:06.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "8fbce9bdd7fc4e2c3a09b0e838495f39294cc63fe315580e842ef933db20686c",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "economy"
+    ]
+  },
+  {
+    "id": "digitaltoday-227ae1ec",
+    "sourceId": "digitaltoday",
+    "title": "형지글로벌, 결손보전 위한 10대1 주식병합 임시주총 소집 결의",
+    "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723947",
+    "publishedAt": "2026-12-18T18:32:06.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "19229b8a606730c6e58f58fcdfd707319c8e82e7093d0b9cf2f7d17a058900a6",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "economy"
+    ]
+  },
+  {
+    "id": "digitaltoday-227d2083",
+    "sourceId": "digitaltoday",
+    "title": "샘 알트먼, 기본소득 대신 AI 토큰 지급 구상 제시",
+    "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723977",
+    "publishedAt": "2026-12-19T09:40:09.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "1fc470c4d07cf7dcfcd3bff0d17f106bd54250491f39ae6ce08abe4d9d96cc26",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "economy"
+    ]
+  },
+  {
+    "id": "digitaltoday-2378a4e8",
+    "sourceId": "digitaltoday",
+    "title": "디아이동일, 미국 Aniai 주식 162억959만원어치 취득 결정",
+    "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723958",
+    "publishedAt": "2026-12-18T19:32:01.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "b8d6d02a6a760b8d8b960eee57e9dcc89e38809708300ded18d6074f2aef6f7c",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "economy"
+    ]
+  },
+  {
+    "id": "digitaltoday-247d23a9",
+    "sourceId": "digitaltoday",
+    "title": "AI와 양자 공포론의 진짜 종착지는 무엇인가",
+    "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723975",
+    "publishedAt": "2026-12-19T09:31:34.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "7867034d9aff8297058c925183aeabcb23c564a8607b58fe1199cbf11d1abc51",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "economy"
+    ]
+  },
+  {
+    "id": "digitaltoday-257f63d3",
+    "sourceId": "digitaltoday",
+    "title": "앤트로픽 시총 2조달러 돌파…나스닥100 편입 앞두고 12% '급등'",
+    "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723968",
+    "publishedAt": "2026-12-19T07:39:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "66820b656bc2681c03edc7b86fcc783c06dfc0729f4276e69535b1f9d7326f99",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "economy"
+    ]
+  },
+  {
+    "id": "digitaltoday-287aeb5e",
+    "sourceId": "digitaltoday",
+    "title": "형지글로벌, 주권매매거래정지 기간 변경",
+    "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723949",
+    "publishedAt": "2026-12-18T18:32:08.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "541388d91a882ba016e58b380fa9bd8bd23cd2ad6b7a67c29653525a5f89c013",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "economy"
+    ]
+  },
+  {
+    "id": "digitaltoday-2e7f71fe",
+    "sourceId": "digitaltoday",
+    "title": "뉴욕증시 3일 연속 웃었는데…비트코인 4만5000달러 박스권",
+    "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723963",
+    "publishedAt": "2026-12-19T06:36:37.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "8c5316a759e46ad4f3d889ce214e898efd3b7ae8d5680e5b751fac946227cd8c",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "economy"
+    ]
+  },
+  {
+    "id": "digitaltoday-307f7524",
+    "sourceId": "digitaltoday",
+    "title": "유럽 재사용 로켓 또 지연…칼리스토는 2028년, 테미스는 일정도 못 잡아",
+    "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723965",
+    "publishedAt": "2026-12-19T07:39:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "10c0e2b7d690b82d717c8ea0c38488e2c58cc4c2608ac3455521237ae2550c02",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "economy"
+    ]
+  },
+  {
+    "id": "digitaltoday-327f784a",
+    "sourceId": "digitaltoday",
+    "title": "앤트로픽 엔지니어 \"AI 코딩 토큰 80%는 다듬기에 쓴다\"",
+    "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723967",
+    "publishedAt": "2026-12-19T07:39:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "5b871532061a1fdee0e057001043be990e31f05c475a75e147f9b3bee808b411",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "economy"
+    ]
+  },
+  {
+    "id": "digitaltoday-337f79dd",
+    "sourceId": "digitaltoday",
+    "title": "구글, 코딩 비용 20~30% 낮춘다는 '제미나이 헬륨' 공개",
+    "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723966",
+    "publishedAt": "2026-12-19T07:39:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "2bf3bf59ea3c4c3984a42b42e9d3f5b4ce34070d6ea155aeea6877e504f1bf15",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "economy"
+    ]
+  },
+  {
+    "id": "digitaltoday-3fefaa48",
+    "sourceId": "digitaltoday",
+    "title": "AI 영상으로 기업가치 '150억달러' 노린다…힉스필드의 성장 전략",
+    "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723811",
+    "publishedAt": "2026-12-18T21:02:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "68f0461573474ed4bfbe8c4f6acb31482490558862d1187103c48893d95e8ed6",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "economy"
+    ]
+  },
+  {
+    "id": "digitaltoday-9e86de13",
+    "sourceId": "digitaltoday",
+    "title": "폴라리스에이아이 10%이상주주 폴라리스세원, 소유 주식 수량 159만798주 증가…소유 지분율 8.18%p 상승",
+    "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723933",
+    "publishedAt": "2026-12-18T18:02:10.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "dd4a1e3cb3e80f95e64e2228d003f5247e82f5b6cb7d267531fa5b7f3a5a0707",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "economy"
+    ]
+  },
+  {
+    "id": "digitaltoday-a486e785",
+    "sourceId": "digitaltoday",
+    "title": "한성기업, 최대주주 임우근 등 주식 2만4788주 증가…계열사 한성수산식품 장내매수 영향",
+    "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723935",
+    "publishedAt": "2026-12-18T18:02:12.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "84ee8fd57111da289ab47ec9f6f5cbfb1c263b084d279456ba17962e2a64da8c",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "economy"
+    ]
+  },
+  {
+    "id": "digitaltoday-a786ec3e",
+    "sourceId": "digitaltoday",
+    "title": "한세엠케이, 최대주주 한세예스24홀딩스 등 주식 6만703주 증가…친인척 조영수 장내매수 영향",
+    "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723938",
+    "publishedAt": "2026-12-18T18:05:03.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "83c7df2dad85b5f5c976ab6dfd9c525783fff6bf94e4aca86b5443f9ecf96dbe",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "economy"
+    ]
+  },
+  {
+    "id": "etnews-07b7b859",
+    "sourceId": "etnews",
+    "title": "김민석, 전남광주 찾아 “예산 확보 총력”…당내 갈등엔 “어려울수록 절제해야”",
+    "url": "https://www.etnews.com/20261218000369",
+    "publishedAt": "2026-12-18T06:23:22.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "dc3d483b116d2149e5515db32968fadd7011ef8903b944abe9fe457eca7e778e",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "etnews-07ed78d8",
+    "sourceId": "etnews",
+    "title": "'엔비디아가 찾은' 삼성전기, 세종사업장서 '루빈'용 패키지 기판 샘플 투입 개시",
+    "url": "https://www.etnews.com/20261218000443",
+    "publishedAt": "2026-12-18T09:23:55.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "f2e94bf2bae5e8d28cee6959e32d0941f6e8035d10f0cc9942403b3bfd61e983",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "etnews-09eb3d67",
+    "sourceId": "etnews",
+    "title": "모두의 AI, 일평균 활성 이용자 63만명…120만 다운로드",
+    "url": "https://www.etnews.com/20261218000455",
+    "publishedAt": "2026-12-18T09:35:41.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "41ff51f62b5f8760dc7dc3806fd815a1e383a5dacbed854af95e800275c17d8c",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "etnews-09ed7bfe",
+    "sourceId": "etnews",
+    "title": "노동부, 13개 기관·88개 시스템 '데이터 지도' 연다…중앙부처 최초",
+    "url": "https://www.etnews.com/20261218000441",
+    "publishedAt": "2026-12-18T08:54:28.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "3e40fe696eae364b352c7804fe65f19b36d729a5f20a9cb95e3db78f74d2196a",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "etnews-0ced80b7",
+    "sourceId": "etnews",
+    "title": "'AI 정부 실험실' 해킹에 개발과제 69개 유출…행안부 “보안 관리 강화”",
+    "url": "https://www.etnews.com/20261218000446",
+    "publishedAt": "2026-12-18T09:10:18.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "c5bf6ec42f949c9f6604a43bddf5b4fe7d35844e652a0d49e30e3ec76cc101f3",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "etnews-2d63233a",
+    "sourceId": "etnews",
+    "title": "[무엇이든 리뷰] '갈아타영' 할 만해? 닷츠에 물어보니…올리브영 vs 무신사",
+    "url": "https://www.etnews.com/20261219000004",
+    "publishedAt": "2026-12-18T23:43:18.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "809d9b1e9db025a73d305014c977fea710c3f8d078b02615e5fdec4b0150cf76",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "etnews-2e6324cd",
+    "sourceId": "etnews",
+    "title": "AI 모델 개방성·시장 집중도 '역U자형 관계'…韓 AI 기업, 생태계 선점 경쟁",
+    "url": "https://www.etnews.com/20261219000005",
+    "publishedAt": "2026-12-18T23:43:49.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "1f5151b5483033f76365ddb6d3f46e5f3c2b4970f2ca8a5a367ab0ac318a65a2",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "etnews-7c2a3ded",
+    "sourceId": "etnews",
+    "title": "내년 정책금융 260조5000억원 공급…국민성장펀드와 역할 분담, AI·벤처 집중 지원",
+    "url": "https://www.etnews.com/20261218000299",
+    "publishedAt": "2026-12-18T05:08:45.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "a026b007c797357089af0f261746d89f351785c1145307801a4a3a5de801b7a9",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "etnews-7ff4f185",
+    "sourceId": "etnews",
+    "title": "스마트폰 화면 안 보여도 뚫렸다?… AI, 손가락 움직임만으로 비밀번호 추측",
+    "url": "https://www.etnews.com/20261218000413",
+    "publishedAt": "2026-12-18T21:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "0a1dfb289a6610d34ef54d8926ee5e21d979c6c5e5d13508b517d391f1367741",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "etnews-8ef08bf4",
+    "sourceId": "etnews",
+    "title": "“메모리 없어서 못판다” 역대급 실적 마이크론의 자신감…“삼전닉스도 끄떡 없다”",
+    "url": "https://www.etnews.com/20261218000472",
+    "publishedAt": "2026-12-18T13:08:41.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "5874e1e1e231ea7b5fce460dd3ef289d92b480f62e3d10f9ba083bcdc2780f9d",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "geeknews-23a9a699",
+    "sourceId": "geeknews",
+    "title": "선전에서 AI와 함께 15일 만에 만든 첫 하드웨어, 공기질 측정기 Piaf",
+    "url": "https://news.hada.io/topic?id=39245",
+    "publishedAt": "2026-12-18T17:44:27.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": null,
+    "access": "blocked",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "geeknews-2ac36f1f",
+    "sourceId": "geeknews",
+    "title": "Google, 대량 작업과 병렬 에이전트 실행에 최적화한 Gemini Helium 공개",
+    "url": "https://news.hada.io/topic?id=39250",
+    "publishedAt": "2026-12-18T18:41:43.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": null,
+    "access": "blocked",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "geeknews-53956365",
+    "sourceId": "geeknews",
+    "title": "Anna’s Archive 폐쇄의 아이러니",
+    "url": "https://news.hada.io/topic?id=39252",
+    "publishedAt": "2026-12-18T18:47:44.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": null,
+    "access": "blocked",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "geeknews-6668294a",
+    "sourceId": "geeknews",
+    "title": "Contabo가 털렸다. 피해가 얼마나 크냐고? Contabo도 그게 궁금하다",
+    "url": "https://news.hada.io/topic?id=39255",
+    "publishedAt": "2026-12-18T19:42:52.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": null,
+    "access": "blocked",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "geeknews-684b3433",
+    "sourceId": "geeknews",
+    "title": "Mathocalypse Tracker - 수학 난제 100개의 해결 현황과 AI 기여도를 추적하는 서비스",
+    "url": "https://news.hada.io/topic?id=39261",
+    "publishedAt": "2026-12-18T22:40:22.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": null,
+    "access": "blocked",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "geeknews-7c147089",
+    "sourceId": "geeknews",
+    "title": "Ask HN: HN에도 자체 /meet 페이지가 있어야 할까요?",
+    "url": "https://news.hada.io/topic?id=39256",
+    "publishedAt": "2026-12-18T19:45:52.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": null,
+    "access": "blocked",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "geeknews-8d519a00",
+    "sourceId": "geeknews",
+    "title": "Signal의 보안을 기계어 수준에서 정형 검증하기",
+    "url": "https://news.hada.io/topic?id=39262",
+    "publishedAt": "2026-12-18T23:33:21.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": null,
+    "access": "blocked",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "geeknews-a0cea27c",
+    "sourceId": "geeknews",
+    "title": "OpenAI, 실시간 영상을 보면서 동시에 듣고 말하는 GPT-Live-1.2 공개",
+    "url": "https://news.hada.io/topic?id=39253",
+    "publishedAt": "2026-12-18T18:50:44.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": null,
+    "access": "blocked",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "geeknews-e453d00e",
+    "sourceId": "geeknews",
+    "title": "JPEG 라이브러리 libjpeg-turbo의 미래",
+    "url": "https://news.hada.io/topic?id=39259",
+    "publishedAt": "2026-12-18T21:48:42.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": null,
+    "access": "blocked",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "geeknews-ed3401a6",
+    "sourceId": "geeknews",
+    "title": "Anthropic의 Rattle - x86 실행 파일까지 정형 검증하는 Rust 스타일 언어",
+    "url": "https://news.hada.io/topic?id=39251",
+    "publishedAt": "2026-12-18T18:44:43.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": null,
+    "access": "blocked",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "geeknews-f3e1d39a",
+    "sourceId": "geeknews",
+    "title": "Dive Makeup - Go로 만든 OpenAI Skydive 오픈소스 대안, 메모리 약 30MB",
+    "url": "https://news.hada.io/topic?id=39246",
+    "publishedAt": "2026-12-18T17:47:27.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": null,
+    "access": "blocked",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "google-ai-blog-00fec209",
+    "sourceId": "google-ai-blog",
+    "title": "Introducing EmbeddingGemma for Biomedicine",
+    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+    "publishedAt": "2026-12-17T17:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "843825ed1da7ed4875b4c4567d1ff90a5dc2881dea821f45e260b5e6409de280",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "google-ai-blog-06744439",
+    "sourceId": "google-ai-blog",
+    "title": "What artists taught us about creative tools in 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
+    "publishedAt": "2026-12-17T14:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "9d3594bbc3fe7d5f8e103abee066c168ec7f0e62cdbcd34ed4ee0792a68e2be0",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "google-ai-blog-1e8e2e37",
+    "sourceId": "google-ai-blog",
+    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
+    "publishedAt": "2026-12-07T18:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "254482bd37db128f0bcf0130a0f3ed6255c371955a026d0ac34f05441c5f55bd",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "google-ai-blog-2954b366",
+    "sourceId": "google-ai-blog",
+    "title": "New updates to SynthID Detector",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
+    "publishedAt": "2026-12-10T17:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "c0411a47c2c7b3b1f3e2a3d8b0f87d1d4a468c81d6d5f0334f1bf1c19e22563f",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "google-ai-blog-41ecd5b6",
+    "sourceId": "google-ai-blog",
+    "title": "Our work with the Farm Bureau to support U.S. farmers",
+    "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership",
+    "publishedAt": "2026-12-10T16:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "bfbf93b5274d8e4ae54ddc60bf83c3f6c9a0a440283ffd310f05a75e619bb383",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "google-ai-blog-466d6f80",
+    "sourceId": "google-ai-blog",
+    "title": "3 things we learned from 60 million AI interactions",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026",
+    "publishedAt": "2026-12-15T14:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "89803512d022f5c5052e55d60b7bbbf9a3d1886e827cad5a5453b320cc197967",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "google-ai-blog-4749b6b6",
+    "sourceId": "google-ai-blog",
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+    "publishedAt": "2026-12-16T16:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "67d66dd36af03ba555debfbd1c0454d638145c5e5433e447f74624b6bf6d53ff",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "google-ai-blog-530342f9",
+    "sourceId": "google-ai-blog",
+    "title": "The latest AI news we announced in November 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
+    "publishedAt": "2026-12-03T17:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "706ae73df317ef6c60b8418bbf0f9ab43a41474ad1b443fe18bc66cdb249f71d",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "google-ai-blog-59309ccb",
+    "sourceId": "google-ai-blog",
+    "title": "A more helpful creative agent in Google Flow",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+    "publishedAt": "2026-12-15T18:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "5932b844809f3c9792dba5f2c6924c55509b1d38b278291e8e38be9f7150f7e5",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "google-ai-blog-5950ebc3",
+    "sourceId": "google-ai-blog",
+    "title": "Playground is expanding to more countries and languages around the world.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion",
+    "publishedAt": "2026-12-10T17:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "89f2a90970a73e310a9004c138f6bf99bf7375ed091f469d13762e0a89a9f61b",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "google-ai-blog-62da97d6",
+    "sourceId": "google-ai-blog",
+    "title": "How scientists really use AI, according to new data",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
+    "publishedAt": "2026-12-15T15:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "c5b5cb3bc106d36accccbfa1e60088633e3e5f780482fc5b9c967f4e9018b3b0",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "google-ai-blog-656be74c",
+    "sourceId": "google-ai-blog",
+    "title": "Try your Google AI Ultra plan in eligible coding agents",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
+    "publishedAt": "2026-12-09T22:30:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "27f140f813388a9776fd06157cb5e506d3b6731940719d7e8d500dc51c0288a2",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "google-ai-blog-859938e3",
+    "sourceId": "google-ai-blog",
+    "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+    "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
+    "publishedAt": "2026-12-17T17:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "15e102eefce95776a60e36118160bc8608c830a4d459b36ad29667918d99fa8e",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "google-ai-blog-8edaaa35",
+    "sourceId": "google-ai-blog",
+    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "372d018d01e459ffc2fd5914129d06999ba91e762a5b95f90f5fd6bb7e245bcf",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "google-ai-blog-9541d7be",
+    "sourceId": "google-ai-blog",
+    "title": "We’re co-designing an AI research assistant for policymakers.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
+    "publishedAt": "2026-12-09T17:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "e7d90b9345483dae8f825f9a3f8ad0344d8d3a49343bd0555a1aa9f10ca1c038",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "google-ai-blog-98386d90",
+    "sourceId": "google-ai-blog",
+    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+    "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
+    "publishedAt": "2026-12-08T17:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "52ce143fb9c46cb36fca6f0d6a61e6fca66ca0dd3c13a4d59164a3f9c1f844ec",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "google-ai-blog-b76929e5",
+    "sourceId": "google-ai-blog",
+    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+    "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics",
+    "publishedAt": "2026-12-08T17:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "bceb397e90bfa89544f699aa36321798f3476e4ecb2779cd83bf5b2d657340b4",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "google-ai-blog-c67ea9cb",
+    "sourceId": "google-ai-blog",
+    "title": "Introducing mid-conversation instructions in the Gemini API",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+    "publishedAt": "2026-12-03T18:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "92b922ad82ab5e5054aae4fd33173fc723d54d64e5af5076e77aba00e77d17b9",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "google-ai-blog-c817f3ec",
+    "sourceId": "google-ai-blog",
+    "title": "Search Live adds new visual responses for your voice conversations.",
+    "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live",
+    "publishedAt": "2026-12-10T17:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "0900ca3e5edd01392029c803e4fe6be8b938f67a8a65aa7798c1f3ae80ed9df6",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "google-ai-blog-f5c9ae6c",
+    "sourceId": "google-ai-blog",
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
+    "publishedAt": "2026-12-15T17:30:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "da0c28f75cd6c3e595342f36ecfe2c7f2601c10da08e235eb4ba002c868c156f",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "hankyung-it-07f65e47",
+    "sourceId": "hankyung-it",
+    "title": "[단독] 네이버 버드, 'AI 진짜 리뷰' 도입한다…피클과 차별화 [정지은의 테크킥]",
+    "url": "https://www.hankyung.com/article/202612188904i",
+    "publishedAt": "2026-12-18T07:00:02.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "f11f6610d4dab55eb850b0bf24eb73764293b4c9dec701c033f2758852cf5d83",
+    "access": "ok",
+    "fields": [
+      "economy",
+      "industry"
+    ]
+  },
+  {
+    "id": "hankyung-it-1105af7b",
+    "sourceId": "hankyung-it",
+    "title": "[단독] 'AI 비서' 네이버 버드, 구매경험 담아 리뷰 쓴다",
+    "url": "https://www.hankyung.com/article/2026121894601",
+    "publishedAt": "2026-12-18T08:27:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "89a4347e16f8bdeb5164ba9da97afe0fea0e7ce3fae285b12f784dec7cd793b5",
+    "access": "ok",
+    "fields": [
+      "economy",
+      "industry"
+    ]
+  },
+  {
+    "id": "hankyung-it-240b27dc",
+    "sourceId": "hankyung-it",
+    "title": "엔비디아 3분의 1 가격이라니…'무서운 반격' 시작됐다",
+    "url": "https://www.hankyung.com/article/2026121895621",
+    "publishedAt": "2026-12-18T08:43:48.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "4053bdcd6b931d1c5a4fe62a7fec65282de5ceef25164e2f06475b13b390832a",
+    "access": "ok",
+    "fields": [
+      "economy",
+      "industry"
+    ]
+  },
+  {
+    "id": "hankyung-it-5f0253da",
+    "sourceId": "hankyung-it",
+    "title": "[속보] '모두의 AI' 출시 사흘간 일평균 203만 이용…활성 이용자 63만",
+    "url": "https://www.hankyung.com/article/2026121889547",
+    "publishedAt": "2026-12-18T05:40:41.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "56a87b396dadd3b31aeb93910f9e29c969776873290ba7868c2415d9202e193a",
+    "access": "ok",
+    "fields": [
+      "economy",
+      "industry"
+    ]
+  },
+  {
+    "id": "hankyung-it-6548004b",
+    "sourceId": "hankyung-it",
+    "title": "'자금난' 네오클라우드, AI 생태계 약한 고리 됐다",
+    "url": "https://www.hankyung.com/article/2026121895541",
+    "publishedAt": "2026-12-18T08:52:59.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "e70e30c389cfbb900d30c47e797cbec05fe1315bda2403287d9a7f7b7b72a492",
+    "access": "ok",
+    "fields": [
+      "economy",
+      "industry"
+    ]
+  },
+  {
+    "id": "hankyung-it-694a452e",
+    "sourceId": "hankyung-it",
+    "title": "엔비디아 '빈틈' 파고드는 韓NPU",
+    "url": "https://www.hankyung.com/article/2026121895551",
+    "publishedAt": "2026-12-18T08:52:47.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "e77e735440b97634c38354d9be999b441fcd99fa858d5ad118931b1fd982b0be",
+    "access": "ok",
+    "fields": [
+      "economy",
+      "industry"
+    ]
+  },
+  {
+    "id": "hankyung-it-714c905d",
+    "sourceId": "hankyung-it",
+    "title": "\"엔비디아 칩 너무 비싸\"…빅테크, 자체 가성비칩 쏟아낸다",
+    "url": "https://www.hankyung.com/article/2026121895561",
+    "publishedAt": "2026-12-18T08:53:47.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "a3a110544d7c82e6633346707cdfcadad6a31c287594c98fae8d5a5b234c2fd5",
+    "access": "ok",
+    "fields": [
+      "economy",
+      "industry"
+    ]
+  },
+  {
+    "id": "hankyung-it-98cbda28",
+    "sourceId": "hankyung-it",
+    "title": "사주에 AI 캐릭터 입혔더니…인스타·당근 제쳤다",
+    "url": "https://www.hankyung.com/article/202612188334i",
+    "publishedAt": "2026-12-18T02:01:26.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "091d70a92d8f8eb5666481698ef4c8195944c9251b3cd66153f71a1eba92fb04",
+    "access": "ok",
+    "fields": [
+      "economy",
+      "industry"
+    ]
+  },
+  {
+    "id": "hankyung-it-ceff3293",
+    "sourceId": "hankyung-it",
+    "title": "[속보] '모두의 AI' 출시 사흘 만에 앱 다운로드 120만건 돌파",
+    "url": "https://www.hankyung.com/article/2026121889557",
+    "publishedAt": "2026-12-18T05:41:04.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "9511b5035112ff4e49922f6858980bd5ecc74a0f236008e2f73d1ddfdefe98bb",
+    "access": "ok",
+    "fields": [
+      "economy",
+      "industry"
+    ]
+  },
+  {
+    "id": "hankyung-it-ebf31696",
+    "sourceId": "hankyung-it",
+    "title": "앤트로픽, 엔비디아 칩 구매 자금조달 추진",
+    "url": "https://www.hankyung.com/article/2026121771541",
+    "publishedAt": "2026-12-17T08:49:37.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "441b80fd382a48b29059b1526211549b0a7706ca22ddce65f2feb4cb095abfba",
+    "access": "ok",
+    "fields": [
+      "economy",
+      "industry"
+    ]
+  },
+  {
+    "id": "hankyung-it-fe078fb4",
+    "sourceId": "hankyung-it",
+    "title": "오픈AI \"방어자의 시간은 아직 남아 있다\"…내년 韓 보안 인재 1천명 양성",
+    "url": "https://www.hankyung.com/article/202612176784i",
+    "publishedAt": "2026-12-17T06:56:32.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "414df8185bca6f6464e37116c11d851191cbb239fdb83a4a8c2fdc535d0dabca",
+    "access": "ok",
+    "fields": [
+      "economy",
+      "industry"
+    ]
+  },
+  {
+    "id": "hf-blog-17d4494d",
+    "sourceId": "hf-blog",
+    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+    "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "publishedAt": "2026-12-18T05:00:13.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "41bdf1a7bc8c5cbbd7597ae7b338c6fa32e38a212fbe29f2224801ca823bd6b3",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "hf-blog-2c5aafb5",
+    "sourceId": "hf-blog",
+    "title": "Harness Adapters for All, Now!",
+    "url": "https://huggingface.co/blog/harness-adapters-for-all",
+    "publishedAt": "2026-12-07T00:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "92956ccaea5c19a15df45f8765f9ad3d695516864283f29ab231819f8b731fa6",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "hf-blog-31c3e344",
+    "sourceId": "hf-blog",
+    "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+    "url": "https://huggingface.co/blog/diffusersjs",
+    "publishedAt": "2026-12-15T00:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "01996846df31415b492d9822c6a566637f7d5e392e8b3a15ee7a1d84ba31b32b",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "hf-blog-3eada558",
+    "sourceId": "hf-blog",
+    "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+    "url": "https://huggingface.co/blog/recall-eval",
+    "publishedAt": "2026-12-09T00:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "40dfe9a008e945d0d333bb7dc04cfb1c9aa986fb54d84842d303133a211a8c45",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "hf-blog-41edd4b7",
+    "sourceId": "hf-blog",
+    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+    "url": "https://huggingface.co/blog/qwen4",
+    "publishedAt": "2026-12-04T00:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "8d998976f14e6e4ff5acbbc16ab1aaf7b13f46aa7a3debb4b06c8f5491c569a1",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "hf-blog-47687edb",
+    "sourceId": "hf-blog",
+    "title": "SmolSwarm: learning to collaborate through self-distillation",
+    "url": "https://huggingface.co/blog/smolswarm",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "4a4de20ffe4d52b870b9d657fe35159198c58b392195065fab7b2e2d3ac07c54",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "hf-blog-52c0425e",
+    "sourceId": "hf-blog",
+    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+    "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+    "publishedAt": "2026-12-15T15:13:08.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "6495289438ad46634ab6d8deab1e9a088d337030c6877ebd7b394cd974179db2",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "hf-blog-5e36288b",
+    "sourceId": "hf-blog",
+    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+    "publishedAt": "2026-12-15T15:47:52.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "3decc741474b9459978faf5a1ed5e9d4429ee8bfca9179d2c49895cc47a6938a",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "hf-blog-5eb33fe4",
+    "sourceId": "hf-blog",
+    "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+    "url": "https://huggingface.co/blog/video-trainium3",
+    "publishedAt": "2026-11-27T00:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "c92d7b7c61c96cf7bd3495ffc767723c2b256030d13b47de72d7bdd52581613e",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "hf-blog-64625b8d",
+    "sourceId": "hf-blog",
+    "title": "Phonon TTS now speaks 15 languages",
+    "url": "https://huggingface.co/blog/phonon-15-languages",
+    "publishedAt": "2026-12-10T00:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "d012cc8cc53ddbabdcb3c0758bfa4d9d1034a92622098da91da37ca0582c0946",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "hf-blog-65d4cf2c",
+    "sourceId": "hf-blog",
+    "title": "Hugging Face Memo Series",
+    "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+    "publishedAt": "2026-12-16T12:20:44.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "7e73479dc54156cca273af82fd76946067bcd1b11d71184512b8ccb463e08a6c",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "hf-blog-68f39acf",
+    "sourceId": "hf-blog",
+    "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+    "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+    "publishedAt": "2026-12-10T00:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "9ea07fafaba4bf82c5be6702ffb25bf2a87a9419c7a91cc465ce1ef9300f9401",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "hf-blog-6e3ddcfe",
+    "sourceId": "hf-blog",
+    "title": "Accelerating Color’s beta development with open models",
+    "url": "https://huggingface.co/blog/color-speech",
+    "publishedAt": "2026-12-10T00:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "a29a919beb7c032ff458e39d48257a127c6bafec7cad32f56f20e5dca5110ac5",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "hf-blog-6faf29d2",
+    "sourceId": "hf-blog",
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "publishedAt": "2026-12-17T19:24:18.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "5e5359d938687fedf593f6f5884e88b87f0ba11e11f680510cf9539b2cc63fcd",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "hf-blog-7114b0b1",
+    "sourceId": "hf-blog",
+    "title": "Post-quantum SSH on the Hub",
+    "url": "https://huggingface.co/blog/ssh-post-quantum",
+    "publishedAt": "2026-12-08T00:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "c79f363ed723a9a05d6b0e01407150b826b586bdcf1796fb9d708778f8b22562",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "hf-blog-85be1634",
+    "sourceId": "hf-blog",
+    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+    "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "6ecc865ff476a2fe92670279858b7e26f0cb3c03b116b94e93b3859214b0ac91",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "hf-blog-8ff43bb0",
+    "sourceId": "hf-blog",
+    "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+    "url": "https://huggingface.co/blog/phonon-small",
+    "publishedAt": "2026-12-15T00:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "3577ce421c425dc7be6e7a3a547e9e473fc6ca092dc31672738bbfb20341d4ab",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "hf-blog-97ae606c",
+    "sourceId": "hf-blog",
+    "title": "Edge AI in wonderland",
+    "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+    "publishedAt": "2026-11-30T11:16:32.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "3cbb81d4775d8fee5d4a066df03b79635cca5fdc934f2fca5ad5aa42b0c6abad",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "hf-blog-983b8199",
+    "sourceId": "hf-blog",
+    "title": "State of Open Source on Hugging Face: Fall 2026",
+    "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+    "publishedAt": "2026-11-30T22:15:02.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "c15e7365b1f0c2ee3b079ff6a1ef5fa7edae63da3ea74b7f0a10c49a96882b74",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "hf-blog-999e85e1",
+    "sourceId": "hf-blog",
+    "title": "Voice Code Bench joins the Open ASR Leaderboard",
+    "url": "https://huggingface.co/blog/voice-code-bench",
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "2cd07651f050ab270eabcf9c8e9e69da89b4767cdec2658d99f9cc9af42e02e3",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "hf-blog-afbdf1cf",
+    "sourceId": "hf-blog",
+    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+    "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+    "publishedAt": "2026-12-02T15:06:47.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "51a13014b3b4255c8dc4edf129875cc72373ac3fe35fc386841f0750c97c4bb8",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "hf-blog-b11b3a9e",
+    "sourceId": "hf-blog",
+    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+    "url": "https://huggingface.co/blog/tokenizers-v1-release",
+    "publishedAt": "2026-12-16T00:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "307e19e7da4f17948175c7989a6e5b5fe467647d713974538408bbbb1686470b",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "hf-blog-b536bfd1",
+    "sourceId": "hf-blog",
+    "title": "Evaluating agents entirely on the Hub",
+    "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+    "publishedAt": "2026-11-28T00:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "ec2b2e1d50ee791ad494a83fcfde62609afce08ea4510e2285f7bea6a985a0ec",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "hf-blog-baa1fb89",
+    "sourceId": "hf-blog",
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "dc9ecc09d4c99aa1920247a00a3738a64a66ae5ffe323005617188c7656b0e2b",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "hf-blog-c483a103",
+    "sourceId": "hf-blog",
+    "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+    "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+    "publishedAt": "2026-12-09T19:14:53.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "8bfba2a53eb09ab0587fec18fe331da388cc7830ec3eb14e7d0428cef055569c",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "hf-blog-d4a57c75",
+    "sourceId": "hf-blog",
+    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+    "publishedAt": "2026-11-30T15:10:01.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "624f22c2f1a8015161a42970115931523dbe92575907033e42ea387d8c5f951e",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "hf-blog-e5e61b8b",
+    "sourceId": "hf-blog",
+    "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+    "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+    "publishedAt": "2026-12-10T09:18:08.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "0f95fde03b1b6d65531d934dd476ac5471cabbedfbc0952361d899ae770a87a3",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "hf-blog-e642c565",
+    "sourceId": "hf-blog",
+    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "publishedAt": "2026-12-17T17:52:43.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "f65225a807d756fbd12f876bf18023a155865ea60e8a0bad9467226a513ba51c",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "hf-blog-ebf25efa",
+    "sourceId": "hf-blog",
+    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+    "url": "https://huggingface.co/blog/hf-s3ream",
+    "publishedAt": "2026-12-11T00:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "80b4bab7815d682b9e5867f5fa5cad8f7a405a15974f31109657ca66cf9ab105",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "hf-blog-f980adff",
+    "sourceId": "hf-blog",
+    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+    "url": "https://huggingface.co/blog/training-swarms-part-2",
+    "publishedAt": "2026-12-11T00:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "04d0bf2532887e1174f94c65f228b2f62f691d47f089e050067ddb5dcdc6bcc7",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "hn-00ca1639",
+    "sourceId": "hn",
+    "title": "AI companies said the quiet part out loud",
+    "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+    "publishedAt": "2026-12-17T21:33:07.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "631064b850e93019612b92c9932484f6d8d20226bfb02825e4eb0101335217f7",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy",
+      "economy",
+      "global",
+      "society"
+    ]
+  },
+  {
+    "id": "hn-06fc0250",
+    "sourceId": "hn",
+    "title": "How AI is impacting Math 55 at Harvard",
+    "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
+    "publishedAt": "2026-12-14T06:52:28.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": null,
+    "access": "blocked",
+    "fields": [
+      "industry",
+      "policy",
+      "economy",
+      "global",
+      "society"
+    ]
+  },
+  {
+    "id": "hn-176b20e6",
+    "sourceId": "hn",
+    "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
+    "url": "https://news.ycombinator.com/item?id=50922488",
+    "publishedAt": "2026-12-16T17:10:35.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "35ac1a1af61981bfea515dfed83dc833a826b151b933c63f7f1ae3eccc04e141",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy",
+      "economy",
+      "global",
+      "society"
+    ]
+  },
+  {
+    "id": "hn-1b54b97a",
+    "sourceId": "hn",
+    "title": "Ask HN: What is the point of LICENCE in the AI age?",
+    "url": "https://news.ycombinator.com/item?id=50954030",
+    "publishedAt": "2026-12-18T16:59:32.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "824751157b0e3ce0c91fb82fdd5faececc65b1fcd02e251029ceabde87a693ca",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy",
+      "economy",
+      "global",
+      "society"
+    ]
+  },
+  {
+    "id": "hn-329f914c",
+    "sourceId": "hn",
+    "title": "Brazil's Nubank will provide an MCP server for AI agents",
+    "url": "https://nu-mcp.nubank.com.br/?lang=en",
+    "publishedAt": "2026-12-15T01:24:02.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "53a459914258eeb52d8a8a98c3caa5c0af31353eb519d5ed4cb21899a54610ac",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy",
+      "economy",
+      "global",
+      "society"
+    ]
+  },
+  {
+    "id": "hn-366e8164",
+    "sourceId": "hn",
+    "title": "AI was cheap until we couldn't work without it",
+    "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it",
+    "publishedAt": "2026-12-15T21:57:34.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "25497c6ef57aa778185ac77953642590bafda8312295a16c2a4d741747ee9946",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy",
+      "economy",
+      "global",
+      "society"
+    ]
+  },
+  {
+    "id": "hn-4c4f8d78",
+    "sourceId": "hn",
+    "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
+    "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out",
+    "publishedAt": "2026-12-16T01:02:34.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "d4c6c6e329b5f18d9f8d0f70e01f679bbabbe549b4cb12e0cfe37f4ef6dc6bd8",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy",
+      "economy",
+      "global",
+      "society"
+    ]
+  },
+  {
+    "id": "hn-52818bc1",
+    "sourceId": "hn",
+    "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+    "url": "https://twitter.com/paulg/status/2132515722815316160",
+    "publishedAt": "2026-12-14T18:25:33.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": null,
+    "access": "blocked",
+    "fields": [
+      "industry",
+      "policy",
+      "economy",
+      "global",
+      "society"
+    ]
+  },
+  {
+    "id": "hn-54cb8cef",
+    "sourceId": "hn",
+    "title": "Allstate has been attacked almost continuously by AI tools",
+    "url": "https://www.allstate.com/serviceupdate",
+    "publishedAt": "2026-12-16T16:22:03.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "fc7df22c6afccf8d74f0efbcee3dfe1e2f6190fcf90b0d91c3489b41b4d0a86c",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy",
+      "economy",
+      "global",
+      "society"
+    ]
+  },
+  {
+    "id": "hn-799b6868",
+    "sourceId": "hn",
+    "title": "Ask HN: How do you deal with AI anxiety?",
+    "url": "https://news.ycombinator.com/item?id=50890747",
+    "publishedAt": "2026-12-14T14:50:12.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "d43dfc02ac432a636c97e943834cddebc650c7970acd2b8f64ab4b7f0b9c692b",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy",
+      "economy",
+      "global",
+      "society"
+    ]
+  },
+  {
+    "id": "hn-91c071e6",
+    "sourceId": "hn",
+    "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+    "url": "https://wisdomtable.ai/",
+    "publishedAt": "2026-12-16T23:02:25.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "5ba5d5b2e1eae6e2b6fdf004c00ff12363b58b70fd7a0093d33023903db32fbe",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy",
+      "economy",
+      "global",
+      "society"
+    ]
+  },
+  {
+    "id": "hn-98d70f28",
+    "sourceId": "hn",
+    "title": "AI attack tools are making margin calls on tech debt",
+    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt",
+    "publishedAt": "2026-12-16T03:26:39.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "9d84890424a0cc2cde0085618df863f185f6254ce0ce1997710e7d9e5b9c0217",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy",
+      "economy",
+      "global",
+      "society"
+    ]
+  },
+  {
+    "id": "hn-ac5677b4",
+    "sourceId": "hn",
+    "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+    "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+    "publishedAt": "2026-12-18T20:30:37.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": null,
+    "access": "blocked",
+    "fields": [
+      "industry",
+      "policy",
+      "economy",
+      "global",
+      "society"
+    ]
+  },
+  {
+    "id": "hn-c2367354",
+    "sourceId": "hn",
+    "title": "If AI takes all the jobs, what will people do all day?",
+    "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+    "publishedAt": "2026-12-17T13:40:46.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": null,
+    "access": "blocked",
+    "fields": [
+      "industry",
+      "policy",
+      "economy",
+      "global",
+      "society"
+    ]
+  },
+  {
+    "id": "hn-da28f917",
+    "sourceId": "hn",
+    "title": "Are radiologists out of a job? I tested 8 AI models to find out",
+    "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports",
+    "publishedAt": "2026-12-16T11:02:32.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "13ca533b30fcbd1f9971e7a7020d04f24092a34ad850d293563a984181c3852b",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy",
+      "economy",
+      "global",
+      "society"
+    ]
+  },
+  {
+    "id": "hn-ebac610f",
+    "sourceId": "hn",
+    "title": "Lies, Damned Lies, and AI Benchmarks",
+    "url": "https://hamel.dev/blog/posts/benchmarks",
+    "publishedAt": "2026-12-18T08:44:07.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "6f0127c36fc641c253ed6cd907d85f6b44b0ea0b4564f72c711ba3c164fe5ec2",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy",
+      "economy",
+      "global",
+      "society"
+    ]
+  },
+  {
+    "id": "hn-ec237c13",
+    "sourceId": "hn",
+    "title": "AI undermines decades of research on effective problem solving",
+    "url": "https://www.fast.ai/posts/2026-12-09-problem-finding",
+    "publishedAt": "2026-12-16T16:23:17.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "4b5864c779a36abcb4de3a9f16e7902f1a46d5dc3cc22409b576bd9be330b5ab",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy",
+      "economy",
+      "global",
+      "society"
+    ]
+  },
+  {
+    "id": "hn-f742ed9a",
+    "sourceId": "hn",
+    "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+    "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+    "publishedAt": "2026-12-18T18:16:57.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": null,
+    "access": "blocked",
+    "fields": [
+      "industry",
+      "policy",
+      "economy",
+      "global",
+      "society"
+    ]
+  },
+  {
+    "id": "hn-f8370994",
+    "sourceId": "hn",
+    "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+    "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+    "publishedAt": "2026-12-16T16:24:50.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": null,
+    "access": "blocked",
+    "fields": [
+      "industry",
+      "policy",
+      "economy",
+      "global",
+      "society"
+    ]
+  },
+  {
+    "id": "hn-ff13d174",
+    "sourceId": "hn",
+    "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+    "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16",
+    "publishedAt": "2026-12-16T15:54:59.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": null,
+    "access": "blocked",
+    "fields": [
+      "industry",
+      "policy",
+      "economy",
+      "global",
+      "society"
+    ]
+  },
+  {
+    "id": "ieee-spectrum-ai-13b16b36",
+    "sourceId": "ieee-spectrum-ai",
+    "title": "The Proof That Shook Mathematics",
+    "url": "https://spectrum.ieee.org/riemann-ai-proof",
+    "publishedAt": "2026-12-02T16:00:01.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "b5a45c5313208d95f9cb1f8790fc7a571a54615ace6828f904e4a619124bc189",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "ieee-spectrum-ai-1460e812",
+    "sourceId": "ieee-spectrum-ai",
+    "title": "Brazil Bets on Building Its Own AI Capabilities",
+    "url": "https://spectrum.ieee.org/brazil-ai-supercomputers-llms",
+    "publishedAt": "2026-12-07T14:00:01.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "2f41fd75db7b226e088589841d6c5e02b5ad24736da23ce4541cf5d673bd520a",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "ieee-spectrum-ai-1679f6c6",
+    "sourceId": "ieee-spectrum-ai",
+    "title": "Anthropic’s Claude Still Falls for Old Jailbreak Exploits",
+    "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+    "publishedAt": "2026-12-04T14:00:01.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "ee80330706dbd96f4e57452dd2195b09b2736e974782e714656f3f223987ca5d",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "ieee-spectrum-ai-19f581d5",
+    "sourceId": "ieee-spectrum-ai",
+    "title": "This ER Doctor Became a Hospital’s First Clinical AI Engineer",
+    "url": "https://spectrum.ieee.org/clinical-ai-engineer-dinesh-rai",
+    "publishedAt": "2026-11-27T14:00:01.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "02d799df1216b154698aea211427162ec58d6c792f3c8fbd06a093c631fec7cb",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "ieee-spectrum-ai-29bbcd28",
+    "sourceId": "ieee-spectrum-ai",
+    "title": "New Data Center Demos an Energy-Saving Mode",
+    "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+    "publishedAt": "2026-12-09T14:00:01.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "6fe1aa7a4213f1e1f3b6f1c20d7360837ac3172e3a4c39ecf4857daf1944af50",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "ieee-spectrum-ai-3bd5576f",
+    "sourceId": "ieee-spectrum-ai",
+    "title": "Humans Have Rights. Machines Do Not.",
+    "url": "https://spectrum.ieee.org/human-vs-machine-rights",
+    "publishedAt": "2026-12-11T13:06:01.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "b99d850033a5cc2eb29c27a7305f8190930172444547fb4585db92555f5e0bbd",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "ieee-spectrum-ai-40348019",
+    "sourceId": "ieee-spectrum-ai",
+    "title": "Could Hardwired Hardware Pause Frontier AI Development?",
+    "url": "https://spectrum.ieee.org/hardwired-pause-ai-frontier-models",
+    "publishedAt": "2026-12-17T14:00:01.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "e678531449a8c56d49e514c43d5ae668df0d343b6551e7f0be31e86b7d0e6aa1",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "ieee-spectrum-ai-4d8359b4",
+    "sourceId": "ieee-spectrum-ai",
+    "title": "Chinese Startup Builds AI Micro-Models for 2G Phones, Small Robots",
+    "url": "https://spectrum.ieee.org/tiny-ai-models-china-startup",
+    "publishedAt": "2026-12-15T13:00:01.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "556ccbcf9cc53367a2b7df45da9fe76306bdd13ed17423e64f6ebe3394c3ce3c",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "ieee-spectrum-ai-5a201f3c",
+    "sourceId": "ieee-spectrum-ai",
+    "title": "AI Agents Are Handling People’s Money—What if They Make Mistakes?",
+    "url": "https://spectrum.ieee.org/agentic-ai-in-banking-finance",
+    "publishedAt": "2026-12-14T13:00:01.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "22a136725df4676c480c3d07def2201a1d83f77107d1baae3b57d4d138735ab8",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "ieee-spectrum-ai-73ffe286",
+    "sourceId": "ieee-spectrum-ai",
+    "title": "Meet Shepherd, the Meta-Agent Keeping Rogue AI in Check",
+    "url": "https://spectrum.ieee.org/ai-agent-manager",
+    "publishedAt": "2026-11-19T15:00:03.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "3be396b9990f7e551583bb6746329fe6e6dfcb9da675b89cdb04ebacbf32617c",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "ieee-spectrum-ai-9a55cab7",
+    "sourceId": "ieee-spectrum-ai",
+    "title": "AI Safety Has a Lot to Learn From Aviation",
+    "url": "https://spectrum.ieee.org/ai-safety-aviation-lessons",
+    "publishedAt": "2026-12-03T16:00:02.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "5a19ce13faa9446e5f789d0a321c5e30ba36ffb6aa8a820d57274752a82e57c2",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "ieee-spectrum-ai-a5044b4a",
+    "sourceId": "ieee-spectrum-ai",
+    "title": "Poetry for Engineers: Prompt Engineering for Odysseus",
+    "url": "https://spectrum.ieee.org/poetry-for-engineers-odysseus",
+    "publishedAt": "2026-11-28T14:00:01.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "0131751ceafcc2f782d00837cac119513b0dfa1d3a66e322530958b013302d55",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "ieee-spectrum-ai-b0080fd8",
+    "sourceId": "ieee-spectrum-ai",
+    "title": "AI Feature Films Test the Limits of Model Consistency",
+    "url": "https://spectrum.ieee.org/ai-movie-seedance-sora-films",
+    "publishedAt": "2026-12-09T16:33:29.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "aab224c68267a4887790ac0c8d6d08c8911ed0bbdb13bfc141844f67ee0790c6",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "ieee-spectrum-ai-b991741e",
+    "sourceId": "ieee-spectrum-ai",
+    "title": "Forensic Analysis Reveals Chip Origins of Open-Weight AI Models",
+    "url": "https://spectrum.ieee.org/ai-model-forensics-chip-origins",
+    "publishedAt": "2026-12-12T14:00:01.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "67a5a2bbe0f41657cbe81f53aa52bf762561a6121f1c36e07df7ee8eeed1407f",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "ieee-spectrum-ai-bac883df",
+    "sourceId": "ieee-spectrum-ai",
+    "title": "The Solution to AI Slop Code May Be Formal Verification",
+    "url": "https://spectrum.ieee.org/formal-verification-code",
+    "publishedAt": "2026-12-16T16:00:02.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "84afa20997d21e83504b366e3aa1fc1ad96fed08934ee8e1a00939b9b65a2046",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "ieee-spectrum-ai-c07a2976",
+    "sourceId": "ieee-spectrum-ai",
+    "title": "AI Agents Guide Robot to Paint With More Dynamic Brushstrokes",
+    "url": "https://spectrum.ieee.org/ai-painting-dynamic-brushstroke",
+    "publishedAt": "2026-12-14T15:30:01.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "7be7558ffd06fd9c160d3174ef43634a8013aefc8037c0421fc64320ec9706c6",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "ieee-spectrum-ai-c8c501ae",
+    "sourceId": "ieee-spectrum-ai",
+    "title": "Why Does Voice AI Still Struggle With Kenyans’ Speech?",
+    "url": "https://spectrum.ieee.org/swahili-speech-recognition",
+    "publishedAt": "2026-11-24T12:00:03.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "cf7339461131b79ba4030fe80b5d4a8e932adb399c124cfa4420d61a0fca6d1b",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "ieee-spectrum-ai-eede3e47",
+    "sourceId": "ieee-spectrum-ai",
+    "title": "AWS Bets Formal Logic Can Keep AI Agents in Line",
+    "url": "https://spectrum.ieee.org/aws-greenlight-formal-logic-agents",
+    "publishedAt": "2026-12-01T16:30:02.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "21062dc6764dcc9620472d2e36c736a0dd880893ded45e70c2577db76f1d1d0d",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "ieee-spectrum-ai-f7a16f45",
+    "sourceId": "ieee-spectrum-ai",
+    "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
+    "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
+    "publishedAt": "2026-12-15T09:00:02.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "61efc650f2082f9ce0a519f0a9d29f99fb29f045ded34460a417ec1f1d2ab042",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "meta-newsroom-1bf6754f",
+    "sourceId": "meta-newsroom",
+    "title": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+    "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being",
+    "publishedAt": "2026-12-18T20:00:47.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "26372d6fcca54c43ae1ec7e4caab7ca8f7c731213aff270266e6efcf9e5b37da",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "meta-newsroom-9a20ebb5",
+    "sourceId": "meta-newsroom",
+    "title": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
+    "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone",
+    "publishedAt": "2026-12-16T05:16:27.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "90596ad9a87dc6bb65714f63975a9158b5f5209ea81d08182552e4c536c03299",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "microsoft-blog-1c7eac79",
+    "sourceId": "microsoft-blog",
+    "title": "AI safety can&#8217;t wait&#8212;We need bold action now to protect the public",
+    "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait",
+    "publishedAt": "2026-12-08T12:00:02.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "0157d731387bb636e67adb191fdfb1747a18f519e95fdc2301198c9a76d934c0",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "mit-tr-2bd820d5",
+    "sourceId": "mit-tr",
+    "title": "Modernizing enterprise infrastructure for AI",
+    "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai",
+    "publishedAt": "2026-12-16T13:30:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "c0f4acf8863c3dc9d8c9406899a3b47335c3bb44a543a9ae9f756dc36551b384",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy",
+      "society"
+    ]
+  },
+  {
+    "id": "mit-tr-48b22a0c",
+    "sourceId": "mit-tr",
+    "title": "The Download: AI&#8217;s year in 10 charts and China&#8217;s grip on rare earths",
+    "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths",
+    "publishedAt": "2026-12-17T13:10:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "fab8e93ff87a47c8c4aca4a2b28bfbd2ddda60d9baa27db1349ea5c8340ff9c0",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy",
+      "society"
+    ]
+  },
+  {
+    "id": "mit-tr-ae0f1623",
+    "sourceId": "mit-tr",
+    "title": "The shocking methane math of the data center boom",
+    "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom",
+    "publishedAt": "2026-12-18T10:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "eb40dbf1a08cc4ab40203696c201b494be35d904402ff35156593507c455b9ad",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy",
+      "society"
+    ]
+  },
+  {
+    "id": "mit-tr-b5a53743",
+    "sourceId": "mit-tr",
+    "title": "Why is the world so worried about China’s control of rare earths?",
+    "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china",
+    "publishedAt": "2026-12-17T11:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "2c89316dd43ce977f63fda6572cc1152f51f045969f163562ae3d8934daa2de8",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy",
+      "society"
+    ]
+  },
+  {
+    "id": "mit-tr-bd88a66a",
+    "sourceId": "mit-tr",
+    "title": "The Download: The internet&#8217;s bot takeover and introducing AI @ Work",
+    "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work",
+    "publishedAt": "2026-12-16T14:10:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "583a2566cbaf784d2d953568d1d2b52505710bd3c73afd569463898f77c891b4",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy",
+      "society"
+    ]
+  },
+  {
+    "id": "mit-tr-bf209a8c",
+    "sourceId": "mit-tr",
+    "title": "These 10 charts show what changed in AI in 2026",
+    "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026",
+    "publishedAt": "2026-12-17T09:40:09.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "ba910d8df6688afec42178d88355110d090666981cac836a64e194f6b8fa8a23",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy",
+      "society"
+    ]
+  },
+  {
+    "id": "ms-research-4cb567f7",
+    "sourceId": "ms-research",
+    "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+    "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn",
+    "publishedAt": "2026-11-30T17:00:54.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "d06e856e9c1b00181270b26021e2a5909d2aa8c23a38b7e719097ee480b8b45c",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "ms-research-6d9eb166",
+    "sourceId": "ms-research",
+    "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+    "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026",
+    "publishedAt": "2026-12-11T02:00:19.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "4df61a777fa91458383475f7e723760f00c90915c5a2a70d70770b66e693e846",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "ms-research-6e4765c4",
+    "sourceId": "ms-research",
+    "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+    "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists",
+    "publishedAt": "2026-12-14T17:01:03.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "534b34b3c53b8eb51a6a379c9f855429a8f3c08540234a598cbf22afb4fc4fff",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "nvidia-blog-00848c17",
+    "sourceId": "nvidia-blog",
+    "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian",
+    "publishedAt": "2026-12-02T01:19:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "e0875b9d5085287f57f8e08210ea427eddbf37116cb780106bd03591d7ed6d72",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "nvidia-blog-108742a9",
+    "sourceId": "nvidia-blog",
+    "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+    "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better",
+    "publishedAt": "2026-12-14T17:00:57.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "0ee4978064edb7f4b4b19b6509e49273025bfe2c21e4918aa65f841dda252f17",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "nvidia-blog-3bdd59d2",
+    "sourceId": "nvidia-blog",
+    "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+    "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit",
+    "publishedAt": "2026-12-01T10:00:47.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "e2d222fa5049fbd4f9cf2a8e189c972a95343d4f54ab23bf0f93e6627d381329",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "nvidia-blog-427a215f",
+    "sourceId": "nvidia-blog",
+    "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+    "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents",
+    "publishedAt": "2026-12-17T17:00:35.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "a35b30ef56fb4b4692a53c5e8deac08dba551be2a26cdd8f15aad54bfd8553cf",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "nvidia-blog-8587b1bd",
+    "sourceId": "nvidia-blog",
+    "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+    "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai",
+    "publishedAt": "2026-12-01T18:00:22.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "d36c601ba114bbbaa59f506c038c2f224d439135d4ecd41a38f1101cdeffdad0",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "nvidia-blog-8a846558",
+    "sourceId": "nvidia-blog",
+    "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare",
+    "publishedAt": "2026-12-03T16:00:33.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "94bf03b9c2e0012c40768b25cf6154f39767e7d65aeb7564b57184a49008bd76",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "nvidia-blog-9e7762b4",
+    "sourceId": "nvidia-blog",
+    "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+    "url": "https://blogs.nvidia.com/blog/neurips-open-models-research",
+    "publishedAt": "2026-12-07T22:09:17.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "106115a4279305a868f0709b56733834e9e01954483a3d7e3158e53e750eac7c",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "nvidia-blog-e4ed0526",
+    "sourceId": "nvidia-blog",
+    "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer",
+    "publishedAt": "2026-12-03T23:53:06.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "87e73ffcfcf881eeedb55aeac72d2d71a6592f08cab26a99d4190a0e66fba4f9",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "nvidia-blog-f5c1ad7d",
+    "sourceId": "nvidia-blog",
+    "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+    "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai",
+    "publishedAt": "2026-12-01T10:00:52.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "8cbf5a2d739f6b4787e1fd663bafe20219a5019618a5dae2fbb2a9851b9ad0b2",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "openai-news-099f4a00",
+    "sourceId": "openai-news",
+    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+    "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "publishedAt": "2026-12-14T00:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "23c6287ddb33ff948dc71f7202217461159f6e65e2f8079ebb502ab681936a46",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "openai-news-1d186bc6",
+    "sourceId": "openai-news",
+    "title": "Global post-election report",
+    "url": "https://openai.com/index/global-post-election-report",
+    "publishedAt": "2026-12-17T17:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "f96ff68494d5a7ffc9ef023d935b91b5c4fe6f692e4d29bf9309ef66647b95e7",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "openai-news-2aebf40d",
+    "sourceId": "openai-news",
+    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "publishedAt": "2026-12-14T00:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "d4d5ecade4eb8d04a98db7557ef5ad46a4e1990d9b8b67483805aee4b6ed754c",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "openai-news-2ddf6fd7",
+    "sourceId": "openai-news",
+    "title": "The judgement bubble",
+    "url": "https://openai.com/index/the-judgement-bubble",
+    "publishedAt": "2026-12-15T18:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "dfa1ce6bce8b80277110cb399fbb2254d4cbaa1a914b22b26f846c0732bae88b",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "openai-news-314bfea9",
+    "sourceId": "openai-news",
+    "title": "How Deutsche Telekom turns conversation into connection",
+    "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "publishedAt": "2026-12-16T00:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "1431a7ea18e4e5a4efc5563784172e8ed64bbe12f33d49816d0356d76e18ae09",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "openai-news-3558f4dd",
+    "sourceId": "openai-news",
+    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+    "url": "https://openai.com/index/norad-tracks-santa-2026",
+    "publishedAt": "2026-12-14T20:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "1930ccbd79bd013892c1299ec53c6adec06eb7144993ec6f61ce10376f03025f",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "openai-news-3a52bc04",
+    "sourceId": "openai-news",
+    "title": "How Meesho lets AI clear low-risk pull requests",
+    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+    "publishedAt": "2026-12-15T08:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "1d5949cff307edc0f9db38758c91fa4f7a9ac6ca7297374e685ada79b9f34b8c",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "openai-news-3b0c0e69",
+    "sourceId": "openai-news",
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "c2bbfff6da759d438781c8287a39036618cdd389d705ef995a513faea22a9964",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "openai-news-3f9f1167",
+    "sourceId": "openai-news",
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "publishedAt": "2026-12-18T08:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "6b9b8f17394ad3c5b410ce706ae92638c9c748652089d56edd31f8bae344b9df",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "openai-news-402e7313",
+    "sourceId": "openai-news",
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "url": "https://openai.com/index/human-oversight-of-ai-research",
+    "publishedAt": "2026-12-18T11:30:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "1bef1f63f5e6d6191d6813a1bb9d7b969c4facf239f899c7823aae352b934b8e",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "openai-news-4b08c812",
+    "sourceId": "openai-news",
+    "title": "Investing in San Francisco",
+    "url": "https://openai.com/index/investing-in-san-francisco-housing",
+    "publishedAt": "2026-12-10T15:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "b7789c9359f807efb856a09f4126ee782068997ce76198e150c17c953cf52255",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "openai-news-55570a84",
+    "sourceId": "openai-news",
+    "title": "Meet Skydive",
+    "url": "https://openai.com/index/meet-skydive",
+    "publishedAt": "2026-12-14T18:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "8aff3f3cae57e4266b7cafefae86b7b42f4e7ae09701d29bd3a7823d90de4692",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "openai-news-646ea24f",
+    "sourceId": "openai-news",
+    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+    "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+    "publishedAt": "2026-12-09T18:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "0392d930a96b3d78f565ae166e980a9b88d45fab8ce15292c3a1fe40f2243248",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "openai-news-65ecd5ca",
+    "sourceId": "openai-news",
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "url": "https://openai.com/business/customer-stories/perfectted",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "732c0da3d0f93fe3915eeb2cb533b3f019381493eed8793c62fd94a6405552a9",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "openai-news-6b1ed245",
+    "sourceId": "openai-news",
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "publishedAt": "2026-12-11T00:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "ce63e9b916843ea6c0a1e160fa468e410d652d561aeca6696b904ea67e8a613f",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "openai-news-7a8be642",
+    "sourceId": "openai-news",
+    "title": "Honoring human rights defenders",
+    "url": "https://openai.com/index/honoring-human-rights-defenders",
+    "publishedAt": "2026-12-10T14:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "0f2497c6391b82534a5d9c983d21f47aa0a259c9a27102e3feee19c7f66193cb",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "openai-news-92a6d37a",
+    "sourceId": "openai-news",
+    "title": "Market beyond your means",
+    "url": "https://openai.com/index/market-beyond-your-means",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "b89f297d59df6df7c51b20d3626690d8d7ec284677edbfe413fd0b18e3f49002",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "openai-news-9d914005",
+    "sourceId": "openai-news",
+    "title": "AI use is accelerating. So is the gap between companies.",
+    "url": "https://openai.com/index/enterprise-ai-in-2027",
+    "publishedAt": "2026-12-15T06:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "6563f027b4615506ff414b75234eb45054524776a54fb44cb730dfd5f87641cc",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "openai-news-a6e3476f",
+    "sourceId": "openai-news",
+    "title": "Is insurance the answer?",
+    "url": "https://openai.com/index/is-insurance-the-answer",
+    "publishedAt": "2026-12-14T18:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "06698c0f1e49dc3e1ce75a972dbfece5c18392bed63a340a65a3b48c8f6eebad",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "openai-news-ab5b9a26",
+    "sourceId": "openai-news",
+    "title": "How we built Intelligent UI in ChatGPT",
+    "url": "https://openai.com/index/how-we-built-intelligent-ui",
+    "publishedAt": "2026-12-18T08:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "9efaa931dde20bd7f1483a57426298b2b5d478c153a2ca545a9203337f4b7ea1",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "openai-news-b0cc563a",
+    "sourceId": "openai-news",
+    "title": "Introducing GPT‑6.3 Astra",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "publishedAt": "2026-12-11T19:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "fd38bce90f445362e30e88063bcc4eb8132b2edcc06b0118c2b1c1d1c08b00c5",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "openai-news-b4034945",
+    "sourceId": "openai-news",
+    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "url": "https://openai.com/business/customer-stories/qodo",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "4d6f97f990de8fe698405495eff48b6b3513bab8414b7223cfc78e991c5e864c",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "openai-news-b6321011",
+    "sourceId": "openai-news",
+    "title": "Preserving human understanding in the age of superintelligence",
+    "url": "https://openai.com/index/preserving-human-understanding",
+    "publishedAt": "2026-12-14T12:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "265dc5fe0ccb62b6767753f45038b7b6d79191e7064081d3a5b1932a62238199",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "openai-news-b765e72b",
+    "sourceId": "openai-news",
+    "title": "From better models to faster inference with Etched",
+    "url": "https://openai.com/index/faster-inference-with-etched",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "d1b5e95864e4cf97ed96f86817ac10c29a45c312653c2f3096f02e4ec98464fa",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "openai-news-c4fe19ed",
+    "sourceId": "openai-news",
+    "title": "Reconstructing molecular structures with AI",
+    "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "publishedAt": "2026-12-10T08:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "89745c9d72dca009b2e8d1d4873545e1fcffc81e4e845652df4fec53c5e77ca7",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "openai-news-ce188602",
+    "sourceId": "openai-news",
+    "title": "How Brex is testing Daybreak to speed up security reviews",
+    "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "publishedAt": "2026-12-16T00:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "05ff15a20731088f81217875415ca02818630efe714992db06181f99223df110",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "openai-news-d0eb8c7f",
+    "sourceId": "openai-news",
+    "title": "How teams across MIXI build software with Codex",
+    "url": "https://openai.com/business/customer-stories/mixi-codex",
+    "publishedAt": "2026-12-14T00:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "fc3dfe5f0313d9cfdd999ab2fd7a5671ad56cb130ab0a1d6d804a3cc234e41a4",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "openai-news-de9eb563",
+    "sourceId": "openai-news",
+    "title": "Additional privacy information for Australian users",
+    "url": "https://openai.com/policies/au-privacy-information",
+    "publishedAt": "2026-12-10T12:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "676b21a4d3aabdaedd13c6cdbc1a799f84e41d3cf2c35b0c289b591daf33c061",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "openai-news-e32d22be",
+    "sourceId": "openai-news",
+    "title": "Dynamic Weird Machine Programming",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "publishedAt": "2026-12-15T18:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "48ed767ab03ba8d96cdb85f7211e8abbba482c3ad821ca23a6629922b111f2a7",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "openai-news-f20c463e",
+    "sourceId": "openai-news",
+    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+    "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "publishedAt": "2026-12-09T16:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "fb496cd2d315178b472ce055e71e30f42a3f6b37ca0b2964b44adff46b84d676",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "samsung-newsroom-089dfc79",
+    "sourceId": "samsung-newsroom",
+    "title": "삼성전자, AI 네트워크 활용해 피지컬 AI 실증",
+    "url": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-ai-%eb%84%a4%ed%8a%b8%ec%9b%8c%ed%81%ac-%ed%99%9c%ec%9a%a9%ed%95%b4-%ed%94%bc%ec%a7%80%ec%bb%ac-ai-%ec%8b%a4%ec%a6%9d",
+    "publishedAt": "2026-12-09T10:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "0840d68575b13a287931744fe98936bd5a593df9b72b3333ecb0fad8d9b7232e",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "samsung-newsroom-306435ae",
+    "sourceId": "samsung-newsroom",
+    "title": "색과 빛으로 다시 태어난 우주…삼성 TV, 레픽 아나돌의 캔버스가 되다",
+    "url": "https://news.samsung.com/kr/%ec%83%89%ea%b3%bc-%eb%b9%9b%ec%9c%bc%eb%a1%9c-%eb%8b%a4%ec%8b%9c-%ed%83%9c%ec%96%b4%eb%82%9c-%ec%9a%b0%ec%a3%bc%ec%82%bc%ec%84%b1-tv-%eb%a0%88%ed%94%bd-%ec%95%84%eb%82%98%eb%8f%8c%ec%9d%98",
+    "publishedAt": "2026-12-18T08:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "3bfafa9d8aebbb0c72787194903462609b418c3a30f23873a78e18b66acb4fce",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "samsung-newsroom-3ea02adb",
+    "sourceId": "samsung-newsroom",
+    "title": "삼성전자, AI데이터센터 냉각 선도기업 美 모덱서스 인수… AI 시대 미래 신성장 동력 확보",
+    "url": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-ai%eb%8d%b0%ec%9d%b4%ed%84%b0%ec%84%bc%ed%84%b0-%eb%83%89%ea%b0%81-%ec%84%a0%eb%8f%84%ea%b8%b0%ec%97%85-%e7%be%8e-%eb%aa%a8%eb%8d%b1%ec%84%9c%ec%8a%a4-%ec%9d%b8",
+    "publishedAt": "2026-12-09T08:04:56.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "73cb38316e76b3731190ea4e195b0f3874a08d660e88473a3a5c231004559c82",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "samsung-newsroom-5eab01fd",
+    "sourceId": "samsung-newsroom",
+    "title": "삼성전자, CES 2027서 최대용량 ‘비스포크 AI 키친핏 냉장고’ 공개",
+    "url": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-ces-2027%ec%84%9c-%ec%b5%9c%eb%8c%80%ec%9a%a9%eb%9f%89-%eb%b9%84%ec%8a%a4%ed%8f%ac%ed%81%ac-ai-%ed%82%a4%ec%b9%9c%ed%95%8f-%eb%83%89%ec%9e%a5%ea%b3%a0",
+    "publishedAt": "2026-12-13T10:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "dc5e70afb4595c371d8410446cdf89a49f7a79f811eb1224e0a12065096f01c4",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "samsung-newsroom-90aae5aa",
+    "sourceId": "samsung-newsroom",
+    "title": "삼성전자, CES 2027서 북미 특화 주방가전 선보여",
+    "url": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-ces-2027%ec%84%9c-%eb%b6%81%eb%af%b8-%ed%8a%b9%ed%99%94-%ec%a3%bc%eb%b0%a9%ea%b0%80%ec%a0%84-%ec%84%a0%eb%b3%b4%ec%97%ac",
+    "publishedAt": "2026-12-17T08:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "6874ad45ebccf6c502cd2e7d013f40446ef3a5f59539c153c3eb72e71903a89b",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "samsung-newsroom-9f712faf",
+    "sourceId": "samsung-newsroom",
+    "title": "삼성전자, 엔비디아 ‘지포스 나우’에 HDR10+ 게이밍 기술 적용",
+    "url": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-%ec%97%94%eb%b9%84%eb%94%94%ec%95%84-%ec%a7%80%ed%8f%ac%ec%8a%a4-%eb%82%98%ec%9a%b0%ec%97%90-hdr10-%ea%b2%8c%ec%9d%b4%eb%b0%8d-%ea%b8%b0%ec%88%a0-%ec%a0%81",
+    "publishedAt": "2026-12-18T08:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "9d4828a8de17f1264d1995bbe2060e19e3ffe64300e85e664c55ece50d8cd3eb",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "samsung-newsroom-b4dab27e",
+    "sourceId": "samsung-newsroom",
+    "title": "[CES 2027 혁신상 수상작] UFS 5.0: 업계 최초 온디바이스 AI에 최적화된 차세대 스토리지 솔루션",
+    "url": "https://news.samsung.com/kr/ces-2027-%ed%98%81%ec%8b%a0%ec%83%81-%ec%88%98%ec%83%81%ec%9e%91-ufs-5-0-%ec%97%85%ea%b3%84-%ec%b5%9c%ec%b4%88-%ec%98%a8%eb%94%94%eb%b0%94%ec%9d%b4%ec%8a%a4-ai%ec%97%90-%ec%b5%9c%ec%a0%81%ed%99%94",
+    "publishedAt": "2026-12-15T14:56:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "d5bd47a52c9e654e4c2b7700b24b2ceada69d7e6174b2b3a7239af8527789e90",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "sedaily-it-052add16",
+    "sourceId": "sedaily-it",
+    "title": "“취향·기분도 분석”…멜론, 대화형 AI로 음악 추천",
+    "url": "https://www.sedaily.com/article/20127793",
+    "publishedAt": "2026-12-17T01:18:52.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "b2404c7dc49b93d79e096d572e39b00a8766cda46332542f53646cd5aa52a2f6",
+    "access": "ok",
+    "fields": [
+      "economy",
+      "industry"
+    ]
+  },
+  {
+    "id": "sedaily-it-1219a86c",
+    "sourceId": "sedaily-it",
+    "title": "“AI 에이전트 권한 관리·피지컬 AI 시스템 안전성 확보 중요”",
+    "url": "https://www.sedaily.com/article/20127768",
+    "publishedAt": "2026-12-17T01:00:36.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "5535ef2119553400ee9914cdfcb4762d734974dc319323c1397fa32f9533c3a1",
+    "access": "ok",
+    "fields": [
+      "economy",
+      "industry"
+    ]
+  },
+  {
+    "id": "sedaily-it-38e3fbcf",
+    "sourceId": "sedaily-it",
+    "title": "[기자의 눈] ‘민폐형 AI 비서’가 안되려면",
+    "url": "https://www.sedaily.com/article/20127589",
+    "publishedAt": "2026-12-16T09:00:08.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "2e2d0a913b61a19560ef2221cfb184cd70380cb2480e06156664af3088d466bf",
+    "access": "ok",
+    "fields": [
+      "economy",
+      "industry"
+    ]
+  },
+  {
+    "id": "sedaily-it-3ce4021b",
+    "sourceId": "sedaily-it",
+    "title": "앱 없이 AI 비서로 택시 호출…엠블, AI 모빌리티 서비스 출시",
+    "url": "https://www.sedaily.com/article/20127585",
+    "publishedAt": "2026-12-16T08:56:57.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "a29cce0d2a294324c849cf62d9276eb7a870023427c82ae851a6ac4768553cfe",
+    "access": "ok",
+    "fields": [
+      "economy",
+      "industry"
+    ]
+  },
+  {
+    "id": "sedaily-it-41829f9e",
+    "sourceId": "sedaily-it",
+    "title": "“AI 골든타임 얼마 안남아...생산성 격차 10배 날 것”",
+    "url": "https://www.sedaily.com/article/20128521",
+    "publishedAt": "2026-12-18T06:27:15.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "450c525f00b11a4eafa0b664840c1b6f8db9082d588265b22279c54e82e68a07",
+    "access": "ok",
+    "fields": [
+      "economy",
+      "industry"
+    ]
+  },
+  {
+    "id": "sedaily-it-42e40b8d",
+    "sourceId": "sedaily-it",
+    "title": "네이버, AI 에이전트 ‘버드’ 출시",
+    "url": "https://www.sedaily.com/article/20127583",
+    "publishedAt": "2026-12-16T08:56:12.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "3a772ac860fc9f86290c8491146041e6cf6d89fdce42906f599a69101c414f92",
+    "access": "ok",
+    "fields": [
+      "economy",
+      "industry"
+    ]
+  },
+  {
+    "id": "sedaily-it-4684e614",
+    "sourceId": "sedaily-it",
+    "title": "모두의 AI 하루 이용자 200만 돌파...앱 다운로드 120만건",
+    "url": "https://www.sedaily.com/article/20128512",
+    "publishedAt": "2026-12-18T06:18:46.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "4498e0d6f79b87374951f5840d557a04207141e4279fec2cbaf2215254023cb2",
+    "access": "ok",
+    "fields": [
+      "economy",
+      "industry"
+    ]
+  },
+  {
+    "id": "sedaily-it-48f74558",
+    "sourceId": "sedaily-it",
+    "title": "채용·대출 심사 때 AI 쓰면 사전 고지 의무화…정부, AI기본법 개정 추진",
+    "url": "https://www.sedaily.com/article/20128439",
+    "publishedAt": "2026-12-18T05:00:05.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "1448ad11d2768151d942ba3720bc9d2fddbcae0fb1b8bd24c7435eedc89e7fa3",
+    "access": "ok",
+    "fields": [
+      "economy",
+      "industry"
+    ]
+  },
+  {
+    "id": "sedaily-it-53df7f9f",
+    "sourceId": "sedaily-it",
+    "title": "모두의창업 2라운드 진출자 선정… 자금·GPU 지원",
+    "url": "https://www.sedaily.com/article/20127862",
+    "publishedAt": "2026-12-17T03:00:05.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "c7d5d354e99bcf8dfd299713b889a1edfaa885cfba6b5d69f0babbbb5d93d3ce",
+    "access": "ok",
+    "fields": [
+      "economy",
+      "industry"
+    ]
+  },
+  {
+    "id": "sedaily-it-56967c10",
+    "sourceId": "sedaily-it",
+    "title": "딥엑스, CES서 AWS·에릭슨과 피지컬AI 협력 논의",
+    "url": "https://www.sedaily.com/article/20128299",
+    "publishedAt": "2026-12-18T00:52:38.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "25e1505de406f4cb3554e45c06db56fb21fef85375adeba9defb9a950ff50001",
+    "access": "ok",
+    "fields": [
+      "economy",
+      "industry"
+    ]
+  },
+  {
+    "id": "sedaily-it-57dd4754",
+    "sourceId": "sedaily-it",
+    "title": "피클, 한 달 새 이용자 100만 명 급증…AI 앱 시장은 챗GPT 독주",
+    "url": "https://www.sedaily.com/article/20127878",
+    "publishedAt": "2026-12-17T02:37:20.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "f41e32b96fa97d9cf433fdf27c7d1be136e882bb0638abd9ecc287050da435ca",
+    "access": "ok",
+    "fields": [
+      "economy",
+      "industry"
+    ]
+  },
+  {
+    "id": "sedaily-it-58dd48e7",
+    "sourceId": "sedaily-it",
+    "title": "구글, 보안 특화 AI ‘티타늄’ 출시…이틀 만에 취약점 100건 탐지",
+    "url": "https://www.sedaily.com/article/20127879",
+    "publishedAt": "2026-12-17T02:38:03.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "6a395c6e38c05b11a371705e33522ed5fc8ceefd32ec91aa54ec7ebb333e4f0e",
+    "access": "ok",
+    "fields": [
+      "economy",
+      "industry"
+    ]
+  },
+  {
+    "id": "sedaily-it-5bf524aa",
+    "sourceId": "sedaily-it",
+    "title": "AI 안경, 저장 없이 분석만 해도 “촬영 표시 필요”",
+    "url": "https://www.sedaily.com/article/20128420",
+    "publishedAt": "2026-12-18T07:00:05.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "e6a2d3200da1089c952df9d068473992dd9e9ae86a5121beb817d70f6d9d98b1",
+    "access": "ok",
+    "fields": [
+      "economy",
+      "industry"
+    ]
+  },
+  {
+    "id": "sedaily-it-6cd04511",
+    "sourceId": "sedaily-it",
+    "title": "AI 이미지도 규격 안 맞으면 탈락…AI 게임 벤치마크 공개",
+    "url": "https://www.sedaily.com/article/20128119",
+    "publishedAt": "2026-12-17T20:40:05.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "cebd64bb071142ef63bae3c38ab6f403b0ca184cc9153db69c75bf94fb1fd022",
+    "access": "ok",
+    "fields": [
+      "economy",
+      "industry"
+    ]
+  },
+  {
+    "id": "sedaily-it-71ae9f33",
+    "sourceId": "sedaily-it",
+    "title": "구글과 대등한 국산 기상예측 AI 모델 개발…연산 소모 10분의 1",
+    "url": "https://www.sedaily.com/article/20127633",
+    "publishedAt": "2026-12-16T22:28:05.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "a6d65e2738d2a53c0e9757ec72c5d3f874000e2cb5b619e1faba1aab7ecde26b",
+    "access": "ok",
+    "fields": [
+      "economy",
+      "industry"
+    ]
+  },
+  {
+    "id": "sedaily-it-77aea8a5",
+    "sourceId": "sedaily-it",
+    "title": "자율진화형 AI·세포 회춘…미래기술 R&D 새 판 짠다",
+    "url": "https://www.sedaily.com/article/20127635",
+    "publishedAt": "2026-12-16T09:48:52.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "50b4f5b11accf3a53e51bcf13aba1f4a961813c4be36529c831965f16f42dffb",
+    "access": "ok",
+    "fields": [
+      "economy",
+      "industry"
+    ]
+  },
+  {
+    "id": "sedaily-it-78b0e8cf",
+    "sourceId": "sedaily-it",
+    "title": "같은 자극에도 사람마다 다른 통증…AI로 ‘뇌의 신호’ 해독한다",
+    "url": "https://www.sedaily.com/article/20127620",
+    "publishedAt": "2026-12-16T09:23:59.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "6e3604aa66f97633d571bda9c5ae3ad078e15d90324b63d61af3da8766d5a586",
+    "access": "ok",
+    "fields": [
+      "economy",
+      "industry"
+    ]
+  },
+  {
+    "id": "sedaily-it-9f0ac74c",
+    "sourceId": "sedaily-it",
+    "title": "“모두의 AI, 실적 따라 지원액 차등 배분”…3社 이용자 확대 전략은[빛이 나는 비즈]",
+    "url": "https://www.sedaily.com/article/20128686",
+    "publishedAt": "2026-12-19T00:00:05.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "ed3d2a10e487795dfd9dfe5ef126e8e670a0136393a0cd3ec64fc12d0bc3303e",
+    "access": "ok",
+    "fields": [
+      "economy",
+      "industry"
+    ]
+  },
+  {
+    "id": "sedaily-it-bffcd53a",
+    "sourceId": "sedaily-it",
+    "title": "카톡서 주문·결제까지…카카오, 사업자용 AI 연동 플랫폼 출시",
+    "url": "https://www.sedaily.com/article/20127524",
+    "publishedAt": "2026-12-16T20:00:05.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "98f7861c0b054c3d342055c625a83cc1aef8b9324af2507804bbec4d65e8c46d",
+    "access": "ok",
+    "fields": [
+      "economy",
+      "industry"
+    ]
+  },
+  {
+    "id": "sedaily-it-dee29907",
+    "sourceId": "sedaily-it",
+    "title": "오픈AI, 韓 보안 인재 1000명 키운다",
+    "url": "https://www.sedaily.com/article/20127857",
+    "publishedAt": "2026-12-17T02:02:11.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "b4aa71a22cd7c2cc45c346bda38514ac91fa90d195ea202441a1f2f0300af75e",
+    "access": "ok",
+    "fields": [
+      "economy",
+      "industry"
+    ]
+  },
+  {
+    "id": "sedaily-it-e29386dd",
+    "sourceId": "sedaily-it",
+    "title": "제타·크랙, 청소년 3시간 이용 때마다 “대화 상대는 AI” 안내",
+    "url": "https://www.sedaily.com/article/20128289",
+    "publishedAt": "2026-12-18T00:35:24.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "13e613f219820c519143f5fd6ca69495a960effd036ac1a877874679a76eb914",
+    "access": "ok",
+    "fields": [
+      "economy",
+      "industry"
+    ]
+  },
+  {
+    "id": "sedaily-it-e5c43799",
+    "sourceId": "sedaily-it",
+    "title": "카카오 AI비서 ‘하츠’ 이달말 첫 선",
+    "url": "https://www.sedaily.com/article/20128160",
+    "publishedAt": "2026-12-17T09:08:39.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "2fdbc21f1d8066c6690a6ae58e4007a55762e5301b81852231afedb1b70a73dc",
+    "access": "ok",
+    "fields": [
+      "economy",
+      "industry"
+    ]
+  },
+  {
+    "id": "sedaily-it-ecc68135",
+    "sourceId": "sedaily-it",
+    "title": "AI 훈련 위한 공동 ‘가상 조선소’ 생긴다",
+    "url": "https://www.sedaily.com/article/20128151",
+    "publishedAt": "2026-12-17T09:06:34.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "f998c8203cf7c55cc7352a1b1998c9525705df2fec138525a1ad0b496942198f",
+    "access": "ok",
+    "fields": [
+      "economy",
+      "industry"
+    ]
+  },
+  {
+    "id": "sedaily-it-f5e4a474",
+    "sourceId": "sedaily-it",
+    "title": "네이버클라우드, AI 팩토리 중심 조직 재편…글로벌 고객 확보 총력",
+    "url": "https://www.sedaily.com/article/20128196",
+    "publishedAt": "2026-12-17T10:58:12.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "f3b0a15adaf4f9b87b6248192c3f6314b66cded564eecbf342987e8571968928",
+    "access": "ok",
+    "fields": [
+      "economy",
+      "industry"
+    ]
+  },
+  {
+    "id": "techcrunch-ai-0eee82ba",
+    "sourceId": "techcrunch-ai",
+    "title": "Meta&#8217;s Muse wants to be the voice of your app",
+    "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app",
+    "publishedAt": "2026-12-17T18:00:31.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "4cea9e0899ae9f345c6c7f758d8a830b614b86d65b9b5f652b9d5641f4e55083",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "economy"
+    ]
+  },
+  {
+    "id": "techcrunch-ai-172f8e2f",
+    "sourceId": "techcrunch-ai",
+    "title": "Mercor acknowledges customers paused projects after security incident",
+    "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident",
+    "publishedAt": "2026-12-17T20:58:38.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "d0dc6c70907a47f34ea33cdbc97004dd8bcf460ad28d786c3c9626bf43a3c871",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "economy"
+    ]
+  },
+  {
+    "id": "techcrunch-ai-28d47167",
+    "sourceId": "techcrunch-ai",
+    "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
+    "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models",
+    "publishedAt": "2026-12-17T18:29:37.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "2ff85c38be439e3ca06946113cf81d99a52e27e8a56b69f0b0faa25696799280",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "economy"
+    ]
+  },
+  {
+    "id": "techcrunch-ai-2952dcdc",
+    "sourceId": "techcrunch-ai",
+    "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+    "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite",
+    "publishedAt": "2026-12-18T01:02:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "070404e73c4474d8d7bab672a28e12ef5f9096796c87251023dbc2a2e57f9b13",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "economy"
+    ]
+  },
+  {
+    "id": "techcrunch-ai-3d57855f",
+    "sourceId": "techcrunch-ai",
+    "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+    "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang",
+    "publishedAt": "2026-12-17T20:52:29.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "307f1e2a75f0eb4fcca02a0e08635dc6d7b20d18fad67af6931cb48ba53e775f",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "economy"
+    ]
+  },
+  {
+    "id": "techcrunch-ai-44abf331",
+    "sourceId": "techcrunch-ai",
+    "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+    "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china",
+    "publishedAt": "2026-12-17T19:55:41.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "317b37b5c66d657cac8cc6e5f3337d08c88973ced49b6b97544d4b5b33497941",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "economy"
+    ]
+  },
+  {
+    "id": "techcrunch-ai-4a973ba9",
+    "sourceId": "techcrunch-ai",
+    "title": "a16z star Martin Casado on why we shouldn&#8217;t fear an AI security apocalypse",
+    "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse",
+    "publishedAt": "2026-12-18T23:43:27.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "abfc0a97f2a0f14915d056443dfb3630d06762279fbee27f21ef26ac7e00a6e0",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "economy"
+    ]
+  },
+  {
+    "id": "techcrunch-ai-52a46b34",
+    "sourceId": "techcrunch-ai",
+    "title": "Thinking Machines launches its real-time AI model in limited preview",
+    "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
+    "publishedAt": "2026-12-18T01:32:25.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "20434933e34455c9fa18f826336c499e7961838f1b548132b1e11ab1f4cb007e",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "economy"
+    ]
+  },
+  {
+    "id": "techcrunch-ai-52a8c4b7",
+    "sourceId": "techcrunch-ai",
+    "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+    "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
+    "publishedAt": "2026-12-18T22:19:44.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "714aa93f7d1bd205910a3bed21e7f1e25da85dcf27b378a40fa682cc7288254b",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "economy"
+    ]
+  },
+  {
+    "id": "techcrunch-ai-5d9fc808",
+    "sourceId": "techcrunch-ai",
+    "title": "Nvidia&#8217;s board told to testify publicly about chip smuggling next year",
+    "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year",
+    "publishedAt": "2026-12-17T17:42:57.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "bc6dd3929822958fdd4e03df04cc9747612083e78e5c1eec7544f081532b6cc5",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "economy"
+    ]
+  },
+  {
+    "id": "techcrunch-ai-662de055",
+    "sourceId": "techcrunch-ai",
+    "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
+    "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation",
+    "publishedAt": "2026-12-17T17:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "e0e16c5ae6af68b7be1d515577b89e5982aa82164d45087d2909433176f5853e",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "economy"
+    ]
+  },
+  {
+    "id": "techcrunch-ai-6f38575a",
+    "sourceId": "techcrunch-ai",
+    "title": "OpenAI adds live video chat to ChatGPT",
+    "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "405084bdf2d9d25ae6f151bc6868f4084f27adb7764a8319c34b6b1fbe39a193",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "economy"
+    ]
+  },
+  {
+    "id": "techcrunch-ai-7cf889d1",
+    "sourceId": "techcrunch-ai",
+    "title": "Small pipes could be a big business — if Autofac can automate it",
+    "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it",
+    "publishedAt": "2026-12-17T19:30:32.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "874a0b4cbde10081f82e72a393de77e76ae17f51787766b3e91a631a1abb742d",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "economy"
+    ]
+  },
+  {
+    "id": "techcrunch-ai-8c7e5d76",
+    "sourceId": "techcrunch-ai",
+    "title": "Frontier labs aren&#8217;t opening up AI chatbots for user safety testing",
+    "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing",
+    "publishedAt": "2026-12-17T15:21:16.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "9432e78977d84af6c7654e1663fe458abd30d201fe06a068a89668dbf44efdc8",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "economy"
+    ]
+  },
+  {
+    "id": "techcrunch-ai-9fefc2a5",
+    "sourceId": "techcrunch-ai",
+    "title": "Lutnick testifies on Megaspeed delay as senators ask, &#8216;Who knew what and when?&#8217;",
+    "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when",
+    "publishedAt": "2026-12-17T14:30:22.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "f99c8ac846b1864ef5dcec2a0475fbe58476413b21b89fa94490952ee5eb05a0",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "economy"
+    ]
+  },
+  {
+    "id": "techcrunch-ai-a69c80e5",
+    "sourceId": "techcrunch-ai",
+    "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+    "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says",
+    "publishedAt": "2026-12-17T22:16:36.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "5415710ce5d0f097dfe2b3ee61adbb951485179e62281aa0b80a25a53989a9ca",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "economy"
+    ]
+  },
+  {
+    "id": "techcrunch-ai-b6790287",
+    "sourceId": "techcrunch-ai",
+    "title": "Claude will now let you trigger tasks and write emails by voice",
+    "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice",
+    "publishedAt": "2026-12-17T18:00:08.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "1c5a3e94151c0cb747739864b00eaa1d218836e2c3bce3d5574352c099a56a1d",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "economy"
+    ]
+  },
+  {
+    "id": "techcrunch-ai-bb349a01",
+    "sourceId": "techcrunch-ai",
+    "title": "Lovable now lets you vibe-code native iOS and Android apps",
+    "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps",
+    "publishedAt": "2026-12-17T18:09:35.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "8228a43606b8773eaea875b134402757d27380568b0cfda569cee11a2967f209",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "economy"
+    ]
+  },
+  {
+    "id": "techcrunch-ai-f6755337",
+    "sourceId": "techcrunch-ai",
+    "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+    "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
+    "publishedAt": "2026-12-18T20:48:26.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "cc6a71711976c2a6c83fe0ca11dc3023eb4cb3bc0d4b875823df662fec4dc578",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "economy"
+    ]
+  },
+  {
+    "id": "techcrunch-ai-fa9c7ee0",
+    "sourceId": "techcrunch-ai",
+    "title": "How Higgsfield built a fast-growing business around AI video",
+    "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video",
+    "publishedAt": "2026-12-17T04:53:24.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "87067c005a42b6fc17a2d06db5eade0c30b33575b449e90ecc1533ccd9936668",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "economy"
+    ]
+  },
+  {
+    "id": "verge-ai-1bebacef",
+    "sourceId": "verge-ai",
+    "title": "You can talk to Muse on Meta’s AI smart glasses now",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+    "publishedAt": "2026-12-16T18:30:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "4499df59b3922a4042aa48a52cdf3cac11b0dd57114ef2fdedd8954bd64b7f07",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "verge-ai-2b0b80f1",
+    "sourceId": "verge-ai",
+    "title": "Congress found a guy they’re madder at than Jensen Huang",
+    "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+    "publishedAt": "2026-12-17T21:56:23.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "305c82a5bca4e0af07b15e0990f4b4a2db5a2749efbffd736bd6066e38972ed2",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "verge-ai-44873fe0",
+    "sourceId": "verge-ai",
+    "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+    "publishedAt": "2026-12-18T13:00:03.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "7cae9b0f8ff43912ee5b2503f5102c4e91c1f6dca43d4371d19626ea58d46b8a",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "verge-ai-5914a80a",
+    "sourceId": "verge-ai",
+    "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+    "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+    "publishedAt": "2026-12-18T22:37:33.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "907f4115099a27c7a932fe7ff5677f4500c1343ca4ec393850f60b2f6cb8ec25",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "verge-ai-64edd077",
+    "sourceId": "verge-ai",
+    "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+    "publishedAt": "2026-12-17T18:53:08.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "2da9dbf583465e39280af6356e6191243dfc6f9b1695e2bc67ba2bb37e5eab8e",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "verge-ai-667fa655",
+    "sourceId": "verge-ai",
+    "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+    "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+    "publishedAt": "2026-12-17T13:30:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "e6ce97a619e8104c5d8135963fa7d637163a7d697bec34849b0ec941c4e333de",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "verge-ai-70f71230",
+    "sourceId": "verge-ai",
+    "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+    "publishedAt": "2026-12-18T02:01:55.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "4d6439f81349e04adac317e6002bbf84d48ef869f30e4bc31cb5bf0821f21fa5",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "verge-ai-a604e0d6",
+    "sourceId": "verge-ai",
+    "title": "You can use Claude to dictate text in other apps and websites now",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+    "publishedAt": "2026-12-17T18:12:25.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "16f56160fc2a18f74763c4df782938c1a6cdf8136fd2a5dd526df9ede295d758",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "verge-ai-f29f3204",
+    "sourceId": "verge-ai",
+    "title": "ChatGPT’s Skydive voice control is now on Windows",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+    "publishedAt": "2026-12-18T23:04:08.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "ace199fa26ae959a4bb439840b8dc1d434d70ad74853882e758f13f311e76d1e",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "verge-ai-f7a8dad7",
+    "sourceId": "verge-ai",
+    "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+    "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+    "publishedAt": "2026-12-17T15:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "b7c1513bf1c986be425b51577b5e5925d0330e7ad178abfbb2bceb3f0980bc96",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy"
+    ]
+  },
+  {
+    "id": "wired-ai-05990f70",
+    "sourceId": "wired-ai",
+    "title": "These AI Slop Grifters Are Posting Fake Celeb Gossip—and People Are Falling for It",
+    "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks",
+    "publishedAt": "2026-12-17T11:45:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "253153706ce8fbc0f872ba8de5178112ccfa06cacb8180c3963dbd585183f52c",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "wired-ai-34268675",
+    "sourceId": "wired-ai",
+    "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
+    "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help",
+    "publishedAt": "2026-12-17T17:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "fccd9017378efce6193285e04da892905c4b5444e5df78dc2f518d26003ab9ac",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "wired-ai-4fd544ce",
+    "sourceId": "wired-ai",
+    "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
+    "url": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives",
+    "publishedAt": "2026-12-17T21:19:42.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "f1011d5870ecef7b6ab0bbc78e1bf43aac6cad66cfa5adf2143d807547110df3",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "wired-ai-89d3cecd",
+    "sourceId": "wired-ai",
+    "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
+    "url": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say",
+    "publishedAt": "2026-12-18T10:30:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "4b0ee435b3bb06d491ac53738a96b3f1eed3516f9b205ca99a160cea39dbbc64",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "wired-ai-8fd75b7b",
+    "sourceId": "wired-ai",
+    "title": "These Couples Therapists Think AI Can Help Solve Your Relationship Crisis",
+    "url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts",
+    "publishedAt": "2026-12-17T10:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "617064e20cf7e6c44eb6541d3658924749bd4dbd6c6180957664ab1c37a68f5d",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "wired-ai-93c2adea",
+    "sourceId": "wired-ai",
+    "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
+    "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting",
+    "publishedAt": "2026-12-18T12:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "99021bb89baf44939da2a0c6bc904e738bc5af07c6f6bce7e9e7254735dd5b8c",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "wired-ai-b41ec533",
+    "sourceId": "wired-ai",
+    "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+    "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare",
+    "publishedAt": "2026-12-18T16:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "ab2a7ec5e2c2811514279282b7fb95492cca48a0bd0249008f4ac22faf03b0b5",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "wired-ai-b6107afa",
+    "sourceId": "wired-ai",
+    "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+    "url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time",
+    "publishedAt": "2026-12-18T11:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "af5fc8d5aeb6d2066aac30bd6ab412fefdf3abe6909b760182c703ba64ccba89",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "wired-ai-bcc84493",
+    "sourceId": "wired-ai",
+    "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
+    "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china",
+    "publishedAt": "2026-12-17T18:42:51.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "44110b4b853bb7ed7ad15298181d5709d13d5a42e32a3f57544c0508fd17d867",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "wired-ai-c2e4036f",
+    "sourceId": "wired-ai",
+    "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
+    "url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors",
+    "publishedAt": "2026-12-17T18:16:09.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "4e5335a7d81f9af994e7660b94dc1b768b5b0b60c3c7e40e1a146f412847a10d",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "society"
+    ]
+  },
+  {
+    "id": "yonhap-it-01ae3523",
+    "sourceId": "yonhap-it",
+    "title": "울산교육청, AI 활용 연구·선도학교 사례 공모서 4건 수상",
+    "url": "https://www.yna.co.kr/view/AKR20261218121000057",
+    "publishedAt": "2026-12-18T06:33:11.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "3965be9460a96c0fa0f532c88628829a7139ce2da7060e0532d6cf6ea59bdb99",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy",
+      "global"
+    ]
+  },
+  {
+    "id": "yonhap-it-21326cd8",
+    "sourceId": "yonhap-it",
+    "title": "광진구, 'AI 대리전화'에 선제 대응…\"AI로 확인시 통화종료\"",
+    "url": "https://www.yna.co.kr/view/AKR20261218140600004",
+    "publishedAt": "2026-12-18T07:37:30.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "8ebe5114fe01f4764a07e34c3e29b49013c786f39ec5ef3e3780d3717237c952",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy",
+      "global"
+    ]
+  },
+  {
+    "id": "yonhap-it-23980e6b",
+    "sourceId": "yonhap-it",
+    "title": "당진 100㎿급 AI 데이터센터 착공…2028년까지 300㎿로 확대",
+    "url": "https://www.yna.co.kr/view/AKR20261218124000063",
+    "publishedAt": "2026-12-18T06:33:36.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "46a6d71321a98e759bc374bf818a65465c3c05c565f106fe9ccbaed05a1e61ab",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy",
+      "global"
+    ]
+  },
+  {
+    "id": "yonhap-it-2da0e9a2",
+    "sourceId": "yonhap-it",
+    "title": "\"미래를 더 빨리 본다\"…포스텍, '현실에 강한 AI' 기술 제시",
+    "url": "https://www.yna.co.kr/view/AKR20261218119600053",
+    "publishedAt": "2026-12-18T06:30:01.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "ef8786fbdc6759122fb82229eae81c6e90f94244555d10e93084c223d3908107",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy",
+      "global"
+    ]
+  },
+  {
+    "id": "yonhap-it-31b98e8b",
+    "sourceId": "yonhap-it",
+    "title": "유튜버도 딥페이크 올리면 'AI 생성' 표시…AI기본법 손질한다",
+    "url": "https://www.yna.co.kr/view/AKR20261217166200017",
+    "publishedAt": "2026-12-18T05:00:05.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "3d416c77467e2af9ac022e933550f38aac13953e89bfaafef5e3e18829cfdba7",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy",
+      "global"
+    ]
+  },
+  {
+    "id": "yonhap-it-38c82f60",
+    "sourceId": "yonhap-it",
+    "title": "중랑구, 개인형 AI비서 사용 지침 '두부' 안내",
+    "url": "https://www.yna.co.kr/view/AKR20261218129300004",
+    "publishedAt": "2026-12-18T06:54:30.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "8575e92ecb7eded71abcfd486a964e9d78509c61803930d5c0f197c03a607f46",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy",
+      "global"
+    ]
+  },
+  {
+    "id": "yonhap-it-4ac54db3",
+    "sourceId": "yonhap-it",
+    "title": "원주시, 정부 바이오거점클러스터 지정 도전…첨단의료기기 특화",
+    "url": "https://www.yna.co.kr/view/AKR20261218129800062",
+    "publishedAt": "2026-12-18T06:59:55.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "338cab0c3826bdbecb1494b479b01dc5747f997d7115ab1823e07bc11356e52c",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy",
+      "global"
+    ]
+  },
+  {
+    "id": "yonhap-it-4cad5fa1",
+    "sourceId": "yonhap-it",
+    "title": "정부, 특허정보 서비스에 AI 도입…에이전트가 맞춤 해설",
+    "url": "https://www.yna.co.kr/view/AKR20261218097000017",
+    "publishedAt": "2026-12-18T05:32:20.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "036a093e483252841a4713a974ab8e00212d144fc62904cf6278a04aded49ac6",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy",
+      "global"
+    ]
+  },
+  {
+    "id": "yonhap-it-5b30d081",
+    "sourceId": "yonhap-it",
+    "title": "앤트로픽, AI로 생물학 가설 270개 쏟아냈다…검증에 1억불 지원",
+    "url": "https://www.yna.co.kr/view/AKR20261218159500017",
+    "publishedAt": "2026-12-18T09:13:15.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "d604b0d4bae1bd2bfbd3ec3cb30b8a1323000bd96259f860eb6aa61b5176a81e",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy",
+      "global"
+    ]
+  },
+  {
+    "id": "yonhap-it-5c181b6b",
+    "sourceId": "yonhap-it",
+    "title": "정부, AI에이전트의 쇼핑·결제 서비스 안정성 검증 추진(종합)",
+    "url": "https://www.yna.co.kr/view/AKR20261218058551017",
+    "publishedAt": "2026-12-18T06:15:57.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "d315922f927f16e5b6630b0699025de226c32631da8bff70fe2208a2da527a7b",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy",
+      "global"
+    ]
+  },
+  {
+    "id": "yonhap-it-5f88b652",
+    "sourceId": "yonhap-it",
+    "title": "지자체 CCTV 영상, AI학습 활용에 일부 허용…실증특례 부여",
+    "url": "https://www.yna.co.kr/view/AKR20261218093300017",
+    "publishedAt": "2026-12-18T05:27:45.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "078d6f046d6a8791b213bb43e8e26c51a58fdb11dcf831290232ffbdc1c932b1",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy",
+      "global"
+    ]
+  },
+  {
+    "id": "yonhap-it-603f662a",
+    "sourceId": "yonhap-it",
+    "title": "우리금융, 정보보호센터 신설…포용금융·AI 전환 강화",
+    "url": "https://www.yna.co.kr/view/AKR20261218159400002",
+    "publishedAt": "2026-12-18T09:02:41.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "fdccc9ca1b3d6b5e97117194da03f9ef8748f124d1650d10f10ff1342f65dcb5",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy",
+      "global"
+    ]
+  },
+  {
+    "id": "yonhap-it-6dd37d4e",
+    "sourceId": "yonhap-it",
+    "title": "AI 해킹에 AI로 맞선다…국가 사이버 방어체계 대전환 '시동'",
+    "url": "https://www.yna.co.kr/view/AKR20261218086100017",
+    "publishedAt": "2026-12-18T05:21:41.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "0a4f1af65e9593948e0c29a5249807062a85329e9a39ce46012af3af740deb84",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy",
+      "global"
+    ]
+  },
+  {
+    "id": "yonhap-it-9e85d7a8",
+    "sourceId": "yonhap-it",
+    "title": "산불 주불 진화 시간 75% 단축…강원도 혁신·적극 행정 성과",
+    "url": "https://www.yna.co.kr/view/AKR20261218153600062",
+    "publishedAt": "2026-12-18T08:26:07.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "d17596f2ef5ea68aa3b409d012f3a61bd2e062cee7ca69a89ffd394c8a1e1c57",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy",
+      "global"
+    ]
+  },
+  {
+    "id": "yonhap-it-9fe526a7",
+    "sourceId": "yonhap-it",
+    "title": "배경훈 \"여러 나라가 '모두의 AI' 주목…국산 AI 수출 모색\"",
+    "url": "https://www.yna.co.kr/view/AKR20261218143000017",
+    "publishedAt": "2026-12-18T07:50:44.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "eca29fb15614554f0c89ef7d626a365b10998695c0e271019f3237895d57fecf",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy",
+      "global"
+    ]
+  },
+  {
+    "id": "yonhap-it-aa999d14",
+    "sourceId": "yonhap-it",
+    "title": "엔비디아, 삼성전기 세종 신공장 찾아 기판 샘플 투입식",
+    "url": "https://www.yna.co.kr/view/AKR20261218162300003",
+    "publishedAt": "2026-12-18T09:18:25.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "bbbb25480d7d9610669f9fdae0aa3a810d5f38e24609794fa1a1252018f9f993",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy",
+      "global"
+    ]
+  },
+  {
+    "id": "yonhap-it-c14b2ed0",
+    "sourceId": "yonhap-it",
+    "title": "'모두의 AI' 하루 203만명씩 찾았다…활성 이용자는 63만명",
+    "url": "https://www.yna.co.kr/view/AKR20261218116500017",
+    "publishedAt": "2026-12-18T06:55:55.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "a115e745639aa700a4fa02a39f3e64677e47893ef1f724928776f102d03d5284",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy",
+      "global"
+    ]
+  },
+  {
+    "id": "yonhap-it-c27c2d83",
+    "sourceId": "yonhap-it",
+    "title": "'AI 비서'에 결제 맡기려면…산학계 \"공통 통신규격 마련 시급\"",
+    "url": "https://www.yna.co.kr/view/AKR20261218113100017",
+    "publishedAt": "2026-12-18T06:51:14.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "78f9fe19b10ea49a133a1e2dcdb80671c52a6781e1306a0919e339a83e074eb1",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy",
+      "global"
+    ]
+  },
+  {
+    "id": "yonhap-it-c80fe994",
+    "sourceId": "yonhap-it",
+    "title": "[샷!] \"기프티콘 하루 2개씩 써도 남아\"…설문조사 대신 하는 AI 비서",
+    "url": "https://www.yna.co.kr/view/AKR20261218151400505",
+    "publishedAt": "2026-12-19T00:00:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "a9b47f2d18f09483a30854c18d8999afd01b8d94c0e0998221d0dacb91230c3e",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy",
+      "global"
+    ]
+  },
+  {
+    "id": "yonhap-it-e1fd77be",
+    "sourceId": "yonhap-it",
+    "title": "강원소방 AI 소방 불법행위 신고 앱, 도 적극행정 최우수",
+    "url": "https://www.yna.co.kr/view/AKR20261218137600062",
+    "publishedAt": "2026-12-18T07:33:04.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "e8cca7f3b6db74799a184604a036994714ff08b9760c929d526cd0216a81bfb8",
+    "access": "ok",
+    "fields": [
+      "industry",
+      "policy",
+      "global"
+    ]
+  },
+  {
+    "id": "zdnet-kr-2496c83c",
+    "sourceId": "zdnet-kr",
+    "title": "LG 세탁건조기, 中매체 비교평가서 中하이얼·日도시바 제쳐",
+    "url": "https://zdnet.co.kr/view?no=20261218174439",
+    "publishedAt": "2026-12-18T08:44:39.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "16d1d46e8b5174725c57a01b20cfeb057af1b71e7a452dc3389e27a65ed8ad67",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "zdnet-kr-2ac81efd",
+    "sourceId": "zdnet-kr",
+    "title": "인텔 차세대 노트북 CPU '노바레이크' 윤곽... \"NPU 70 TOPS\"",
+    "url": "https://zdnet.co.kr/view?no=20261218170458",
+    "publishedAt": "2026-12-18T23:21:27.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "497107d96a11e0fa36f89b6da7eb12975e023d003bfe93b8492ec204dc65723f",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "zdnet-kr-5fcdf94d",
+    "sourceId": "zdnet-kr",
+    "title": "원스토어 노사, 부산 이전 협상안 가결…\"부산 근무·퇴직 선택 구성원 권익 보호\"",
+    "url": "https://zdnet.co.kr/view?no=20261218175628",
+    "publishedAt": "2026-12-18T08:56:28.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "86b141b9f70a77d5fae90863b7363d744a917461707cb171e4e4b71434fe865d",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "zdnet-kr-6f4ddc99",
+    "sourceId": "zdnet-kr",
+    "title": "씨이랩, 한전기술지주 ‘직류 전력 기반 AI 데이터센터 협의체’ 참여…\"GPU 공급\"",
+    "url": "https://zdnet.co.kr/view?no=20261218181443",
+    "publishedAt": "2026-12-18T09:14:43.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "7e8e080cc662a1a4436026f78212c514a5f12d63d4ab00d492d670e73f496b05",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "zdnet-kr-7501a6e4",
+    "sourceId": "zdnet-kr",
+    "title": "SK하이닉스·기획예산처, 탄소제거 산업 육성 MOU",
+    "url": "https://zdnet.co.kr/view?no=20261218134655",
+    "publishedAt": "2026-12-18T08:22:07.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "72d2ccfc33e41e9f49711cb14b0ab700da75cefd181160e55388dd2ccbbc9e73",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "zdnet-kr-92389305",
+    "sourceId": "zdnet-kr",
+    "title": "하늘에서 나무 베고 나른다…‘벌목 전기 드론’ 등장",
+    "url": "https://zdnet.co.kr/view?no=20261218171901",
+    "publishedAt": "2026-12-19T00:03:50.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "6bbc83e434b8797bf5eee66b2b452ed1634b4bd9e097b863a28ba933c770e152",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "zdnet-kr-9c633429",
+    "sourceId": "zdnet-kr",
+    "title": "건강정보 방송인 줄 알았는데 홈쇼핑 광고…방미통위, 연계편성 규제 강화 검토",
+    "url": "https://zdnet.co.kr/view?no=20261218194131",
+    "publishedAt": "2026-12-18T10:55:05.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "3e7e1914832bab6718136f73ca497b211179cfa20c664c5714e64b30ddec49a9",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "zdnet-kr-a5f92224",
+    "sourceId": "zdnet-kr",
+    "title": "인젠트, 오라클 대체부터 AI 활용까지…기업용 포스트그레SQL 운영 전략 공개",
+    "url": "https://zdnet.co.kr/view?no=20261218191900",
+    "publishedAt": "2026-12-18T10:19:00.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "638f8e50a677172875b7a2bcc8d867837cd3bd32ad63a41abd1b6318cb6486cc",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "zdnet-kr-c3b9678d",
+    "sourceId": "zdnet-kr",
+    "title": "[카드뉴스] 더 좋은 AI가 나올때까지 기다려도 될까",
+    "url": "https://zdnet.co.kr/view?no=20261218102114",
+    "publishedAt": "2026-12-18T14:39:29.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "384459d02700e1af221d04f4570ac88a85c46f2643829e6a322ee828c0441b55",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "zdnet-kr-c67988ab",
+    "sourceId": "zdnet-kr",
+    "title": "직장인 10명 중 7명 \"새해엔 AI 활용법 배우겠다\"",
+    "url": "https://zdnet.co.kr/view?no=20261218174953",
+    "publishedAt": "2026-12-18T08:49:53.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "86520e73876372347be69a448b5775cec2e6a127250698bf9a701e64819a52cc",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "zdnet-kr-c88a4382",
+    "sourceId": "zdnet-kr",
+    "title": "삼성전기, 엔비디아 '루빈 GPU'용 FC-BGA 샘플 투입",
+    "url": "https://zdnet.co.kr/view?no=20261218181943",
+    "publishedAt": "2026-12-18T09:32:03.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "80267857755c51c130895981683e644a75f65bc1e1c643eb880fdeeab138b490",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "zdnet-kr-e1ecaa7d",
+    "sourceId": "zdnet-kr",
+    "title": "AI 힘 싣고 오너 3·5세 키우고…올해 재계 인사 뜯어보니",
+    "url": "https://zdnet.co.kr/view?no=20261218191749",
+    "publishedAt": "2026-12-18T10:25:34.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "3f1a9070cfa85e82ae8ce7d24dce0730b434e9511a801868770752ebbe4307a4",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  },
+  {
+    "id": "zdnet-kr-f36c79f5",
+    "sourceId": "zdnet-kr",
+    "title": "AI 기본법 개정 놓고 산업계·시민사회 이견…규제 범위 쟁점",
+    "url": "https://zdnet.co.kr/view?no=20261218171729",
+    "publishedAt": "2026-12-18T08:20:06.000Z",
+    "collectedAt": "2026-12-19T00:50:36.050Z",
+    "bodyHash": "536bdc1b1f2cf797f08b0983f06b357cd84b43996e356e1e1811ee5ed7c5b8bc",
+    "access": "ok",
+    "fields": [
+      "industry"
+    ]
+  }
+]
