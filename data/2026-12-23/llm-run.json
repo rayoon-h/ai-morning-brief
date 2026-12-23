@@ -1,0 +1,12 @@
+{
+  "llm": "gemini (최대 150회)",
+  "calls": 1,
+  "stopped": "모델 없음(404): 모델 이름 확인",
+  "extractedDocs": 0,
+  "skippedDocs": 211,
+  "claims": 0,
+  "errors": [
+    "Gemini 404: ",
+    "LLM 호출 중단: 모델 없음(404): 모델 이름 확인"
+  ]
+}
