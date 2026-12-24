@@ -1,0 +1,4308 @@
+{
+  "version": 1,
+  "mode": "live",
+  "period": "24h",
+  "range": {
+    "start": "2026-12-24",
+    "end": "2026-12-24"
+  },
+  "generatedAt": "2026-12-24T01:48:24.292Z",
+  "lastCollectedAt": "2026-12-24T01:44:43.632Z",
+  "sources": [
+    {
+      "id": "aitimes",
+      "name": "AI타임스",
+      "tier": "T2",
+      "publisher": "AI타임스",
+      "fields": [
+        "industry",
+        "policy"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "apple-ml",
+      "name": "Apple Machine Learning Research",
+      "tier": "T1",
+      "publisher": "Apple",
+      "fields": [
+        "industry"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "arstechnica",
+      "name": "Ars Technica",
+      "tier": "T2",
+      "publisher": "Conde Nast",
+      "fields": [
+        "industry",
+        "policy"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "aws-ml-blog",
+      "name": "AWS Machine Learning Blog",
+      "tier": "T1",
+      "publisher": "Amazon",
+      "fields": [
+        "industry"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "bbc-tech",
+      "name": "BBC Technology",
+      "tier": "T2",
+      "publisher": "BBC",
+      "fields": [
+        "global",
+        "society"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "bloter",
+      "name": "블로터",
+      "tier": "T2",
+      "publisher": "블로터앤미디어",
+      "fields": [
+        "industry",
+        "society"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "cnbc-tech",
+      "name": "CNBC Technology",
+      "tier": "T2",
+      "publisher": "CNBC",
+      "fields": [
+        "economy",
+        "industry"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "deepmind-blog",
+      "name": "Google DeepMind Blog",
+      "tier": "T1",
+      "publisher": "Google",
+      "fields": [
+        "industry"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "digitaltoday",
+      "name": "디지털투데이",
+      "tier": "T2",
+      "publisher": "디지털투데이",
+      "fields": [
+        "industry",
+        "economy"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "etnews",
+      "name": "전자신문",
+      "tier": "T2",
+      "publisher": "전자신문",
+      "fields": [
+        "industry",
+        "policy"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "europarl-press",
+      "name": "European Parliament Press",
+      "tier": "T1",
+      "publisher": "European Parliament",
+      "fields": [
+        "policy",
+        "global"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "geeknews",
+      "name": "GeekNews",
+      "tier": "T3",
+      "publisher": "GeekNews",
+      "fields": [
+        "industry",
+        "society"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "google-ai-blog",
+      "name": "Google AI Blog",
+      "tier": "T1",
+      "publisher": "Google",
+      "fields": [
+        "industry"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "guardian-ai",
+      "name": "The Guardian AI",
+      "tier": "T2",
+      "publisher": "Guardian Media Group",
+      "fields": [
+        "policy",
+        "society",
+        "global"
+      ],
+      "status": "needs_check"
+    },
+    {
+      "id": "hankyung-it",
+      "name": "한국경제 IT",
+      "tier": "T2",
+      "publisher": "한국경제신문",
+      "fields": [
+        "economy",
+        "industry"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "hf-blog",
+      "name": "Hugging Face Blog",
+      "tier": "T1",
+      "publisher": "Hugging Face",
+      "fields": [
+        "industry"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "hn",
+      "name": "Hacker News",
+      "tier": "T3",
+      "publisher": "Y Combinator",
+      "fields": [
+        "industry",
+        "policy",
+        "economy",
+        "global",
+        "society"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "ieee-spectrum-ai",
+      "name": "IEEE Spectrum AI",
+      "tier": "T2",
+      "publisher": "IEEE",
+      "fields": [
+        "industry",
+        "society"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "lobsters-ai",
+      "name": "Lobsters (ai)",
+      "tier": "T3",
+      "publisher": "Lobsters",
+      "fields": [
+        "industry"
+      ],
+      "status": "needs_check"
+    },
+    {
+      "id": "meta-newsroom",
+      "name": "Meta Newsroom",
+      "tier": "T1",
+      "publisher": "Meta",
+      "fields": [
+        "industry"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "microsoft-blog",
+      "name": "Microsoft On the Issues",
+      "tier": "T1",
+      "publisher": "Microsoft",
+      "fields": [
+        "industry",
+        "policy"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "mit-tr",
+      "name": "MIT Technology Review",
+      "tier": "T2",
+      "publisher": "MIT Technology Review",
+      "fields": [
+        "industry",
+        "policy",
+        "society"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "mk-it",
+      "name": "매일경제 IT",
+      "tier": "T2",
+      "publisher": "매일경제신문",
+      "fields": [
+        "economy",
+        "industry"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "ms-research",
+      "name": "Microsoft Research Blog",
+      "tier": "T1",
+      "publisher": "Microsoft",
+      "fields": [
+        "industry"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "msit-press",
+      "name": "과학기술정보통신부 보도자료",
+      "tier": "T1",
+      "publisher": "과학기술정보통신부",
+      "fields": [
+        "policy",
+        "society"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "nvidia-blog",
+      "name": "NVIDIA Blog",
+      "tier": "T1",
+      "publisher": "NVIDIA",
+      "fields": [
+        "industry"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "openai-news",
+      "name": "OpenAI News",
+      "tier": "T1",
+      "publisher": "OpenAI",
+      "fields": [
+        "industry"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "reddit-ml",
+      "name": "Reddit r/MachineLearning",
+      "tier": "T3",
+      "publisher": "Reddit",
+      "fields": [
+        "industry"
+      ],
+      "status": "needs_check"
+    },
+    {
+      "id": "register-ai",
+      "name": "The Register AI/ML",
+      "tier": "T2",
+      "publisher": "Situation Publishing",
+      "fields": [
+        "industry",
+        "policy"
+      ],
+      "status": "needs_check"
+    },
+    {
+      "id": "samsung-newsroom",
+      "name": "삼성전자 뉴스룸",
+      "tier": "T1",
+      "publisher": "삼성전자",
+      "fields": [
+        "industry"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "sedaily-it",
+      "name": "서울경제 IT",
+      "tier": "T2",
+      "publisher": "서울경제신문",
+      "fields": [
+        "economy",
+        "industry"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "techcrunch-ai",
+      "name": "TechCrunch",
+      "tier": "T2",
+      "publisher": "TechCrunch",
+      "fields": [
+        "industry",
+        "economy"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "venturebeat-ai",
+      "name": "VentureBeat",
+      "tier": "T2",
+      "publisher": "VentureBeat",
+      "fields": [
+        "industry",
+        "economy"
+      ],
+      "status": "needs_check"
+    },
+    {
+      "id": "verge-ai",
+      "name": "The Verge",
+      "tier": "T2",
+      "publisher": "Vox Media",
+      "fields": [
+        "industry",
+        "policy"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "wired-ai",
+      "name": "WIRED",
+      "tier": "T2",
+      "publisher": "Conde Nast",
+      "fields": [
+        "industry",
+        "society"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "yonhap-it",
+      "name": "연합뉴스 산업",
+      "tier": "T2",
+      "publisher": "연합뉴스",
+      "fields": [
+        "industry",
+        "policy",
+        "global"
+      ],
+      "status": "ok"
+    },
+    {
+      "id": "zdnet-kr",
+      "name": "ZDNet Korea",
+      "tier": "T2",
+      "publisher": "ZDNet Korea",
+      "fields": [
+        "industry"
+      ],
+      "status": "ok"
+    }
+  ],
+  "articles": [
+    {
+      "id": "aitimes-3b0d29e0",
+      "sourceId": "aitimes",
+      "title": "한강에 국산 AI 반도체·피지컬 AI 적용 인명구조 체계 구축 추진",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218808",
+      "publishedAt": "2026-12-23T15:42:02.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "8023f6076580633cd47bee6193ca0b0c8fc52675fff8d0f22ae4f12d520f331c",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "policy"
+      ]
+    },
+    {
+      "id": "aitimes-3c0d2b73",
+      "sourceId": "aitimes",
+      "title": "피규어, 휴머노이드 400대 동시 학습 시설 공개...5분마다 AI 업데이트",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218809",
+      "publishedAt": "2026-12-23T16:46:25.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "414978fcf4f83a5f8e48e33cdcb3a27f45b7fafe1e9ddd796f37bc7b71be60b8",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "policy"
+      ]
+    },
+    {
+      "id": "aitimes-410f71e9",
+      "sourceId": "aitimes",
+      "title": "딥시크 V4.1 플래시, 사이버 공격 평가 1위...오픈 모델도 공격 능력 급상승",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218818",
+      "publishedAt": "2026-12-23T17:09:52.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "f4fccf035eff579250e4315c5291ee18e11395912530f04564720143afc97a21",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "policy"
+      ]
+    },
+    {
+      "id": "aitimes-460f79c8",
+      "sourceId": "aitimes",
+      "title": "구글, AI 에이전트 감시하는 AI 개발...프롬프트 인젝션 성공률 3분의 1로",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218813",
+      "publishedAt": "2026-12-23T17:48:07.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "b5208e5c727bcba8d88e79e00da57b95ca662e6719ca3638ad520bf66088e51e",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "policy"
+      ]
+    },
+    {
+      "id": "aitimes-470f7b5b",
+      "sourceId": "aitimes",
+      "title": "구글 \"제미나이 4 출시 이후 울트라 유료 구독 2배 이상 증가\"",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218812",
+      "publishedAt": "2026-12-23T17:05:00.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "2ab54908782de7d49fd309fa6c29be502f50e83fcde2266ba8bba3eb990bbaf5",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "policy"
+      ]
+    },
+    {
+      "id": "aitimes-480f7cee",
+      "sourceId": "aitimes",
+      "title": "클로드, 암흑물질 탐지기 설계 개선...예상 비용 절반으로",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218811",
+      "publishedAt": "2026-12-23T16:18:57.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "7929675e0a5f2b9b6217352c228bfdcda2aa2c2fe391ac78e8191067314ffd02",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "policy"
+      ]
+    },
+    {
+      "id": "aitimes-490d3fea",
+      "sourceId": "aitimes",
+      "title": "앤트로픽, 연구원당 AI 사용액 100배 증가...코드 생산량은 150배",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218806",
+      "publishedAt": "2026-12-23T17:05:00.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "9c6ff8a3177511a87aa285d8c3526f28463bd79753808d41dee234e9cf31d5f9",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "policy"
+      ]
+    },
+    {
+      "id": "aitimes-490f7e81",
+      "sourceId": "aitimes",
+      "title": "포스텍·KAIST, 영상 8토큰으로 압축해 로봇 이동경로 계획 약 40배 가속",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218810",
+      "publishedAt": "2026-12-23T15:49:00.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "21fe3c8d4e1601ea379c0d9af28fd70161b55a0d5de93eb3198bb3a9b11084da",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "policy"
+      ]
+    },
+    {
+      "id": "aitimes-4a0d417d",
+      "sourceId": "aitimes",
+      "title": "가설 설정부터 논문 초안까지…과기정통부, '과학 AI-랩' 첫 선",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218807",
+      "publishedAt": "2026-12-23T15:42:54.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "15286a636e81bfc851a911ef43967ed355e7b822a2062ab74dea7b6aa9a71dbf",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "policy"
+      ]
+    },
+    {
+      "id": "aitimes-4a0f8014",
+      "sourceId": "aitimes",
+      "title": "크릿벤처스, 올해 AI에 529억원 투자…전체의 72%",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218817",
+      "publishedAt": "2026-12-23T16:34:18.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "7560337c56bdb7f24fb3b811ce4313db244394687e00ef2d34a22b0c915a8e3b",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "policy"
+      ]
+    },
+    {
+      "id": "aitimes-4b0f81a7",
+      "sourceId": "aitimes",
+      "title": "문샷, 플래그십급 지능에 출력 가격 8분의 1 '키미 플래시' 출시...텐센트도 가세",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218816",
+      "publishedAt": "2026-12-23T17:37:47.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "5adfd70508da7f117383108effbd81079244c6b10634cdf35a30715dc5be1aed",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "policy"
+      ]
+    },
+    {
+      "id": "aitimes-4d0f84cd",
+      "sourceId": "aitimes",
+      "title": "ETRI, 400억원 넘는 EUV 마스크 검사장비 가상 구현…AI 학습데이터 생성",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218814",
+      "publishedAt": "2026-12-23T15:50:00.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "5014804b6717c7fcac54a12d08102101ab77de2b69abf92bb892c4170485d0a0",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "policy"
+      ]
+    },
+    {
+      "id": "aitimes-4e6e5ac6",
+      "sourceId": "aitimes",
+      "title": "[게시판] 메가존, AI OS ‘에어 스튜디오‘ GS 1등급 인증 등 단신",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218774",
+      "publishedAt": "2026-12-23T16:00:00.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "d0ced556665924ea64507bc65264fd429ff59b6c47de9cee9860800bf57d06e6",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "policy"
+      ]
+    },
+    {
+      "id": "aitimes-4f11c68a",
+      "sourceId": "aitimes",
+      "title": "미스트랄, 과학 연구 전담 조직 출범...삼성·ASML·CERN과 협력",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218820",
+      "publishedAt": "2026-12-23T17:21:35.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "72d23ca3c665510554a4d3d246589e1a7e7e93ee5cf24431719fc8570ce9f93a",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "policy"
+      ]
+    },
+    {
+      "id": "aitimes-864a120d",
+      "sourceId": "aitimes",
+      "title": "[AI리더의 서가] 클로드 스킬 가이드",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218564",
+      "publishedAt": "2026-12-24T09:00:00.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "be6e32d6cae806bbf7ab452e3223ae0ebb7cc334ad1c72712b2778b7e4898b6c",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "policy"
+      ]
+    },
+    {
+      "id": "aitimes-ca8722e0",
+      "sourceId": "aitimes",
+      "title": "앤트로픽 \"클로드 오퍼스 5.6에는 작업 방법 대신 목표를 제시하라\"",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218794",
+      "publishedAt": "2026-12-23T17:59:27.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "6f1cd2f965cb1a541beede40a413b25e2a4655d40e90dc394acb3eb4ca81a322",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "policy"
+      ]
+    },
+    {
+      "id": "aitimes-cc872606",
+      "sourceId": "aitimes",
+      "title": "질병청, AI로 해외 감염병 실시간 감시…질병관리 AI 전환 41개 과제 추진",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218796",
+      "publishedAt": "2026-12-23T16:53:27.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "3ed1cd8902976f3b193d13cfc5cfb05995ff38b7c7636790a46ec2d8795354b1",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "policy"
+      ]
+    },
+    {
+      "id": "aitimes-d1896c7c",
+      "sourceId": "aitimes",
+      "title": "[12월23일] AI 경쟁, '잘 만드는 것'을 넘어 '잘 쓰게 하는 것'으로",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218783",
+      "publishedAt": "2026-12-24T07:00:00.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "623dbf8ab9c470e711293cfb36e9899937216b9e5fcf605bdc3f08513a729026",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "policy"
+      ]
+    },
+    {
+      "id": "aitimes-d68735c4",
+      "sourceId": "aitimes",
+      "title": "달걀 수거부터 화재진압까지…국산 AI 반도체 활용 로봇 실증 성과 공개",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218798",
+      "publishedAt": "2026-12-23T16:55:00.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "c7e879a195d00cfa45c0a66f1e3baafb318da70044539bb335178d8b5c45e375",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "policy"
+      ]
+    },
+    {
+      "id": "aitimes-db897c3a",
+      "sourceId": "aitimes",
+      "title": "맞춤형 AI 칩 출하량 내년 GPU 추월...구글 HBM 수요 엔비디아 육박",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218789",
+      "publishedAt": "2026-12-23T18:17:58.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "a1eef06fdf2fe5aff99d63fa88dbe27ea85d868373584d74b5213c6c1419c83b",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "policy"
+      ]
+    },
+    {
+      "id": "arstechnica-223dd792",
+      "sourceId": "arstechnica",
+      "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
+      "url": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons",
+      "publishedAt": "2026-12-23T15:30:14.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "a88888e92f93f8b467e5f017ba3f887f3d93fbcbab7fe66e479ec87d41a5ec90",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "policy"
+      ]
+    },
+    {
+      "id": "arstechnica-48d8b879",
+      "sourceId": "arstechnica",
+      "title": "US AI regulations, from principles to (a lack of) actions",
+      "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action",
+      "publishedAt": "2026-12-23T16:01:07.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "cb0e73605a13ec15062fb176e5608aaf6f308a2271dacc7d43e0b56ee99ef58d",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "policy"
+      ]
+    },
+    {
+      "id": "arstechnica-9f6c103d",
+      "sourceId": "arstechnica",
+      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+      "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts",
+      "publishedAt": "2026-12-23T18:30:32.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "e63cd2728c4be9ce556abda4e218bcc5d0e9faa01e4abdd9f6ae6fadfcf18de2",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "policy"
+      ]
+    },
+    {
+      "id": "aws-ml-blog-260c7db7",
+      "sourceId": "aws-ml-blog",
+      "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
+      "url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai",
+      "publishedAt": "2026-12-23T21:52:19.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "a69fb709ea0f1db720e6bbcb1a0465c282b2343de5d65f577ebe1dd6e33aaffa",
+      "access": "ok",
+      "fields": [
+        "industry"
+      ]
+    },
+    {
+      "id": "aws-ml-blog-2fc5aa60",
+      "sourceId": "aws-ml-blog",
+      "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
+      "url": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration",
+      "publishedAt": "2026-12-23T16:21:50.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "de81b29e7d21b25536923db21ef359b10de6e149ef2521983ce270cc97bb7cfd",
+      "access": "ok",
+      "fields": [
+        "industry"
+      ]
+    },
+    {
+      "id": "aws-ml-blog-3d5cb21c",
+      "sourceId": "aws-ml-blog",
+      "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore",
+      "publishedAt": "2026-12-24T01:38:04.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "4e54be9d16988eedfb796f46c2f8ec5d2067cc2839dd9e201625400789e1edee",
+      "access": "ok",
+      "fields": [
+        "industry"
+      ]
+    },
+    {
+      "id": "aws-ml-blog-80c29083",
+      "sourceId": "aws-ml-blog",
+      "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick",
+      "publishedAt": "2026-12-23T23:54:25.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "12e077cac979976b47f9fa1c423ef0af1e7dc8a1e35e49fb42e4f7cd6e5c1e29",
+      "access": "ok",
+      "fields": [
+        "industry"
+      ]
+    },
+    {
+      "id": "bloter-272dcc84",
+      "sourceId": "bloter",
+      "title": "파크골프장 예약 막힌 어머니…문과생이 AI로 풀었다 [현장+]",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=682184",
+      "publishedAt": "2026-12-23T17:46:43.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "876732914f03ccd442c3769fa897f513df625d356f0f76397ddc59f7463d973f",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "society"
+      ]
+    },
+    {
+      "id": "bloter-6409bf55",
+      "sourceId": "bloter",
+      "title": "\"놀면 뭐하니\" 한마디에 예능 찾아준다…말 통하는 'B tv 에이닷' 인기",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=682284",
+      "publishedAt": "2026-12-23T17:50:05.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "b57cacbadae65eb754bebd3eac0ebea0ef09e0a8d78826c6060a64a25991afbe",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "society"
+      ]
+    },
+    {
+      "id": "bloter-6f1b19c7",
+      "sourceId": "bloter",
+      "title": "정부 '6G 비전' 2주 만에…SKT, 싱텔과 '돈 되는 6G' 노린다",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=682215",
+      "publishedAt": "2026-12-23T15:17:15.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "745d977d256e6882ac18bf3b8bca4eb1d7d11a2e372d16e750a99a6d1c5a4c84",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "society"
+      ]
+    },
+    {
+      "id": "bloter-732c6934",
+      "sourceId": "bloter",
+      "title": "아이티센그룹, AI 인재 중용…디지털금융 전문가 영입",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=682261",
+      "publishedAt": "2026-12-23T16:56:42.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "ce95c887a8d78efd1015d6b83c2749d2e73c99d2cf933f19b210d102cefe1d92",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "society"
+      ]
+    },
+    {
+      "id": "bloter-f385f6ec",
+      "sourceId": "bloter",
+      "title": "트럼프, 대중 칩 통제법안 서명 고심…중국은 희토류 보복 검토",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=682306",
+      "publishedAt": "2026-12-24T05:05:48.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "a09d81835c78a825c21f13353d708e3d1a03af4d6c357238a863364afba60f19",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "society"
+      ]
+    },
+    {
+      "id": "bloter-f7883bcf",
+      "sourceId": "bloter",
+      "title": "세라젬 '5가지 공간' vs 바디프랜드 '14종 체험'으로 CES 공략",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=682310",
+      "publishedAt": "2026-12-24T09:50:08.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "e0fe93300f47dc15fc4ae49fc45a9177a931e885a1f2392ec7cfb8c253f5dceb",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "society"
+      ]
+    },
+    {
+      "id": "bloter-fe8846d4",
+      "sourceId": "bloter",
+      "title": "유료방송 성장판 다시 열릴까…방미통위, 규제 전반 손질",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=682319",
+      "publishedAt": "2026-12-24T10:12:37.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "1d9b6d68d7cfa3f5bc90d48de8a994fe8a767daa52ddda4033dd7a34955460f8",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "society"
+      ]
+    },
+    {
+      "id": "cnbc-tech-23d27fef",
+      "sourceId": "cnbc-tech",
+      "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+      "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+      "publishedAt": "2026-12-23T17:10:38.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "639f730a1fe469aadaa546d9a16304a069037cb99d54b91c4dbe68e5542431cc",
+      "access": "ok",
+      "fields": [
+        "economy",
+        "industry"
+      ]
+    },
+    {
+      "id": "cnbc-tech-7f3ca5ca",
+      "sourceId": "cnbc-tech",
+      "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+      "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+      "publishedAt": "2026-12-23T16:04:16.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "f1125f503412e68217cb3f647c028884925046950d76df3bd2c9a9475095b0c2",
+      "access": "ok",
+      "fields": [
+        "economy",
+        "industry"
+      ]
+    },
+    {
+      "id": "cnbc-tech-8c6a3a89",
+      "sourceId": "cnbc-tech",
+      "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+      "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+      "publishedAt": "2026-12-23T21:37:12.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "8a6d158a5a33cd46ff05490b99f4e9aea60c3b6839a4e587b459ac6b87a90f1c",
+      "access": "ok",
+      "fields": [
+        "economy",
+        "industry"
+      ]
+    },
+    {
+      "id": "cnbc-tech-a760b7a4",
+      "sourceId": "cnbc-tech",
+      "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
+      "url": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
+      "publishedAt": "2026-12-23T23:58:09.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "858bef00a794be7c86fdd3fa94eb7cc924ab6666e3bd9ceb53335d9be9504ae7",
+      "access": "ok",
+      "fields": [
+        "economy",
+        "industry"
+      ]
+    },
+    {
+      "id": "cnbc-tech-b57df5a1",
+      "sourceId": "cnbc-tech",
+      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+      "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+      "publishedAt": "2026-12-23T22:12:49.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "490a6f5573032109dcf41e57358b86340e6c4b1ba4ac60ac0b96f5bfd0efa12f",
+      "access": "ok",
+      "fields": [
+        "economy",
+        "industry"
+      ]
+    },
+    {
+      "id": "digitaltoday-0a7105a0",
+      "sourceId": "digitaltoday",
+      "title": "\"대형 AI 모델 출시 전 안전성 확보 의무 대상에 포함해야\"...국회입법조사처",
+      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725219",
+      "publishedAt": "2026-12-24T10:26:44.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "71e3f9f3a6c0ab93b4588e06463420fb9a43ac3eea42f396c089e1be0c706a8f",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "economy"
+      ]
+    },
+    {
+      "id": "digitaltoday-1471155e",
+      "sourceId": "digitaltoday",
+      "title": "다쏘시스템-한화오션, 조선 특화 AI 서비스 공동 개발한다",
+      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725213",
+      "publishedAt": "2026-12-24T10:12:57.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "e925a6ac5190169e5ea55d9308261b59015128cd185f54ff2257da83da32fb36",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "economy"
+      ]
+    },
+    {
+      "id": "digitaltoday-156ed85a",
+      "sourceId": "digitaltoday",
+      "title": "앤트로픽, 클로드 수학 능력 제한…암호체계 뚫을까 두려웠나",
+      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725208",
+      "publishedAt": "2026-12-24T10:08:55.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "22fafe43f82f25626d6bb3336311d322108ab75d42ac6283a13699504fc95a5f",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "economy"
+      ]
+    },
+    {
+      "id": "digitaltoday-1dd5aaef",
+      "sourceId": "digitaltoday",
+      "title": "군사 AI도 신뢰성이 경쟁력…영국, '적대적 머신러닝' 기술 확보 추진",
+      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725180",
+      "publishedAt": "2026-12-24T09:28:26.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "581e4308604d6df4f3e46911f16b1e7d56c1178d00daddd271be33f4b8fb1037",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "economy"
+      ]
+    },
+    {
+      "id": "digitaltoday-1ed5ac82",
+      "sourceId": "digitaltoday",
+      "title": "\"너무 싸서 외면 못 해\"…엔비디아·코어위브 다시 사들인 월가 큰손",
+      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725183",
+      "publishedAt": "2026-12-24T09:28:42.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "3480c29a8fd5c3e407a3708f4daa4e4d1a4114b9131b5248e87f650bf8ebe75b",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "economy"
+      ]
+    },
+    {
+      "id": "digitaltoday-24d7f48b",
+      "sourceId": "digitaltoday",
+      "title": "셀렉트스타, AI 가드레일 연구 ICLR 2027 논문 채택",
+      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725171",
+      "publishedAt": "2026-12-24T09:25:02.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "0cb5fb0bc831a7ae0d0c4fc9321eff3532d4de2a971d162c47c50e00a9bdfb1a",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "economy"
+      ]
+    },
+    {
+      "id": "digitaltoday-25d5b787",
+      "sourceId": "digitaltoday",
+      "title": "사진 하나로 3D 세계 뚝딱…월드랩스, '마텔' 공개",
+      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725188",
+      "publishedAt": "2026-12-24T09:28:48.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "4b9e0aa10117991d89d34505bbd5edc41abc441d398d7ca9df731a941dac687c",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "economy"
+      ]
+    },
+    {
+      "id": "digitaltoday-26d7f7b1",
+      "sourceId": "digitaltoday",
+      "title": "금융보안원, 금융사 보안진단 범위 AI까지 확대…자율보안 역량 강화",
+      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725173",
+      "publishedAt": "2026-12-24T09:19:20.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "a81fdfb71f8dae0cf5e4b925bf9074a3e02ea3bff7fe960a42150e1e7698ce13",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "economy"
+      ]
+    },
+    {
+      "id": "digitaltoday-2ad7fdfd",
+      "sourceId": "digitaltoday",
+      "title": "데이터센터 전력난 해법 찾았다?…美 휴스턴대, 차세대 냉각액 제시",
+      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725177",
+      "publishedAt": "2026-12-24T09:07:52.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "1741a186371a6cc4d4c4423e1c59d94cbde3f06e0fe3092a3b00fa3fceef9f3d",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "economy"
+      ]
+    },
+    {
+      "id": "digitaltoday-2cda3fba",
+      "sourceId": "digitaltoday",
+      "title": "세일즈포스, 루멘테라 제약 영업 데이터 고도화 지원",
+      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725165",
+      "publishedAt": "2026-12-24T10:17:25.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "1e5a97b2dd91f2fe7a36cbb4e44d22e096a3a37fcad26d18b29a0a15d3a2b61a",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "economy"
+      ]
+    },
+    {
+      "id": "digitaltoday-86697a0f",
+      "sourceId": "digitaltoday",
+      "title": "KISIA-KAMPA, AI 기반 자율제조 확산 따른 보안 위협 대응 협력",
+      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725225",
+      "publishedAt": "2026-12-24T10:32:05.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "4057d36ff2e79f75661a838fc0551a05835f92dcf818addfb53a27e86fefc891",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "economy"
+      ]
+    },
+    {
+      "id": "digitaltoday-87697ba2",
+      "sourceId": "digitaltoday",
+      "title": "에코프로머티리얼즈, 최대주주 에코프로 등 주식 2800주 감소…계열사임원 이종철 증여 영향",
+      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725226",
+      "publishedAt": "2026-12-24T10:32:01.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "2602a0a4f9fe3ea927f00e600fefded36e0fa6f49b79db6155c8f19df11a2fce",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "economy"
+      ]
+    },
+    {
+      "id": "digitaltoday-95d29640",
+      "sourceId": "digitaltoday",
+      "title": "美 반도체 규제에도 질주한 中 AI…2027년 승부처는",
+      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725192",
+      "publishedAt": "2026-12-24T09:36:36.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "705fe315e98a9af3201a29fda0a029e7e9f5e70b341f191118707af3a0d2845c",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "economy"
+      ]
+    },
+    {
+      "id": "digitaltoday-97d29966",
+      "sourceId": "digitaltoday",
+      "title": "이더리움, 핵심 프로토콜 전면 개편 착수…AI·양자 위협에 '전시 체제'",
+      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725190",
+      "publishedAt": "2026-12-24T09:28:55.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "778474b3c5158347fcf4c7bcb1c81bd166a3187a3fd186aef759e880bfd1e443",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "economy"
+      ]
+    },
+    {
+      "id": "digitaltoday-99d29c8c",
+      "sourceId": "digitaltoday",
+      "title": "미스트랄 AI, 과학 연구용 개방형 AI팀 '미스트랄 디스커버리' 출범",
+      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725196",
+      "publishedAt": "2026-12-24T09:54:20.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "8cf6081a7b0ed362b435cbe91e0e51c929a858e116991abe2b18d41ae964b561",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "economy"
+      ]
+    },
+    {
+      "id": "digitaltoday-9fd2a5fe",
+      "sourceId": "digitaltoday",
+      "title": "TBH GLOBAL, 최대주주 우종완 등 주식 1만397주 증가…금강레저산업 장내매수 영향",
+      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725198",
+      "publishedAt": "2026-12-24T09:41:01.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "6fe3a2989984df37f22af88ced5a52e31c3539022e3db233c42c87e0bdbb7a11",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "economy"
+      ]
+    },
+    {
+      "id": "digitaltoday-a0d2a791",
+      "sourceId": "digitaltoday",
+      "title": "SK하이닉스, AI·반도체 펀드에 13.4조 출자...투자 지역은 미정",
+      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725199",
+      "publishedAt": "2026-12-24T10:12:12.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "8a8ce3c68ab91a879159d3bc15b56ab337d27e5a6da6a878a71f05fc9657f550",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "economy"
+      ]
+    },
+    {
+      "id": "etnews-07bd3962",
+      "sourceId": "etnews",
+      "title": "AI로 해킹 빨라지는데…韓, 보안 패치 기한·책임 명문화 시급",
+      "url": "https://www.etnews.com/20261223000326",
+      "publishedAt": "2026-12-23T20:01:00.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": null,
+      "access": "blocked",
+      "fields": [
+        "industry",
+        "policy"
+      ]
+    },
+    {
+      "id": "etnews-2e7407cb",
+      "sourceId": "etnews",
+      "title": "'삼전' 똑같이 담았는데 뭐가 문제?…'사팔사팔' 개미들 수익률 참패",
+      "url": "https://www.etnews.com/20261224000050",
+      "publishedAt": "2026-12-24T01:32:54.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "98e5ba5ae273b87bef7c90f49664baec0c223db524c0d9482b4018651a641ee0",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "policy"
+      ]
+    },
+    {
+      "id": "etnews-32788b45",
+      "sourceId": "etnews",
+      "title": "美 청년의 우연한 발견… 中 알리바바, 수출 금지된 '엔비디아 칩' 이름 바꿔 쓰고 있었다",
+      "url": "https://www.etnews.com/20261224000038",
+      "publishedAt": "2026-12-24T01:10:17.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "1d9b7b8d3b9110e3254b59f2e536869142777ef06095cde3d6d6dfd5a1189b8e",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "policy"
+      ]
+    },
+    {
+      "id": "etnews-3776548d",
+      "sourceId": "etnews",
+      "title": "코스피, 美 반도체주 반등에 1% 상승 출발",
+      "url": "https://www.etnews.com/20261224000023",
+      "publishedAt": "2026-12-24T00:46:32.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "77ddf4edb4c52c361c49d85344c776bd59672277e2f35e2c0381ec3b1e1b5a8c",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "policy"
+      ]
+    },
+    {
+      "id": "etnews-92c70e8f",
+      "sourceId": "etnews",
+      "title": "미군 공격한 이란發 드론, 그 안엔 '미국산 칩' 있었다",
+      "url": "https://www.etnews.com/20261223000369",
+      "publishedAt": "2026-12-23T23:20:00.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "b3249ce5596c13ec121abbca58d25576caebf570cbb9febf041b148746b54132",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "policy"
+      ]
+    },
+    {
+      "id": "etnews-9ad625b1",
+      "sourceId": "etnews",
+      "title": "로봇 400대가 함께 배운다…24시간 설거지하는 '훈련시설'",
+      "url": "https://www.etnews.com/20261223000385",
+      "publishedAt": "2026-12-23T21:00:00.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "451b58ab73a0ce226bdebfa198cfb75cf02229d3733a87ea0ddfeee987c48715",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "policy"
+      ]
+    },
+    {
+      "id": "etnews-9e7b73e0",
+      "sourceId": "etnews",
+      "title": "SK하이닉스, AI·반도체 펀드에 13.4조 출자…자금 운용 다각화",
+      "url": "https://www.etnews.com/20261224000002",
+      "publishedAt": "2026-12-23T23:28:38.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": null,
+      "access": "blocked",
+      "fields": [
+        "industry",
+        "policy"
+      ]
+    },
+    {
+      "id": "etnews-9f7b7573",
+      "sourceId": "etnews",
+      "title": "NYT “스페이스X, 내년 엔비디아 칩 334조원치 구매”",
+      "url": "https://www.etnews.com/20261224000003",
+      "publishedAt": "2026-12-23T23:33:50.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "ca658b07fa434175e178e1458e3628c6b1ab54667ef2e1b76d07599454db2a62",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "policy"
+      ]
+    },
+    {
+      "id": "geeknews-140a22f9",
+      "sourceId": "geeknews",
+      "title": "AI가 기후에 미치는 악영향, 기존에 알려진 것보다 크다는 연구 결과",
+      "url": "https://news.hada.io/topic?id=39577",
+      "publishedAt": "2026-12-23T19:38:31.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": null,
+      "access": "blocked",
+      "fields": [
+        "industry",
+        "society"
+      ]
+    },
+    {
+      "id": "geeknews-14ce1e2c",
+      "sourceId": "geeknews",
+      "title": "Anthropic의 암호학 연구 노트 - MIT 또는 CC0 1.0으로 공개",
+      "url": "https://news.hada.io/topic?id=39598",
+      "publishedAt": "2026-12-24T01:34:26.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": null,
+      "access": "blocked",
+      "fields": [
+        "industry",
+        "society"
+      ]
+    },
+    {
+      "id": "geeknews-177a9681",
+      "sourceId": "geeknews",
+      "title": "잠든 사이에 만든 기계들",
+      "url": "https://news.hada.io/topic?id=39595",
+      "publishedAt": "2026-12-24T01:20:11.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": null,
+      "access": "blocked",
+      "fields": [
+        "industry",
+        "society"
+      ]
+    },
+    {
+      "id": "geeknews-25f6044b",
+      "sourceId": "geeknews",
+      "title": "Tell HN: OpenAI도 모델 성능을 제한하고 있음, Daybreak를 켜도 마찬가지",
+      "url": "https://news.hada.io/topic?id=39584",
+      "publishedAt": "2026-12-23T23:39:32.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": null,
+      "access": "blocked",
+      "fields": [
+        "industry",
+        "society"
+      ]
+    },
+    {
+      "id": "geeknews-39861dfe",
+      "sourceId": "geeknews",
+      "title": "Dexter-1 - AI 에이전트의 마우스 조작을 전담하는 8억 파라미터 모델",
+      "url": "https://news.hada.io/topic?id=39592",
+      "publishedAt": "2026-12-24T00:40:02.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": null,
+      "access": "blocked",
+      "fields": [
+        "industry",
+        "society"
+      ]
+    },
+    {
+      "id": "geeknews-48d704bd",
+      "sourceId": "geeknews",
+      "title": "우리는 소프트웨어 특이점에 진입하고 있다",
+      "url": "https://news.hada.io/topic?id=39591",
+      "publishedAt": "2026-12-24T00:33:39.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": null,
+      "access": "blocked",
+      "fields": [
+        "industry",
+        "society"
+      ]
+    },
+    {
+      "id": "geeknews-5344a164",
+      "sourceId": "geeknews",
+      "title": "일반 Rust 코드로 최적화된 CUDA보다 18% 더 빠르게",
+      "url": "https://news.hada.io/topic?id=39583",
+      "publishedAt": "2026-12-23T22:38:27.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": null,
+      "access": "blocked",
+      "fields": [
+        "industry",
+        "society"
+      ]
+    },
+    {
+      "id": "geeknews-663d8fee",
+      "sourceId": "geeknews",
+      "title": "Anthropic의 새 언어 Rattle, 코드 출처를 추적해 보니 70%가 오픈소스에서 왔다",
+      "url": "https://news.hada.io/topic?id=39581",
+      "publishedAt": "2026-12-23T21:38:30.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": null,
+      "access": "blocked",
+      "fields": [
+        "industry",
+        "society"
+      ]
+    },
+    {
+      "id": "geeknews-7e9b8500",
+      "sourceId": "geeknews",
+      "title": "Show HN: Inferrax - 통합 메모리 약 23 GiB로 95B MoE를 실행하는 Rust와 Metal 4.1 기반 LLM 엔진",
+      "url": "https://news.hada.io/topic?id=39576",
+      "publishedAt": "2026-12-23T19:35:30.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": null,
+      "access": "blocked",
+      "fields": [
+        "industry",
+        "society"
+      ]
+    },
+    {
+      "id": "geeknews-938c1552",
+      "sourceId": "geeknews",
+      "title": "Tell HN: Anthropic이 개발자를 영원히 필요로 하진 않는다",
+      "url": "https://news.hada.io/topic?id=39585",
+      "publishedAt": "2026-12-23T23:42:32.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": null,
+      "access": "blocked",
+      "fields": [
+        "industry",
+        "society"
+      ]
+    },
+    {
+      "id": "geeknews-bd31c05b",
+      "sourceId": "geeknews",
+      "title": "머신러닝을 공부하는 학생들은 앞으로도 무엇을 배워야 할까?",
+      "url": "https://news.hada.io/topic?id=39597",
+      "publishedAt": "2026-12-24T01:23:24.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": null,
+      "access": "blocked",
+      "fields": [
+        "industry",
+        "society"
+      ]
+    },
+    {
+      "id": "geeknews-de0b652d",
+      "sourceId": "geeknews",
+      "title": "Show HN: AI 연구소에 대한 해커뉴스 여론",
+      "url": "https://news.hada.io/topic?id=39582",
+      "publishedAt": "2026-12-23T22:35:27.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": null,
+      "access": "blocked",
+      "fields": [
+        "industry",
+        "society"
+      ]
+    },
+    {
+      "id": "hn-171d34f0",
+      "sourceId": "hn",
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "publishedAt": "2026-12-23T19:56:25.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "9062307fc8f9311180ce54cb602735e242a97176e9b2999a493c0ec1a1c2ea15",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "policy",
+        "economy",
+        "global",
+        "society"
+      ]
+    },
+    {
+      "id": "hn-1d917de0",
+      "sourceId": "hn",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment",
+      "publishedAt": "2026-12-23T17:46:50.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "b5c5797b3ea80325a4ecabd62fac7d03f8de49afd3bf091a68898028aa344ec1",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "policy",
+        "economy",
+        "global",
+        "society"
+      ]
+    },
+    {
+      "id": "msit-press-49becec8",
+      "sourceId": "msit-press",
+      "title": "국산 AI 반도체와 피지컬 AI로 국민의 생명을 구한다",
+      "url": "https://www.msit.go.kr/bbs/view.do?bbsSeqNo=94&mId=307&mPid=208&nttSeqNo=3188144&sCode=user",
+      "publishedAt": "2026-12-24T01:44:43.632Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": null,
+      "access": "blocked",
+      "fields": [
+        "policy",
+        "society"
+      ]
+    },
+    {
+      "id": "msit-press-4abed05b",
+      "sourceId": "msit-press",
+      "title": "AI 신약부터 뇌-컴퓨터 인터페이스까지, 미래 바이오 기술 선점에 8,736억 원 투자",
+      "url": "https://www.msit.go.kr/bbs/view.do?bbsSeqNo=94&mId=307&mPid=208&nttSeqNo=3188145&sCode=user",
+      "publishedAt": "2026-12-24T01:44:43.632Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": null,
+      "access": "blocked",
+      "fields": [
+        "policy",
+        "society"
+      ]
+    },
+    {
+      "id": "msit-press-4cbc94ea",
+      "sourceId": "msit-press",
+      "title": "인공지능 대전환기, 생존의 길 정부와 학계가 함께 모색",
+      "url": "https://www.msit.go.kr/bbs/view.do?bbsSeqNo=94&mId=307&mPid=208&nttSeqNo=3188137&sCode=user",
+      "publishedAt": "2026-12-24T01:44:43.632Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": null,
+      "access": "blocked",
+      "fields": [
+        "policy",
+        "society"
+      ]
+    },
+    {
+      "id": "msit-press-4cbed381",
+      "sourceId": "msit-press",
+      "title": "AI 기반으로 연구 전주기를 지원하는 과학 AI-Lab 첫 선 보인다",
+      "url": "https://www.msit.go.kr/bbs/view.do?bbsSeqNo=94&mId=307&mPid=208&nttSeqNo=3188147&sCode=user",
+      "publishedAt": "2026-12-24T01:44:43.632Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": null,
+      "access": "blocked",
+      "fields": [
+        "policy",
+        "society"
+      ]
+    },
+    {
+      "id": "msit-press-4dbed514",
+      "sourceId": "msit-press",
+      "title": "과기정통부, 금융권과 국산 인공지능 반도체 활용확산 논의...분야별 연속 간담회 첫발",
+      "url": "https://www.msit.go.kr/bbs/view.do?bbsSeqNo=94&mId=307&mPid=208&nttSeqNo=3188140&sCode=user",
+      "publishedAt": "2026-12-24T01:44:43.632Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": null,
+      "access": "blocked",
+      "fields": [
+        "policy",
+        "society"
+      ]
+    },
+    {
+      "id": "sedaily-it-b7684626",
+      "sourceId": "sedaily-it",
+      "title": "직장인 업무 파고든 AI…조직 차원 활용은 20% 그쳐",
+      "url": "https://www.sedaily.com/article/20130429",
+      "publishedAt": "2026-12-23T20:00:05.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "d1b10d74149d8a3c071e9abc5f2ef5daa4660281389ff1970a7ca8e2bd2ab256",
+      "access": "ok",
+      "fields": [
+        "economy",
+        "industry"
+      ]
+    },
+    {
+      "id": "sedaily-it-d63cc0d2",
+      "sourceId": "sedaily-it",
+      "title": "카카오, 내년 우수 광고 대행사 17곳 선정…AI 활용 지원",
+      "url": "https://www.sedaily.com/article/20130380",
+      "publishedAt": "2026-12-23T20:00:05.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "dc809dc4ee1bf8c9b17bf22c22869e4dc9d98f7a55278a003bc790dd01acf3a7",
+      "access": "ok",
+      "fields": [
+        "economy",
+        "industry"
+      ]
+    },
+    {
+      "id": "techcrunch-ai-07434c46",
+      "sourceId": "techcrunch-ai",
+      "title": "Sam Altman proposes a new federal agency, says AI safety &#8216;requires the attention of the federal government&#8217;",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
+      "publishedAt": "2026-12-23T22:19:38.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "f3d6a5759937bfeb39d10fbeae882a473e46d8fa5f95a490b3c0326aa10fc149",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "economy"
+      ]
+    },
+    {
+      "id": "techcrunch-ai-2c506e36",
+      "sourceId": "techcrunch-ai",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off",
+      "publishedAt": "2026-12-23T16:43:29.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "91879d788e52c5e67daa4bff5cb9e87938f7f4918955c8c99a0d7da397fbd9df",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "economy"
+      ]
+    },
+    {
+      "id": "techcrunch-ai-f855a8f5",
+      "sourceId": "techcrunch-ai",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
+      "publishedAt": "2026-12-23T18:51:10.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "50366cdb6fb654232af29d3590832b9a5b346ddd2e431ad17fa1e18efcab8cbb",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "economy"
+      ]
+    },
+    {
+      "id": "verge-ai-3af3f3e3",
+      "sourceId": "verge-ai",
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "publishedAt": "2026-12-23T16:07:21.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "a003f3c2c2b5b2961af7ee6e3efba15cafa85bca7fd0622be26192a145eef2e7",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "policy"
+      ]
+    },
+    {
+      "id": "verge-ai-6ff317d0",
+      "sourceId": "verge-ai",
+      "title": "Claude is refusing to do a ton of math now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "publishedAt": "2026-12-23T15:13:22.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "de846d9a6093253016c28b4ea791875f3d4e5c3f9b6ba448aef7f7d04c81f9da",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "policy"
+      ]
+    },
+    {
+      "id": "yonhap-it-424b8504",
+      "sourceId": "yonhap-it",
+      "title": "SK하이닉스, 내년 AI·반도체 펀드에 13조4천억 출자 결정",
+      "url": "https://www.yna.co.kr/view/AKR20261224018000003",
+      "publishedAt": "2026-12-23T22:44:46.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "b7ef907099c1f8db49e76b6556bd007f99b279235e868b4218a22f716c0fc1a7",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "policy",
+        "global"
+      ]
+    },
+    {
+      "id": "yonhap-it-5d162a8a",
+      "sourceId": "yonhap-it",
+      "title": "아프리카 약탈 유산이 AI에선 '구입품'…\"박물관 기록 그대로\"",
+      "url": "https://www.yna.co.kr/view/AKR20261223138400371",
+      "publishedAt": "2026-12-24T00:00:04.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": null,
+      "access": "blocked",
+      "fields": [
+        "industry",
+        "policy",
+        "global"
+      ]
+    },
+    {
+      "id": "yonhap-it-5f277398",
+      "sourceId": "yonhap-it",
+      "title": "[테크스냅] AI로 중고거래 사기 위험 판단…중고나라, 특허 취득",
+      "url": "https://www.yna.co.kr/view/AKR20261224035400017",
+      "publishedAt": "2026-12-24T00:24:57.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "84ac28d6c24db1f826af491b81d0d03cc4c0db80d3ebf5b8ef38f7893413e843",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "policy",
+        "global"
+      ]
+    },
+    {
+      "id": "yonhap-it-6ef59c87",
+      "sourceId": "yonhap-it",
+      "title": "제주도, 재생에너지 활용 40㎿급 AI 데이터센터 조성 추진",
+      "url": "https://www.yna.co.kr/view/AKR20261224047900056",
+      "publishedAt": "2026-12-24T00:50:22.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "574c655273d1e5a072d122302ed248cd70f6086deb989d94c5e407c87d3b5908",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "policy",
+        "global"
+      ]
+    },
+    {
+      "id": "yonhap-it-742726a8",
+      "sourceId": "yonhap-it",
+      "title": "네이버 AI비서 '버드', 구글 앱마켓 생산성 1위…출시 일주일만",
+      "url": "https://www.yna.co.kr/view/AKR20261224041700017",
+      "publishedAt": "2026-12-24T00:41:27.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "b298be6b2af189683ba46157af8a6481ffdf3ca15240d98cca8d047c68367daa",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "policy",
+        "global"
+      ]
+    },
+    {
+      "id": "yonhap-it-88e3c3ad",
+      "sourceId": "yonhap-it",
+      "title": "카카오, 대학생 502명과 장애인·고령자 돕는 AI 기술 개발",
+      "url": "https://www.yna.co.kr/view/AKR20261224056600017",
+      "publishedAt": "2026-12-24T01:25:38.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "3f745526f9122e1df693d256d79077cb18765f14c8a91652484325e76822c75a",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "policy",
+        "global"
+      ]
+    },
+    {
+      "id": "yonhap-it-8c6fef10",
+      "sourceId": "yonhap-it",
+      "title": "횡성인재육성관, 선발고사 AI 부정행위 차단 대책 강화",
+      "url": "https://www.yna.co.kr/view/AKR20261224036900062",
+      "publishedAt": "2026-12-24T00:22:02.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "5563afedad3217d1cce7fe53c4bc6cb36f14e0a80c0dff2d6738d0b57e7907f4",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "policy",
+        "global"
+      ]
+    },
+    {
+      "id": "yonhap-it-a3e951cd",
+      "sourceId": "yonhap-it",
+      "title": "[경제스냅] 예보, 대화형 인공지능 서비스 '예솜AI' 선보여",
+      "url": "https://www.yna.co.kr/view/AKR20261224056000002",
+      "publishedAt": "2026-12-24T01:20:22.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "3681a390f1fabf6320862e5a845d154f810a9401a7e945a158814fd3a297253d",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "policy",
+        "global"
+      ]
+    },
+    {
+      "id": "yonhap-it-c0921032",
+      "sourceId": "yonhap-it",
+      "title": "SK하이닉스, AI·반도체펀드에 13.4조…산업 전반 중장기 투자(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261224018051003",
+      "publishedAt": "2026-12-23T23:16:25.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "a1518686cd6020a82ccb1ee2b319918b8494a8426e5acb799f297707c7129455",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "policy",
+        "global"
+      ]
+    },
+    {
+      "id": "yonhap-it-d37df223",
+      "sourceId": "yonhap-it",
+      "title": "교육과정평가원, 서·논술형 AI 자동채점 개발 위한 채점관 워크숍",
+      "url": "https://www.yna.co.kr/view/AKR20261224037100530",
+      "publishedAt": "2026-12-24T00:38:49.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "19aa8d4dba1cffedc34ea10e5a66cc32c560499c72dd47b7fbe95072d026a104",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "policy",
+        "global"
+      ]
+    },
+    {
+      "id": "yonhap-it-ea4aace4",
+      "sourceId": "yonhap-it",
+      "title": "\"AI로 일자리 사라지면 직무전환 교육은\"…녹서 국민 질문 1위",
+      "url": "https://www.yna.co.kr/view/AKR20261223162000530",
+      "publishedAt": "2026-12-24T00:00:04.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "0766ffc0c5303f29d075fe6709f3b3f096b9fd42c04206cb25337dc9deb143a6",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "policy",
+        "global"
+      ]
+    },
+    {
+      "id": "yonhap-it-ed19b578",
+      "sourceId": "yonhap-it",
+      "title": "HD건설기계 통합법인 출범 캠페인, 유튜브 광고대상 최종후보에",
+      "url": "https://www.yna.co.kr/view/AKR20261223132000003",
+      "publishedAt": "2026-12-23T21:11:00.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "9a96ddd666775938cc5f4a6a0a184e51d5a7335efb9280d1d156a610d14761fe",
+      "access": "ok",
+      "fields": [
+        "industry",
+        "policy",
+        "global"
+      ]
+    },
+    {
+      "id": "zdnet-kr-2fd15c6d",
+      "sourceId": "zdnet-kr",
+      "title": "정년연장, 청년 일자리와 한 묶음으로 가야 한다",
+      "url": "https://zdnet.co.kr/view?no=20261224091233",
+      "publishedAt": "2026-12-24T00:15:58.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "6b48a5668da586fb466ebd2bd31163391472d40cbd19e44ea81f4f1d1640d1f7",
+      "access": "ok",
+      "fields": [
+        "industry"
+      ]
+    },
+    {
+      "id": "zdnet-kr-2fd39b04",
+      "sourceId": "zdnet-kr",
+      "title": "노키아 품 떠난 래피드API…'AI 에이전트' 고객 공략",
+      "url": "https://zdnet.co.kr/view?no=20261224091223",
+      "publishedAt": "2026-12-24T00:28:09.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "d086453d7b9b33c6c1afad34fcaef3ff4fa73d2b3f4d17b385c8c1d0fe77edfc",
+      "access": "ok",
+      "fields": [
+        "industry"
+      ]
+    },
+    {
+      "id": "zdnet-kr-397a4975",
+      "sourceId": "zdnet-kr",
+      "title": "[기고] '美대법, 애플워치 수입금지 유지'...특허가 시장의 문을 잠근다",
+      "url": "https://zdnet.co.kr/view?no=20261221222012",
+      "publishedAt": "2026-12-23T23:51:53.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "9453ef718bf7fcc57d07935ee6c4ad5708831bad9c615180a2cc58f489d03b96",
+      "access": "ok",
+      "fields": [
+        "industry"
+      ]
+    },
+    {
+      "id": "zdnet-kr-3eed5efb",
+      "sourceId": "zdnet-kr",
+      "title": "에브리타임 캠퍼스 활동량 1위 '연세대 신촌'...최다 스크랩 게시글은",
+      "url": "https://zdnet.co.kr/view?no=20261224084358",
+      "publishedAt": "2026-12-23T23:43:58.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "e6ba607a7d453a4696c471ed624a7d98b863f6f4b71576b19e28548caa78a6be",
+      "access": "ok",
+      "fields": [
+        "industry"
+      ]
+    },
+    {
+      "id": "zdnet-kr-572193a6",
+      "sourceId": "zdnet-kr",
+      "title": "[AI 고속도로] 美 최대 전력망 감시기관 \"신규 데이터센터 연결 중단해야\"",
+      "url": "https://zdnet.co.kr/view?no=20261224091535",
+      "publishedAt": "2026-12-24T00:28:23.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "85505a361ee3d503b36b665e781918e96630c19e131752451a5a88597ac417cf",
+      "access": "ok",
+      "fields": [
+        "industry"
+      ]
+    },
+    {
+      "id": "zdnet-kr-660184ca",
+      "sourceId": "zdnet-kr",
+      "title": "AI 에이전트 수십만 개 업무 투입…인공지능 '통제 불능' 우려",
+      "url": "https://zdnet.co.kr/view?no=20261224092116",
+      "publishedAt": "2026-12-24T00:27:40.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "abfcf4e1db175cc32ee9990ed30d51980f031a290420e6f1b376bb9bc9f3d636",
+      "access": "ok",
+      "fields": [
+        "industry"
+      ]
+    },
+    {
+      "id": "zdnet-kr-da11c480",
+      "sourceId": "zdnet-kr",
+      "title": "내년 역직구 시장 핵심 키워드는 ‘N.E.O.N.’",
+      "url": "https://zdnet.co.kr/view?no=20261224084614",
+      "publishedAt": "2026-12-24T00:04:23.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "a487a8ebd1516730189649b021b8f9f77e54bd468fe5784a91df5799243ad22d",
+      "access": "ok",
+      "fields": [
+        "industry"
+      ]
+    },
+    {
+      "id": "zdnet-kr-f6a3471c",
+      "sourceId": "zdnet-kr",
+      "title": "[카드뉴스] 말만 하면 해주는 AI, 앱은 사라질까",
+      "url": "https://zdnet.co.kr/view?no=20261223093103",
+      "publishedAt": "2026-12-23T23:37:05.000Z",
+      "collectedAt": "2026-12-24T01:44:43.632Z",
+      "bodyHash": "bdeffcb36bfb19a54c568204ede35734be4c698622cb5fa12a3e4605681859ff",
+      "access": "ok",
+      "fields": [
+        "industry"
+      ]
+    }
+  ],
+  "issues": [],
+  "excluded": [
+    {
+      "issue": {
+        "id": "iss-aitimes-3b0d29e0",
+        "articleIds": [
+          "aitimes-3b0d29e0"
+        ],
+        "title": "한강에 국산 AI 반도체·피지컬 AI 적용 인명구조 체계 구축 추진",
+        "oneLiner": "한강 인명구조 지원을 위해 이륙 중인 드론 (사진=과기정통부) 한강에서 국산 AI 반도체와 피지컬 AI 서비스를 적용한 인명구조 체계 도입이 본격 추진된다.",
+        "fields": [
+          "policy",
+          "industry"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-aitimes-3c0d2b73",
+        "articleIds": [
+          "aitimes-3c0d2b73"
+        ],
+        "title": "피규어, 휴머노이드 400대 동시 학습 시설 공개...5분마다 AI 업데이트",
+        "oneLiner": "휴머노이드 로봇 400대가 설거지를 하며 서로의 경험을 공유하는 대규모 학습 시설이 공개됐다.",
+        "fields": [
+          "policy",
+          "industry"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-aitimes-410f71e9",
+        "articleIds": [
+          "aitimes-410f71e9"
+        ],
+        "title": "딥시크 V4.1 플래시, 사이버 공격 평가 1위...오픈 모델도 공격 능력 급상승",
+        "oneLiner": "(사진=깃허브) 딥시크의 오픈웨이트 AI 모델이 사이버 공격 능력을 측정한 새로운 벤치마크에서 1위를 차지했다.",
+        "fields": [
+          "policy",
+          "industry"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-aitimes-460f79c8",
+        "articleIds": [
+          "aitimes-460f79c8"
+        ],
+        "title": "구글, AI 에이전트 감시하는 AI 개발...프롬프트 인젝션 성공률 3분의 1로",
+        "oneLiner": "(사진=구글) 구글이 자율형 AI 에이전트의 행동을 실시간으로 감시하는 AI를 개발, 프롬프트 인젝션 공격 성공률을 별도의 방어 장치가 없을 때의 3분의 1 수준으로 낮췄다.",
+        "fields": [
+          "policy",
+          "industry"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-aitimes-470f7b5b",
+        "articleIds": [
+          "aitimes-470f7b5b"
+        ],
+        "title": "구글 \"제미나이 4 출시 이후 울트라 유료 구독 2배 이상 증가\"",
+        "oneLiner": "멜빈 존슨 딥마인드 부사장 (사진=구글) 구글이 '제미나이 4' 모델군을 잇달아 출시한 이후 최고급 유료 요금제인 'AI 울트라'의 구독 건수가 두 배 이상 증가했다고 밝혔다.",
+        "fields": [
+          "policy",
+          "industry"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-aitimes-490d3fea",
+        "articleIds": [
+          "aitimes-490d3fea"
+        ],
+        "title": "앤트로픽, 연구원당 AI 사용액 100배 증가...코드 생산량은 150배",
+        "oneLiner": "(사진=앤트로픽) 앤트로픽의 연구원 1인당 AI 에이전트 사용액이 올해 초의 약 100배로 늘었으며, 코드 생산량은 2021~2024년 평균의 150배에 달한 것으로 나타났다.",
+        "fields": [
+          "policy",
+          "industry"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-aitimes-490f7e81",
+        "articleIds": [
+          "aitimes-490f7e81"
+        ],
+        "title": "포스텍·KAIST, 영상 8토큰으로 압축해 로봇 이동경로 계획 약 40배 가속",
+        "oneLiner": "(사진=pixabay) 국내 연구진이 로봇의 이동경로 계획에 필요한 영상 정보를 8개의 토큰으로 압축해 연산 속도를 기존 모델보다 약 40배 높이는 AI 기술을 개발했다.",
+        "fields": [
+          "policy",
+          "industry"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-aitimes-4a0d417d",
+        "articleIds": [
+          "aitimes-4a0d417d"
+        ],
+        "title": "가설 설정부터 논문 초안까지…과기정통부, '과학 AI-랩' 첫 선",
+        "oneLiner": "(사진=과기정통부) 연구자가 과제를 제시하면 AI 에이전트가 가설 설정부터 논문 초안 작성까지 돕는 연구 지원 환경이 구현됐다.",
+        "fields": [
+          "policy",
+          "industry"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-aitimes-4a0f8014",
+        "articleIds": [
+          "aitimes-4a0f8014"
+        ],
+        "title": "크릿벤처스, 올해 AI에 529억원 투자…전체의 72%",
+        "oneLiner": "(사진=크릿벤처스) 벤처캐피털 크릿벤처스(대표 송재준)는 올해 AI 기업 17개사에 총 529억원을 투자했다고 23일 밝혔다.",
+        "fields": [
+          "policy",
+          "industry"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-aitimes-4b0f81a7",
+        "articleIds": [
+          "aitimes-4b0f81a7"
+        ],
+        "title": "문샷, 플래그십급 지능에 출력 가격 8분의 1 '키미 플래시' 출시...텐센트도 가세",
+        "oneLiner": "(사진=문샷 AI) 문샷 AI가 기존 플래그십 모델과 같은 종합 지능 지수를 기록하면서 토큰당 출력 가격은 8분의 1로 낮춘 첫 플래시 모델을 출시했다.",
+        "fields": [
+          "policy",
+          "industry"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-aitimes-4d0f84cd",
+        "articleIds": [
+          "aitimes-4d0f84cd"
+        ],
+        "title": "ETRI, 400억원 넘는 EUV 마스크 검사장비 가상 구현…AI 학습데이터 생성",
+        "oneLiner": "(사진=ETRI) 국내 연구진이 한 대에 400억원이 넘는 반도체 검사장비의 물리적 작동 원리를 컴퓨터상에 구현해 AI 학습용 결함 검사 영상을 생성하는 기술을 개발했다.",
+        "fields": [
+          "policy",
+          "industry"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-aitimes-4f11c68a",
+        "articleIds": [
+          "aitimes-4f11c68a"
+        ],
+        "title": "미스트랄, 과학 연구 전담 조직 출범...삼성·ASML·CERN과 협력",
+        "oneLiner": "(사진=미스트랄) 프랑스의 미스트랄 AI가 과학 연구 전담 조직을 출범하고 오픈AI와 앤트로픽 등이 주도하는 AI 과학 연구 경쟁에 뛰어들었다.",
+        "fields": [
+          "policy",
+          "industry"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-aitimes-864a120d",
+        "articleIds": [
+          "aitimes-864a120d"
+        ],
+        "title": "[AI리더의 서가] 클로드 스킬 가이드",
+        "oneLiner": "홍순성 | 한빛미디어 2026년 11월 5일 추천이유 이 책은 AI와의 반복적인 상호작용을 스킬 파일로 체계화하여 프롬프트 입력을 줄이고 일의 질을 높이는 방법을 제시합니다.",
+        "fields": [
+          "policy",
+          "industry"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-aitimes-ca8722e0",
+        "articleIds": [
+          "aitimes-ca8722e0"
+        ],
+        "title": "앤트로픽 \"클로드 오퍼스 5.6에는 작업 방법 대신 목표를 제시하라\"",
+        "oneLiner": "(사진=앤트로픽) 앤트로픽이 최신 모델 '클로드 오퍼스 5.6'을 효과적으로 활용하려면 구체적인 작업 절차 대신 목표와 평가 기준을 제시하라고 조언했다.",
+        "fields": [
+          "policy",
+          "industry"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-aitimes-cc872606",
+        "articleIds": [
+          "aitimes-cc872606"
+        ],
+        "title": "질병청, AI로 해외 감염병 실시간 감시…질병관리 AI 전환 41개 과제 추진",
+        "oneLiner": "(사진=질병관리청) 질병관리청이 AI를 활용해 전 세계 감염병 발생 정보를 실시간으로 수집·분석하고 국내 유입 위험을 조기에 파악하는 시스템을 구축한다.",
+        "fields": [
+          "policy",
+          "industry"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-aitimes-d1896c7c",
+        "articleIds": [
+          "aitimes-d1896c7c"
+        ],
+        "title": "[12월23일] AI 경쟁, '잘 만드는 것'을 넘어 '잘 쓰게 하는 것'으로",
+        "oneLiner": "(사진=셔터스톡) 2026년 한 해 동안 AI의 성능은 놀라울 정도로 발전했습니다.",
+        "fields": [
+          "policy",
+          "industry"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-aitimes-d68735c4",
+        "articleIds": [
+          "aitimes-d68735c4"
+        ],
+        "title": "달걀 수거부터 화재진압까지…국산 AI 반도체 활용 로봇 실증 성과 공개",
+        "oneLiner": "(사진=과학기술정보통신부) AI로 달걀을 인식해 수거하는 양계 관리 로봇과 화재 발생 지점을 파악해 진압하는 사족보행 로봇 등 국산 AI 반도체 기반 실증사업의 주요 성과가 공개됐다.",
+        "fields": [
+          "policy",
+          "industry"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-aitimes-db897c3a",
+        "articleIds": [
+          "aitimes-db897c3a"
+        ],
+        "title": "맞춤형 AI 칩 출하량 내년 GPU 추월...구글 HBM 수요 엔비디아 육박",
+        "oneLiner": "(사진=구글) 내년 맞춤형 AI 가속기 출하량이 처음으로 AI GPU를 넘어설 것이라는 전망이 나왔다.",
+        "fields": [
+          "policy",
+          "industry"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-arstechnica-223dd792",
+        "articleIds": [
+          "arstechnica-223dd792"
+        ],
+        "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
+        "oneLiner": "shocked Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
+        "fields": [
+          "policy",
+          "industry"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-arstechnica-48d8b879",
+        "articleIds": [
+          "arstechnica-48d8b879"
+        ],
+        "title": "US AI regulations, from principles to (a lack of) actions",
+        "oneLiner": "Should the US regulate artificial intelligence software?",
+        "fields": [
+          "policy",
+          "industry"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-bloter-272dcc84",
+        "articleIds": [
+          "bloter-272dcc84"
+        ],
+        "title": "파크골프장 예약 막힌 어머니…문과생이 AI로 풀었다 [현장+]",
+        "oneLiner": "\"코드가 뭔지도 모르는 문과생이에요.",
+        "fields": [
+          "industry",
+          "society"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-bloter-6409bf55",
+        "articleIds": [
+          "bloter-6409bf55"
+        ],
+        "title": "\"놀면 뭐하니\" 한마디에 예능 찾아준다…말 통하는 'B tv 에이닷' 인기",
+        "oneLiner": "B tv 에이닷에게 '놀면 뭐하니?' 라고 물었을 때의 대답 화면 / 사진=SK브로드밴드 뉴스룸 SK브로드밴드가 인공지능(AI) 음성 대화 서비스 'B tv 에이닷'을 앞세워 거실 TV의 고객 경험(CX) 혁신에 속도를 내고 있다.",
+        "fields": [
+          "industry",
+          "society"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-bloter-732c6934",
+        "articleIds": [
+          "bloter-732c6934"
+        ],
+        "title": "아이티센그룹, AI 인재 중용…디지털금융 전문가 영입",
+        "oneLiner": "/챗GPT의 도움을 받아 제작한 이미지입니다.",
+        "fields": [
+          "industry",
+          "society"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-bloter-f385f6ec",
+        "articleIds": [
+          "bloter-f385f6ec"
+        ],
+        "title": "트럼프, 대중 칩 통제법안 서명 고심…중국은 희토류 보복 검토",
+        "oneLiner": "미국 의회가 첨단 인공지능(AI) 반도체에 대한 중국의 접근을 제한하는 법안을 만장일치로 통과시킨 이후 도널드 트럼프 대통령의 서명 여부에 이목이 집중된다.",
+        "fields": [
+          "industry",
+          "society"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-bloter-f7883bcf",
+        "articleIds": [
+          "bloter-f7883bcf"
+        ],
+        "title": "세라젬 '5가지 공간' vs 바디프랜드 '14종 체험'으로 CES 공략",
+        "oneLiner": "세라젬이 미국에서 내년 1월 열리는 CES 2027에서 선보일 '웰니스 공간 구독' 안내 / 사진 제공=세라젬 미국 라스베이거스에서 내년 1월 열리는 'CES 2027'에서 국내 헬스케어 업계의 양대 산맥인 세라젬과 바디프랜드가 각기 다른 승부수로 미래 먹거리 선점에 나선다.",
+        "fields": [
+          "industry",
+          "society"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-bloter-fe8846d4",
+        "articleIds": [
+          "bloter-fe8846d4"
+        ],
+        "title": "유료방송 성장판 다시 열릴까…방미통위, 규제 전반 손질",
+        "oneLiner": "/사진= 방미통위 제공 방송미디어통신위원회(방미통위)가 유료방송 산업의 성장 기반을 강화하기 위해 규제 체계 개편에 나선다.",
+        "fields": [
+          "industry",
+          "society"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-cnbc-tech-23d27fef",
+        "articleIds": [
+          "cnbc-tech-23d27fef"
+        ],
+        "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+        "oneLiner": "The ASML Holding NV headquarters in Veldhoven, Netherlands, on Nov.",
+        "fields": [
+          "industry",
+          "economy"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-cnbc-tech-7f3ca5ca",
+        "articleIds": [
+          "cnbc-tech-7f3ca5ca"
+        ],
+        "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+        "oneLiner": "U.S.",
+        "fields": [
+          "industry",
+          "economy"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-cnbc-tech-8c6a3a89",
+        "articleIds": [
+          "cnbc-tech-8c6a3a89"
+        ],
+        "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+        "oneLiner": "watch nowAltimeter Capital's Brad Gerstner said his firm has gotten back into Nvidia and CoreWeave after dramatically reducing its exposure to the artificial intelligence buildout earlier this year, because the stocks got \"too cheap to ignore.\" \"We are somewhat concerned about the economy next year, but we think you're being paid to take the risk now with these prices as low as they've been,\" Gerstner told CNBC's \"Halftime Report\" on Wednesday.Gerstner, a longtime backer of Nvidia, said the decision to buy more shares in the chipmaker came two weeks ago when CEO Jensen Huang testified in front of Congress about his affair with an alleged Chinese spy and about how his company's restricted AI chips ended up in China.\"Nvidia was down 50%.",
+        "fields": [
+          "industry",
+          "economy"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-cnbc-tech-a760b7a4",
+        "articleIds": [
+          "cnbc-tech-a760b7a4"
+        ],
+        "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
+        "oneLiner": "Hello, this is Priyanka Salve, writing to you from Singapore.",
+        "fields": [
+          "industry",
+          "economy"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-cnbc-tech-b57df5a1",
+        "articleIds": [
+          "cnbc-tech-b57df5a1"
+        ],
+        "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+        "oneLiner": "The U.S.",
+        "fields": [
+          "industry",
+          "economy"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-digitaltoday-0a7105a0",
+        "articleIds": [
+          "digitaltoday-0a7105a0"
+        ],
+        "title": "\"대형 AI 모델 출시 전 안전성 확보 의무 대상에 포함해야\"...국회입법조사처",
+        "oneLiner": "[사진: 셔터스톡] [디지털투데이 황치규 기자]국회입법조사처는 24일 'AI 출시 전 안전성 점검, 누가 무엇을 어떻게?",
+        "fields": [
+          "industry",
+          "economy"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-digitaltoday-1471155e",
+        "articleIds": [
+          "digitaltoday-1471155e"
+        ],
+        "title": "다쏘시스템-한화오션, 조선 특화 AI 서비스 공동 개발한다",
+        "oneLiner": "다쏘시스템과 한화오션이 다쏘시스템 부산 테크노센터에서 조선 산업의 AI 혁신을 위한 전략적 업무협약(MOU)을 체결했다.",
+        "fields": [
+          "industry",
+          "economy"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-digitaltoday-156ed85a",
+        "articleIds": [
+          "digitaltoday-156ed85a"
+        ],
+        "title": "앤트로픽, 클로드 수학 능력 제한…암호체계 뚫을까 두려웠나",
+        "oneLiner": "앤트로픽이 클로드 5.6에 수학·암호 관련 보수적 제한을 걸었다.",
+        "fields": [
+          "industry",
+          "economy"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-digitaltoday-1dd5aaef",
+        "articleIds": [
+          "digitaltoday-1dd5aaef"
+        ],
+        "title": "군사 AI도 신뢰성이 경쟁력…영국, '적대적 머신러닝' 기술 확보 추진",
+        "oneLiner": "영국 국방부가 군사 AI 시스템 배치 전 안전성을 검증할 적대적 머신러닝 도구 조달을 예고했다.",
+        "fields": [
+          "industry",
+          "economy"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-digitaltoday-1ed5ac82",
+        "articleIds": [
+          "digitaltoday-1ed5ac82"
+        ],
+        "title": "\"너무 싸서 외면 못 해\"…엔비디아·코어위브 다시 사들인 월가 큰손",
+        "oneLiner": "알티미터 캐피털이 엔비디아와 코어위브 비중을 다시 늘렸다.",
+        "fields": [
+          "industry",
+          "economy"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-digitaltoday-24d7f48b",
+        "articleIds": [
+          "digitaltoday-24d7f48b"
+        ],
+        "title": "셀렉트스타, AI 가드레일 연구 ICLR 2027 논문 채택",
+        "oneLiner": "셀렉트스타 로고.",
+        "fields": [
+          "industry",
+          "economy"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-digitaltoday-25d5b787",
+        "articleIds": [
+          "digitaltoday-25d5b787"
+        ],
+        "title": "사진 하나로 3D 세계 뚝딱…월드랩스, '마텔' 공개",
+        "oneLiner": "월드랩스가 이미지 한 장으로 3D 세계를 구축하는 세계 모델 '마텔'을 공개했다.",
+        "fields": [
+          "industry",
+          "economy"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-digitaltoday-26d7f7b1",
+        "articleIds": [
+          "digitaltoday-26d7f7b1"
+        ],
+        "title": "금융보안원, 금융사 보안진단 범위 AI까지 확대…자율보안 역량 강화",
+        "oneLiner": "금융보안원이 자체 개발한 금융보안 수준진단 프레임워크를 고도화한다.",
+        "fields": [
+          "industry",
+          "economy"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-digitaltoday-2ad7fdfd",
+        "articleIds": [
+          "digitaltoday-2ad7fdfd"
+        ],
+        "title": "데이터센터 전력난 해법 찾았다?…美 휴스턴대, 차세대 냉각액 제시",
+        "oneLiner": "휴스턴대 연구진이 물 기반 냉각액에 열화학 염수화물을 넣어 데이터센터 냉동기 전력 수요를 28.9% 낮출 수 있다는 시뮬레이션 결과를 내놨다.",
+        "fields": [
+          "industry",
+          "economy"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-digitaltoday-2cda3fba",
+        "articleIds": [
+          "digitaltoday-2cda3fba"
+        ],
+        "title": "세일즈포스, 루멘테라 제약 영업 데이터 고도화 지원",
+        "oneLiner": "루멘테라 태블로 도입.",
+        "fields": [
+          "industry",
+          "economy"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-digitaltoday-86697a0f",
+        "articleIds": [
+          "digitaltoday-86697a0f"
+        ],
+        "title": "KISIA-KAMPA, AI 기반 자율제조 확산 따른 보안 위협 대응 협력",
+        "oneLiner": "[사진: KISIA] [디지털투데이 황치규 기자]한국정보보호산업협회(KISIA)는 한국자율제조플랫폼협회와 제조산업 보안 강화 및 제조보안 솔루션 개발·보급확산을 위한 업무협약(MOU)을 체결했다고 24일 밝혔다.",
+        "fields": [
+          "industry",
+          "economy"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-digitaltoday-87697ba2",
+        "articleIds": [
+          "digitaltoday-87697ba2"
+        ],
+        "title": "에코프로머티리얼즈, 최대주주 에코프로 등 주식 2800주 감소…계열사임원 이종철 증여 영향",
+        "oneLiner": "공시 계열사임원 이종철이 2026년 12월 23일 보통주식 2800주를 증여해 보유 주식이 2만1408주로 줄었다.",
+        "fields": [
+          "industry",
+          "economy"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-digitaltoday-95d29640",
+        "articleIds": [
+          "digitaltoday-95d29640"
+        ],
+        "title": "美 반도체 규제에도 질주한 中 AI…2027년 승부처는",
+        "oneLiner": "중국 AI 업계가 2026년 미국 선두 업체와의 기술 격차를 좁히며 해외 시장 영향력을 키웠다.",
+        "fields": [
+          "industry",
+          "economy"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-digitaltoday-97d29966",
+        "articleIds": [
+          "digitaltoday-97d29966"
+        ],
+        "title": "이더리움, 핵심 프로토콜 전면 개편 착수…AI·양자 위협에 '전시 체제'",
+        "oneLiner": "이더리움과 양자컴퓨터 [사진: 챗GPT 생성 이미지] [디지털투데이 이윤서 기자] 이더리움이 올해 네트워크 확장과 함께 핵심 프로토콜을 대대적으로 개편하는 작업에 착수했다.",
+        "fields": [
+          "industry",
+          "economy"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-digitaltoday-99d29c8c",
+        "articleIds": [
+          "digitaltoday-99d29c8c"
+        ],
+        "title": "미스트랄 AI, 과학 연구용 개방형 AI팀 '미스트랄 디스커버리' 출범",
+        "oneLiner": "미스트랄 AI가 과학 연구용 개방형 AI 연구팀 '미스트랄 디스커버리'를 출범했다.",
+        "fields": [
+          "industry",
+          "economy"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-digitaltoday-9fd2a5fe",
+        "articleIds": [
+          "digitaltoday-9fd2a5fe"
+        ],
+        "title": "TBH GLOBAL, 최대주주 우종완 등 주식 1만397주 증가…금강레저산업 장내매수 영향",
+        "oneLiner": "본문영역 공시 특수관계인 금강레저산업이 2026년 12월 15일과 18일 두 차례 장내매수로 보통주식 1만397주를 사들였다.",
+        "fields": [
+          "industry",
+          "economy"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-etnews-07bd3962",
+        "articleIds": [
+          "etnews-07bd3962"
+        ],
+        "title": "AI로 해킹 빨라지는데…韓, 보안 패치 기한·책임 명문화 시급",
+        "oneLiner": "",
+        "fields": [
+          "policy",
+          "industry"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-etnews-2e7407cb",
+        "articleIds": [
+          "etnews-2e7407cb",
+          "etnews-3776548d"
+        ],
+        "title": "코스피, 美 반도체주 반등에 1% 상승 출발",
+        "oneLiner": "서울 중구 하나은행 딜링룸 현황판(사진=연합뉴스) 코스피가 장 초반 1% 넘게 오르며 5270선을 넘어섰다.",
+        "fields": [
+          "policy",
+          "industry"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-etnews-32788b45",
+        "articleIds": [
+          "etnews-32788b45",
+          "etnews-92c70e8f"
+        ],
+        "title": "미군 공격한 이란發 드론, 그 안엔 '미국산 칩' 있었다",
+        "oneLiner": "미군 공격한 이란發 드론, 그 안엔 '미국산 칩' 있었다 발행일 : 2026-12-24 08:20 사진=로이터 연합뉴스 중동에 주둔한 미군을 공격하는 데 사용된 이란산 드론에 미국 반도체 기업 엔비디아의 칩이 탑재된 것으로 드러났다.",
+        "fields": [
+          "policy",
+          "industry"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-etnews-9ad625b1",
+        "articleIds": [
+          "etnews-9ad625b1"
+        ],
+        "title": "로봇 400대가 함께 배운다…24시간 설거지하는 '훈련시설'",
+        "oneLiner": "출처=엑스(Figure_robot) 수백 대의 휴머노이드 로봇이 한곳에 모여 설거지를 배우는 시설이 공개됐습니다.",
+        "fields": [
+          "policy",
+          "industry"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-etnews-9e7b73e0",
+        "articleIds": [
+          "etnews-9e7b73e0"
+        ],
+        "title": "SK하이닉스, AI·반도체 펀드에 13.4조 출자…자금 운용 다각화",
+        "oneLiner": "",
+        "fields": [
+          "policy",
+          "industry"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-etnews-9f7b7573",
+        "articleIds": [
+          "etnews-9f7b7573"
+        ],
+        "title": "NYT “스페이스X, 내년 엔비디아 칩 334조원치 구매”",
+        "oneLiner": "엔비디아.",
+        "fields": [
+          "policy",
+          "industry"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-geeknews-140a22f9",
+        "articleIds": [
+          "geeknews-140a22f9"
+        ],
+        "title": "AI가 기후에 미치는 악영향, 기존에 알려진 것보다 크다는 연구 결과",
+        "oneLiner": "",
+        "fields": [
+          "industry",
+          "society"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 0,
+        "communityCount": 1,
+        "badge": null,
+        "score": null
+      },
+      "reason": "no_evidence_source"
+    },
+    {
+      "issue": {
+        "id": "iss-geeknews-14ce1e2c",
+        "articleIds": [
+          "geeknews-14ce1e2c"
+        ],
+        "title": "Anthropic의 암호학 연구 노트 - MIT 또는 CC0 1.0으로 공개",
+        "oneLiner": "",
+        "fields": [
+          "industry",
+          "society"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 0,
+        "communityCount": 1,
+        "badge": null,
+        "score": null
+      },
+      "reason": "no_evidence_source"
+    },
+    {
+      "issue": {
+        "id": "iss-geeknews-177a9681",
+        "articleIds": [
+          "geeknews-177a9681"
+        ],
+        "title": "잠든 사이에 만든 기계들",
+        "oneLiner": "",
+        "fields": [
+          "industry",
+          "society"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 0,
+        "communityCount": 1,
+        "badge": null,
+        "score": null
+      },
+      "reason": "no_evidence_source"
+    },
+    {
+      "issue": {
+        "id": "iss-geeknews-25f6044b",
+        "articleIds": [
+          "geeknews-25f6044b"
+        ],
+        "title": "Tell HN: OpenAI도 모델 성능을 제한하고 있음, Daybreak를 켜도 마찬가지",
+        "oneLiner": "",
+        "fields": [
+          "industry",
+          "society"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 0,
+        "communityCount": 1,
+        "badge": null,
+        "score": null
+      },
+      "reason": "no_evidence_source"
+    },
+    {
+      "issue": {
+        "id": "iss-geeknews-39861dfe",
+        "articleIds": [
+          "geeknews-39861dfe"
+        ],
+        "title": "Dexter-1 - AI 에이전트의 마우스 조작을 전담하는 8억 파라미터 모델",
+        "oneLiner": "",
+        "fields": [
+          "industry",
+          "society"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 0,
+        "communityCount": 1,
+        "badge": null,
+        "score": null
+      },
+      "reason": "no_evidence_source"
+    },
+    {
+      "issue": {
+        "id": "iss-geeknews-48d704bd",
+        "articleIds": [
+          "geeknews-48d704bd"
+        ],
+        "title": "우리는 소프트웨어 특이점에 진입하고 있다",
+        "oneLiner": "",
+        "fields": [
+          "industry",
+          "society"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 0,
+        "communityCount": 1,
+        "badge": null,
+        "score": null
+      },
+      "reason": "no_evidence_source"
+    },
+    {
+      "issue": {
+        "id": "iss-geeknews-5344a164",
+        "articleIds": [
+          "geeknews-5344a164"
+        ],
+        "title": "일반 Rust 코드로 최적화된 CUDA보다 18% 더 빠르게",
+        "oneLiner": "",
+        "fields": [
+          "industry",
+          "society"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 0,
+        "communityCount": 1,
+        "badge": null,
+        "score": null
+      },
+      "reason": "no_evidence_source"
+    },
+    {
+      "issue": {
+        "id": "iss-geeknews-663d8fee",
+        "articleIds": [
+          "geeknews-663d8fee"
+        ],
+        "title": "Anthropic의 새 언어 Rattle, 코드 출처를 추적해 보니 70%가 오픈소스에서 왔다",
+        "oneLiner": "",
+        "fields": [
+          "industry",
+          "society"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 0,
+        "communityCount": 1,
+        "badge": null,
+        "score": null
+      },
+      "reason": "no_evidence_source"
+    },
+    {
+      "issue": {
+        "id": "iss-geeknews-7e9b8500",
+        "articleIds": [
+          "geeknews-7e9b8500"
+        ],
+        "title": "Show HN: Inferrax - 통합 메모리 약 23 GiB로 95B MoE를 실행하는 Rust와 Metal 4.1 기반 LLM 엔진",
+        "oneLiner": "",
+        "fields": [
+          "industry",
+          "society"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 0,
+        "communityCount": 1,
+        "badge": null,
+        "score": null
+      },
+      "reason": "no_evidence_source"
+    },
+    {
+      "issue": {
+        "id": "iss-geeknews-938c1552",
+        "articleIds": [
+          "geeknews-938c1552"
+        ],
+        "title": "Tell HN: Anthropic이 개발자를 영원히 필요로 하진 않는다",
+        "oneLiner": "",
+        "fields": [
+          "industry",
+          "society"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 0,
+        "communityCount": 1,
+        "badge": null,
+        "score": null
+      },
+      "reason": "no_evidence_source"
+    },
+    {
+      "issue": {
+        "id": "iss-geeknews-bd31c05b",
+        "articleIds": [
+          "geeknews-bd31c05b"
+        ],
+        "title": "머신러닝을 공부하는 학생들은 앞으로도 무엇을 배워야 할까?",
+        "oneLiner": "",
+        "fields": [
+          "industry",
+          "society"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 0,
+        "communityCount": 1,
+        "badge": null,
+        "score": null
+      },
+      "reason": "no_evidence_source"
+    },
+    {
+      "issue": {
+        "id": "iss-geeknews-de0b652d",
+        "articleIds": [
+          "geeknews-de0b652d"
+        ],
+        "title": "Show HN: AI 연구소에 대한 해커뉴스 여론",
+        "oneLiner": "",
+        "fields": [
+          "industry",
+          "society"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 0,
+        "communityCount": 1,
+        "badge": null,
+        "score": null
+      },
+      "reason": "no_evidence_source"
+    },
+    {
+      "issue": {
+        "id": "iss-hn-171d34f0",
+        "articleIds": [
+          "hn-171d34f0"
+        ],
+        "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+        "oneLiner": "An AI agent that starts databases, runs test suites and builds Docker images needs its own Linux kernel.",
+        "fields": [
+          "policy",
+          "industry",
+          "economy",
+          "global",
+          "society"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 0,
+        "communityCount": 1,
+        "badge": null,
+        "score": null
+      },
+      "reason": "no_evidence_source"
+    },
+    {
+      "issue": {
+        "id": "iss-hn-1d917de0",
+        "articleIds": [
+          "hn-1d917de0"
+        ],
+        "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+        "oneLiner": "I wanted to quantify the recent sentiment shift on Anthropic and built a simple classifier for tracking sentiment by lab and model.",
+        "fields": [
+          "policy",
+          "industry",
+          "economy",
+          "global",
+          "society"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 0,
+        "communityCount": 1,
+        "badge": null,
+        "score": null
+      },
+      "reason": "no_evidence_source"
+    },
+    {
+      "issue": {
+        "id": "iss-sedaily-it-b7684626",
+        "articleIds": [
+          "sedaily-it-b7684626"
+        ],
+        "title": "직장인 업무 파고든 AI…조직 차원 활용은 20% 그쳐",
+        "oneLiner": "뉴스 듣기 글자 크기 글자 크기 설정 가 보통 가 크게 가 아주 크게 북마크 다크모드 프린트 네이버 채널구독 다음 채널구독 인핸스, 직장인 1035명 조사응답자 86% “AI 상시 활용“업무시간 단축 경험도 88%조직 내 AI 확산에는 어려움 입력2026-12-24 05:00 인핸스가 23일 리서치 리포트 ‘더 스테이트 오브 엔터프라이즈 AI 2026’을 발간했다.",
+        "fields": [
+          "industry",
+          "economy"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-sedaily-it-d63cc0d2",
+        "articleIds": [
+          "sedaily-it-d63cc0d2"
+        ],
+        "title": "카카오, 내년 우수 광고 대행사 17곳 선정…AI 활용 지원",
+        "oneLiner": "뉴스 듣기 글자 크기 글자 크기 설정 가 보통 가 크게 가 아주 크게 북마크 다크모드 프린트 네이버 채널구독 다음 채널구독 신규 광고주 유치 기여도 평가에 반영AI 광고 신기능 우선 체험·맞춤형 교육 제공 입력2026-12-24 05:00 카카오가 광고 플랫폼 ‘카카오모먼트’의 공식 대행사 가운데 내년도 우수 파트너사 17곳을 선정했다.카카오는 2027년 ‘카카오 프리미어 파트너(KPP)’ 선정을 마치고 광고 대행사의 인공지능(AI) 활용과 광고 운영 역량 강화를 지원한다고 24일 밝혔다.KPP는 카카오모먼트 공식 대행사 가운데 우수 파트너사를 선정해 광고 전문성을 높이고 지속적인 성장을 지원하는 프로그램이다.",
+        "fields": [
+          "industry",
+          "economy"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-techcrunch-ai-07434c46",
+        "articleIds": [
+          "techcrunch-ai-07434c46"
+        ],
+        "title": "Sam Altman proposes a new federal agency, says AI safety &#8216;requires the attention of the federal government&#8217;",
+        "oneLiner": "In Brief Posted: 2:19 PM PST · December 23, 2026 Image Credits:Spencer Platt / Staff (opens in a new window) / Getty Images OpenAI co-founder and CEO Sam Altman is calling on the U.S.",
+        "fields": [
+          "industry",
+          "economy"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-techcrunch-ai-2c506e36",
+        "articleIds": [
+          "techcrunch-ai-2c506e36"
+        ],
+        "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+        "oneLiner": "Internet infrastructure provider Cloudflare says that calls to its cyberattack response team have increased by 3,000% since December 1, as hackers increasingly use autonomous AI tools to carry out their attacks.",
+        "fields": [
+          "industry",
+          "economy"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-yonhap-it-5d162a8a",
+        "articleIds": [
+          "yonhap-it-5d162a8a"
+        ],
+        "title": "아프리카 약탈 유산이 AI에선 '구입품'…\"박물관 기록 그대로\"",
+        "oneLiner": "",
+        "fields": [
+          "policy",
+          "industry",
+          "global"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-yonhap-it-5f277398",
+        "articleIds": [
+          "yonhap-it-5f277398",
+          "yonhap-it-8c6fef10",
+          "yonhap-it-a3e951cd",
+          "yonhap-it-d37df223"
+        ],
+        "title": "횡성인재육성관, 선발고사 AI 부정행위 차단 대책 강화",
+        "oneLiner": "26∼27일 시험장 와이파이 차단…전자기기 반입 금지·탐지기 가동 이미지 확대 횡성군청 [연합뉴스 자료사진] (횡성=연합뉴스) 임보연 기자 = 강원 횡성인재육성관은 오는 26∼27일 실시하는 2027년 상반기 선발고사를 앞두고 인공지능(AI)을 악용한 부정행위 예방 대책을 강화한다.",
+        "fields": [
+          "policy",
+          "industry",
+          "global"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-yonhap-it-6ef59c87",
+        "articleIds": [
+          "yonhap-it-6ef59c87"
+        ],
+        "title": "제주도, 재생에너지 활용 40㎿급 AI 데이터센터 조성 추진",
+        "oneLiner": "내년 국비 33억원 들여 사전 실증…국내외 민간투자 유치 이미지 확대 제주도청 전경 [제주도 제공.",
+        "fields": [
+          "policy",
+          "industry",
+          "global"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-yonhap-it-742726a8",
+        "articleIds": [
+          "yonhap-it-742726a8"
+        ],
+        "title": "네이버 AI비서 '버드', 구글 앱마켓 생산성 1위…출시 일주일만",
+        "oneLiner": "애플 앱스토어도 3위…외부 파트너와 제휴 넓혀 서비스 연동 강화 추진 이미지 확대 네이버 AI 에이전트 '버드' [네이버 제공.",
+        "fields": [
+          "policy",
+          "industry",
+          "global"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-yonhap-it-88e3c3ad",
+        "articleIds": [
+          "yonhap-it-88e3c3ad"
+        ],
+        "title": "카카오, 대학생 502명과 장애인·고령자 돕는 AI 기술 개발",
+        "oneLiner": "참여 대학 1년새 3.6배로…전산학과 넘어 보건·경영·인문계 확대 이미지 확대 [카카오 제공.",
+        "fields": [
+          "policy",
+          "industry",
+          "global"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-yonhap-it-ea4aace4",
+        "articleIds": [
+          "yonhap-it-ea4aace4"
+        ],
+        "title": "\"AI로 일자리 사라지면 직무전환 교육은\"…녹서 국민 질문 1위",
+        "oneLiner": "국민의견 1만5천건 접수…노동부, 내년 초 발간 녹서에 반영 이미지 확대 'AI 시대 새로운 사회계약을 위한 녹서 논의체' 발족식 (서울=연합뉴스) 김영훈 고용노동부 장관이 지난 9월 9일 서울 중구 코리아나호텔에서 열린 'AI 시대 새로운 사회계약을 위한 녹서 논의체' 발족식에서 발언하고 있다.",
+        "fields": [
+          "policy",
+          "industry",
+          "global"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-yonhap-it-ed19b578",
+        "articleIds": [
+          "yonhap-it-ed19b578"
+        ],
+        "title": "HD건설기계 통합법인 출범 캠페인, 유튜브 광고대상 최종후보에",
+        "oneLiner": "'우리 결혼했어요' 광고, 조회 1억회 넘어…사내 AI 영상 공모전도 이미지 확대 HD건설기계 통합법인 출범 캠페인 [HD건설기계 제공.",
+        "fields": [
+          "policy",
+          "industry",
+          "global"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-zdnet-kr-2fd15c6d",
+        "articleIds": [
+          "zdnet-kr-2fd15c6d"
+        ],
+        "title": "정년연장, 청년 일자리와 한 묶음으로 가야 한다",
+        "oneLiner": "정년연장 논의가 본궤도에 올랐다.",
+        "fields": [
+          "industry"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-zdnet-kr-2fd39b04",
+        "articleIds": [
+          "zdnet-kr-2fd39b04"
+        ],
+        "title": "노키아 품 떠난 래피드API…'AI 에이전트' 고객 공략",
+        "oneLiner": "글로벌 응용 프로그램 인터페이스(API) 거래 플랫폼 래피드API가 노키아에서 독립해 인공지능(AI) 에이전트 시장을 공략한다.",
+        "fields": [
+          "industry"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-zdnet-kr-397a4975",
+        "articleIds": [
+          "zdnet-kr-397a4975"
+        ],
+        "title": "[기고] '美대법, 애플워치 수입금지 유지'...특허가 시장의 문을 잠근다",
+        "oneLiner": "2026년 12월 14일(현지시간) 미국 연방대법원은 애플이 마시모(Masimo)와 특허분쟁에서 제기한 재심리 허가 신청을 기각했다.",
+        "fields": [
+          "industry"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-zdnet-kr-3eed5efb",
+        "articleIds": [
+          "zdnet-kr-3eed5efb"
+        ],
+        "title": "에브리타임 캠퍼스 활동량 1위 '연세대 신촌'...최다 스크랩 게시글은",
+        "oneLiner": "에브리타임(운영사 비누랩스)이 전국 대학생의 한 해 캠퍼스 활동을 분석한 '2026 연말결산' 데이터를 공개하고, 24일 오후 6시부터 앱 내에서 소속 대학별 연말결산을 선보인다.",
+        "fields": [
+          "industry"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-zdnet-kr-572193a6",
+        "articleIds": [
+          "zdnet-kr-572193a6"
+        ],
+        "title": "[AI 고속도로] 美 최대 전력망 감시기관 \"신규 데이터센터 연결 중단해야\"",
+        "oneLiner": "미국 최대 전력망 독립 감시기관이 신규 데이터센터의 전력망 연결을 중단할 것을 요구했다.",
+        "fields": [
+          "industry"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-zdnet-kr-660184ca",
+        "articleIds": [
+          "zdnet-kr-660184ca"
+        ],
+        "title": "AI 에이전트 수십만 개 업무 투입…인공지능 '통제 불능' 우려",
+        "oneLiner": "앤트로픽, 오픈AI, 구글 딥마인드 등 선도 연구소가 만든 인공지능(AI)을 인간이 통제할 수 있는지에 대한 의문이 커지고 있다.",
+        "fields": [
+          "industry"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-zdnet-kr-da11c480",
+        "articleIds": [
+          "zdnet-kr-da11c480"
+        ],
+        "title": "내년 역직구 시장 핵심 키워드는 ‘N.E.O.N.’",
+        "oneLiner": "딜리버드코리아가 국내외 거래 데이터·글로벌 이커머스 시장 동향을 분석해 내년 역직구 시장을 이끌 핵심 키워드 'N.E.O.N.'을 선정했다.",
+        "fields": [
+          "industry"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-zdnet-kr-f6a3471c",
+        "articleIds": [
+          "zdnet-kr-f6a3471c"
+        ],
+        "title": "[카드뉴스] 말만 하면 해주는 AI, 앱은 사라질까",
+        "oneLiner": "안녕하세요, AMEET 기자입니다.",
+        "fields": [
+          "industry"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": null,
+        "score": null
+      },
+      "reason": "single_report"
+    },
+    {
+      "issue": {
+        "id": "iss-aitimes-480f7cee",
+        "articleIds": [
+          "aitimes-480f7cee",
+          "techcrunch-ai-f855a8f5",
+          "verge-ai-3af3f3e3",
+          "verge-ai-6ff317d0"
+        ],
+        "title": "Claude is refusing to do a ton of math now",
+        "oneLiner": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available.",
+        "fields": [
+          "policy",
+          "industry",
+          "economy"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 3,
+        "communityCount": 0,
+        "badge": "multi",
+        "score": {
+          "sourceStrength": 15,
+          "independentOutlets": 15,
+          "businessRelevance": 20,
+          "novelty": 15,
+          "communityBuzz": 0,
+          "recency": 5,
+          "total": 70
+        }
+      },
+      "reason": "too_few_facts"
+    },
+    {
+      "issue": {
+        "id": "iss-aws-ml-blog-260c7db7",
+        "articleIds": [
+          "aws-ml-blog-260c7db7",
+          "aws-ml-blog-3d5cb21c"
+        ],
+        "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
+        "oneLiner": "On October 13, 2026, more than 120 customers, partners, and Amazonians joined the inaugural meetup of the Seattle AWS Quick User Group to learn and build with agentic AI using AWS Quick.",
+        "fields": [
+          "industry"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [
+          "Amazon"
+        ],
+        "independentT2": 0,
+        "communityCount": 0,
+        "badge": "official",
+        "score": {
+          "sourceStrength": 30,
+          "independentOutlets": 0,
+          "businessRelevance": 20,
+          "novelty": 15,
+          "communityBuzz": 0,
+          "recency": 5,
+          "total": 70
+        }
+      },
+      "reason": "too_few_facts"
+    },
+    {
+      "issue": {
+        "id": "iss-arstechnica-9f6c103d",
+        "articleIds": [
+          "arstechnica-9f6c103d",
+          "aws-ml-blog-2fc5aa60"
+        ],
+        "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
+        "oneLiner": "When you centralize your dashboards in AWS Quick, your users don’t see the data pipelines.",
+        "fields": [
+          "policy",
+          "industry"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [
+          "Amazon"
+        ],
+        "independentT2": 1,
+        "communityCount": 0,
+        "badge": "official",
+        "score": {
+          "sourceStrength": 30,
+          "independentOutlets": 5,
+          "businessRelevance": 10,
+          "novelty": 15,
+          "communityBuzz": 0,
+          "recency": 5,
+          "total": 65
+        }
+      },
+      "reason": "too_few_facts"
+    },
+    {
+      "issue": {
+        "id": "iss-aws-ml-blog-80c29083",
+        "articleIds": [
+          "aws-ml-blog-80c29083"
+        ],
+        "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+        "oneLiner": "This is a guest post by Siddharth Thacker and Swatishree Sahu, with contributions from Renu Bhupati, Harika Palla and Jacob Guy of the Hewlett Packard Enterprise (HPE) Hybrid Cloud CTO Office, Cloud Strategy and Planning team.",
+        "fields": [
+          "industry"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [
+          "Amazon"
+        ],
+        "independentT2": 0,
+        "communityCount": 0,
+        "badge": "official",
+        "score": {
+          "sourceStrength": 30,
+          "independentOutlets": 0,
+          "businessRelevance": 15,
+          "novelty": 15,
+          "communityBuzz": 0,
+          "recency": 5,
+          "total": 65
+        }
+      },
+      "reason": "too_few_facts"
+    },
+    {
+      "issue": {
+        "id": "iss-msit-press-4abed05b",
+        "articleIds": [
+          "msit-press-4abed05b"
+        ],
+        "title": "AI 신약부터 뇌-컴퓨터 인터페이스까지, 미래 바이오 기술 선점에 8,736억 원 투자",
+        "oneLiner": "",
+        "fields": [
+          "policy",
+          "society"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [
+          "과학기술정보통신부"
+        ],
+        "independentT2": 0,
+        "communityCount": 0,
+        "badge": "official",
+        "score": {
+          "sourceStrength": 30,
+          "independentOutlets": 0,
+          "businessRelevance": 5,
+          "novelty": 15,
+          "communityBuzz": 0,
+          "recency": 5,
+          "total": 55
+        }
+      },
+      "reason": "too_few_facts"
+    },
+    {
+      "issue": {
+        "id": "iss-msit-press-4dbed514",
+        "articleIds": [
+          "msit-press-4dbed514"
+        ],
+        "title": "과기정통부, 금융권과 국산 인공지능 반도체 활용확산 논의...분야별 연속 간담회 첫발",
+        "oneLiner": "",
+        "fields": [
+          "policy",
+          "society"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [
+          "과학기술정보통신부"
+        ],
+        "independentT2": 0,
+        "communityCount": 0,
+        "badge": "official",
+        "score": {
+          "sourceStrength": 30,
+          "independentOutlets": 0,
+          "businessRelevance": 5,
+          "novelty": 15,
+          "communityBuzz": 0,
+          "recency": 5,
+          "total": 55
+        }
+      },
+      "reason": "too_few_facts"
+    },
+    {
+      "issue": {
+        "id": "iss-digitaltoday-a0d2a791",
+        "articleIds": [
+          "digitaltoday-a0d2a791",
+          "yonhap-it-424b8504",
+          "yonhap-it-c0921032"
+        ],
+        "title": "SK하이닉스, 내년 AI·반도체 펀드에 13조4천억 출자 결정",
+        "oneLiner": "조성흠기자 이미지 확대 경기도 이천시 SK하이닉스 본사 [연합뉴스 자료사진] (서울=연합뉴스) 조성흠 기자 = SK하이닉스는 인공지능(AI) 산업의 장기 성장 참여 및 투자 수익 제고를 위해 AI·반도체 펀드에 100억달러(약 13조4천억원)를 출자하기로 결정했다고 24일 공시했다.",
+        "fields": [
+          "policy",
+          "industry",
+          "economy",
+          "global"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 2,
+        "communityCount": 0,
+        "badge": "multi",
+        "score": {
+          "sourceStrength": 0,
+          "independentOutlets": 10,
+          "businessRelevance": 20,
+          "novelty": 15,
+          "communityBuzz": 0,
+          "recency": 5,
+          "total": 50
+        }
+      },
+      "reason": "too_few_facts"
+    },
+    {
+      "issue": {
+        "id": "iss-msit-press-49becec8",
+        "articleIds": [
+          "msit-press-49becec8"
+        ],
+        "title": "국산 AI 반도체와 피지컬 AI로 국민의 생명을 구한다",
+        "oneLiner": "",
+        "fields": [
+          "policy",
+          "society"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [
+          "과학기술정보통신부"
+        ],
+        "independentT2": 0,
+        "communityCount": 0,
+        "badge": "official",
+        "score": {
+          "sourceStrength": 30,
+          "independentOutlets": 0,
+          "businessRelevance": 0,
+          "novelty": 15,
+          "communityBuzz": 0,
+          "recency": 5,
+          "total": 50
+        }
+      },
+      "reason": "too_few_facts"
+    },
+    {
+      "issue": {
+        "id": "iss-msit-press-4cbc94ea",
+        "articleIds": [
+          "msit-press-4cbc94ea"
+        ],
+        "title": "인공지능 대전환기, 생존의 길 정부와 학계가 함께 모색",
+        "oneLiner": "",
+        "fields": [
+          "policy",
+          "society"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [
+          "과학기술정보통신부"
+        ],
+        "independentT2": 0,
+        "communityCount": 0,
+        "badge": "official",
+        "score": {
+          "sourceStrength": 30,
+          "independentOutlets": 0,
+          "businessRelevance": 0,
+          "novelty": 15,
+          "communityBuzz": 0,
+          "recency": 5,
+          "total": 50
+        }
+      },
+      "reason": "too_few_facts"
+    },
+    {
+      "issue": {
+        "id": "iss-msit-press-4cbed381",
+        "articleIds": [
+          "msit-press-4cbed381"
+        ],
+        "title": "AI 기반으로 연구 전주기를 지원하는 과학 AI-Lab 첫 선 보인다",
+        "oneLiner": "",
+        "fields": [
+          "policy",
+          "society"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [
+          "과학기술정보통신부"
+        ],
+        "independentT2": 0,
+        "communityCount": 0,
+        "badge": "official",
+        "score": {
+          "sourceStrength": 30,
+          "independentOutlets": 0,
+          "businessRelevance": 0,
+          "novelty": 15,
+          "communityBuzz": 0,
+          "recency": 5,
+          "total": 50
+        }
+      },
+      "reason": "too_few_facts"
+    },
+    {
+      "issue": {
+        "id": "iss-aitimes-4e6e5ac6",
+        "articleIds": [
+          "aitimes-4e6e5ac6",
+          "bloter-6f1b19c7"
+        ],
+        "title": "정부 '6G 비전' 2주 만에…SKT, 싱텔과 '돈 되는 6G' 노린다",
+        "oneLiner": "(왼쪽부터) 싱텔 테이 요우 리안(Tay Yeow Lian) CTO, SKT 류정환 네트워크 부문장 / 사진=SK텔레콤 SK텔레콤이 싱가포르 최대 통신사 싱텔(Singtel)과 손잡고 차세대 이동통신(6G) 전략 전환에 속도를 내고 있다.",
+        "fields": [
+          "policy",
+          "industry",
+          "society"
+        ],
+        "eventDate": "2026-12-24",
+        "dateIsPublished": true,
+        "t1Publishers": [],
+        "independentT2": 2,
+        "communityCount": 0,
+        "badge": "multi",
+        "score": {
+          "sourceStrength": 0,
+          "independentOutlets": 10,
+          "businessRelevance": 10,
+          "novelty": 15,
+          "communityBuzz": 0,
+          "recency": 5,
+          "total": 40
+        }
+      },
+      "reason": "too_few_facts"
+    }
+  ],
+  "facts": [],
+  "claimVerdicts": [],
+  "sentences": [],
+  "sentenceVerdicts": [],
+  "keywordDefs": [
+    {
+      "label": "에이전트",
+      "aliases": [
+        "agent",
+        "agents",
+        "agentic"
+      ]
+    },
+    {
+      "label": "AI 규제",
+      "aliases": [
+        "regulation",
+        "규제",
+        "AI Act",
+        "법안"
+      ]
+    },
+    {
+      "label": "투자 유치",
+      "aliases": [
+        "funding",
+        "raises",
+        "투자",
+        "valuation"
+      ]
+    },
+    {
+      "label": "AI 칩",
+      "aliases": [
+        "chip",
+        "GPU",
+        "반도체"
+      ]
+    },
+    {
+      "label": "데이터센터",
+      "aliases": [
+        "data center",
+        "datacenter"
+      ]
+    },
+    {
+      "label": "고용",
+      "aliases": [
+        "layoff",
+        "jobs",
+        "감원",
+        "일자리"
+      ]
+    },
+    {
+      "label": "오픈소스 모델",
+      "aliases": [
+        "open-source",
+        "open weights",
+        "오픈소스"
+      ]
+    },
+    {
+      "label": "저작권",
+      "aliases": [
+        "copyright"
+      ]
+    }
+  ],
+  "report": {
+    "candidateArticles": 110,
+    "issues": 97,
+    "excludedSingle": 72,
+    "removedTooFewFacts": 11,
+    "claims": 0,
+    "passed": 0,
+    "rejected": 0,
+    "byCategory": {
+      "근거 없음": 0,
+      "단일 보도": 0,
+      "충돌": 0,
+      "원문 확인 불가": 0
+    },
+    "byReason": {}
+  }
+}
