@@ -1,0 +1,50 @@
+{
+  "24h": {
+    "candidateArticles": 67,
+    "issues": 65,
+    "excludedSingle": 44,
+    "removedTooFewFacts": 6,
+    "claims": 0,
+    "passed": 0,
+    "rejected": 0,
+    "byCategory": {
+      "근거 없음": 0,
+      "단일 보도": 0,
+      "충돌": 0,
+      "원문 확인 불가": 0
+    },
+    "byReason": {}
+  },
+  "week": {
+    "candidateArticles": 261,
+    "issues": 193,
+    "excludedSingle": 137,
+    "removedTooFewFacts": 28,
+    "claims": 0,
+    "passed": 0,
+    "rejected": 0,
+    "byCategory": {
+      "근거 없음": 0,
+      "단일 보도": 0,
+      "충돌": 0,
+      "원문 확인 불가": 0
+    },
+    "byReason": {}
+  },
+  "month": {
+    "candidateArticles": 409,
+    "issues": 312,
+    "excludedSingle": 161,
+    "removedTooFewFacts": 123,
+    "claims": 0,
+    "passed": 0,
+    "rejected": 0,
+    "byCategory": {
+      "근거 없음": 0,
+      "단일 보도": 0,
+      "충돌": 0,
+      "원문 확인 불가": 0
+    },
+    "byReason": {}
+  }
+}
